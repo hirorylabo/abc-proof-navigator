@@ -2,103 +2,61 @@
 
 ## Current state
 
-- Updated at: 2026-12-06 (JST)
-- Phase: 1, Foundation
-- Status: done, in review. The merge is the owner's decision.
-- Repository / working directory: `hirorylabo/abc-proof-navigator` (private)
-- Branch: `claude/project-thread-mp2sfa`, pull request to `main`. `main` holds only an empty
-  root commit, so the pull request shows all of Phase 1.
-- Commit(s): `196b4a63f451dde34b52fba7cfe29403485f9df6b501e839570af555e14cc65b` (Phase 1), on the
-  empty root `a57223c4`; pull request #1 to `main`
-- Object format: SHA-256. The repository was created that way on GitHub, so the local clone
-  needs Git 2.29 or later, and SHA-1 repositories cannot be added as submodules.
-- Upstream references: `hirorylabo/iut-proof-explorer` research branch at `879a7365` (read
-  only); `lana-agents/iut` at `b4a9966`, as recorded there (its current head was not re-checked)
-- Public/private status: private. Nothing was published, forked or pushed to any third-party
-  repository.
+Updated 2026-12-06 JST. Private repository `hirorylabo/abc-proof-navigator`, branch
+`codex/navigator-phase2-iut-index`, based on the merge of Phase 1 PR #1 (`4ded0031`).
+The Phase 2 data, importer, tests and operating instructions are at
+`953d363e8e9d46c4ddb3fc70553c92f7da29ab1029e342d3f9b78fdf7c8858e1` (SHA-256).
 
-## Goal and scope
+**Phase 2 is partial.** The private migration is complete on this branch. The owner deferred
+creation of a formal LANA fork until the publication decision. The research pin is
+`879a7365af262adb3b18d03a5b3dfe1528625d17` (SHA-1). Its upstream base matches
+`lana-agents/iut` main as checked on December 6. See the [inventory](INVENTORY.md#7-phase-2-inheritance)
+for the Git relationships, original modules, licenses and setup for a future fork.
 
-- Goal of this execution: Phase 1 of the master plan, and nothing beyond it.
-- Scope completed: inventory of existing assets; schemas for the eight record types; a
-  validator with policy rules and a Markdown link check; 29 tests; the main documents; minimal
-  seed records (eight track stubs, the abc conjecture, ten unverified source candidates).
-- Explicitly out of scope: data entry beyond stubs, opening or verifying any source, the web
-  portal, any Lean build, any work of Phase 2.
+## Goal and changes
 
-## Changes
+This execution makes the existing IUT research discoverable and its prior-art metadata
+reproducible from a pinned private source. All eight tasks keep their original numbering.
+The five historical attempts link the rejected approach to a relevant task and the reason it
+failed. Start with the [IUT track](data/track/iut.yaml) and the
+[cross-repository workflow](AGENTS.md#7-updating-the-iut-index).
 
-- Implemented features / datasets: `schemas/*.schema.json` (draft 2020-12, shared definitions
-  in `common.schema.json`); `scripts/validate.py` (layout, strict YAML, identity, schema,
-  references, policy rules, links); `scripts/check.sh`; `tests/test_validate.py` with an invented
-  fixture under `tests/fixtures/valid/`; records under `data/`.
-- Files added: `README.md`, `README.ja.md`, `PROJECT_CONTEXT.md`, `AGENTS.md`, `ROADMAP.md`,
-  `HANDOFF.md`, `RESEARCH_POLICY.md`, `INVENTORY.md`, `ABC_PROOF_NAVIGATOR_MASTER_PLAN.md`,
-  `requirements.txt`, `.gitignore`, `schemas/`, `scripts/`, `tests/`, `data/`.
-- Reused research assets and provenance:
-  - The master plan, copied unchanged from the owner's upload (SHA-256 begins `3296c07ed1d89e8f`).
-  - Facts about `iut-proof-explorer` at `879a7365` (`INVENTORY.md`); no file of it was copied.
-  - The formal-conjectures statement of `ABC.abc`, read from the verbatim copy in
-    `iut-proof-explorer` `Comparator/Challenge.lean`, which cites formal-conjectures `1646ca1`.
-- Decisions and rationale:
-  - Records at `data/<type>/<slug>.yaml`, one per file, instead of the plan's `routes/<route>/`:
-    a record that concerns several tracks has a single home, and Phases 3 and 4 can run in
-    parallel without editing the same files.
-  - JSON Schema plus a strict YAML loader: YAML 1.2 booleans, dates kept as strings, duplicate
-    keys rejected, because PyYAML's defaults turn `yes` into `true`, dates into objects, and keep
-    the last of two duplicate keys.
-  - Each status axis is a list of dated assertions, so concurrent values and history are kept.
-    Claim records hold no formalization status; it is read from formalization and audit
-    records, so that the two cannot disagree.
-  - Commit ids in records accept 40 or 64 hex digits: this repository is SHA-256, while the
-    external Lean repositories are SHA-1.
-  - No GitHub Actions workflow: checks run with `scripts/check.sh` in cloud sessions, as the
-    owner decided for the research repository.
-  - No `LICENSE` yet and no deployment: owner's decisions (`INVENTORY.md`, section 6). No fork:
-    on hold until publication is approved (the owner's decision, 2026-12-06).
-  - Documents in English for international use, with a Japanese README.
+The canonical registry has 67 rows. Two matched existing source records, 65 added new
+sources, and one additional source identifies the private research repository. Imported
+rows preserve the prior review date, external SHA, license and reuse decision alongside
+the source registry commit and row number. The private source uses a repository coordinate
+and commit. The schema still requires a URL for other kinds of source.
 
 ## Verification
 
-| Check | Command or method | Result | Evidence / log |
-|---|---|---|---|
-| Records and links | `python3 scripts/validate.py` | OK: 8 track, 1 claim, 10 source records, no errors | run in this session |
-| Validator tests | `python3 -m unittest discover -s tests` | 29 tests, all passed | run in this session |
-| Schemas against the 2020-12 meta-schema | `Draft202012Validator.check_schema`, inside `validate.py` | passed | same run |
-| Master plan copy | `sha256sum` of the copy and of the upload | identical | this session |
-| Clean checkout | `git clone --depth 1` of the pushed branch from GitHub, then `./scripts/check.sh` | exit 0 at `196b4a63` | this session |
-| Environment | Linux cloud session, Python 3.13.18, jsonschema 4.26.0, PyYAML 6.0.1 | | |
+The following checks ran on a clean clone of the Phase 2 content commit above on macOS arm64,
+with Python 3.13.1, jsonschema 4.26.0 and PyYAML 6.0.4. The original Mac research working
+tree was clean at `dfe74b7`; verification used a separate checkout at the pinned revision.
 
-Not run: any Lean build (there is no Lean code here); reachability of external links (the
-sources are deliberately unverified); `scripts/check.sh` on macOS.
+| Check | Method | Result |
+|---|---|---|
+| Data, references, links, policies, importer regressions | `./scripts/check.sh` | 8 tracks, 21 claims, 76 sources, 1 dependency, 14 formalizations, 0 audits, 8 tasks, 5 attempts. All 35 tests passed. |
+| Registry replay | `python3 scripts/import_iut_registry.py ../iut-proof-explorer 879a7365af262adb3b18d03a5b3dfe1528625d17 --check` | 67 rows, zero differences. |
+| Source cross-check | Compare each imported field to its original TSV line, all declaration names and paths to the pinned Git blobs, and library versions to the lockfile. Compare task and rejection numbers to the source headings. | All 67 rows, 14 declarations, 8 problems and 5 rejections matched. |
+| Upstream | Research checkout: `./scripts/prior_art_check.sh --topic ALL --review` and `git merge-base --is-ancestor b4a9966 879a736` | Both ALL-tagged repositories unchanged. Upstream base is an ancestor. |
+| Working tree | `git diff --check` and `git status --porcelain` in the verification clone | Clean. |
 
 ## Mathematical evidence
 
-- Verified claims and exact versions: none. Phase 1 records no mathematical result.
-- Author-reported but not independently verified claims: none recorded yet. The ten source
-  records are unverified candidates; none was opened.
-- Conditional results / open assumptions: none recorded.
-- Known limitations / failed attempts: the track records are stubs taken from the master plan;
-  the abc statement is the plan's formulation, with the formal-conjectures form listed beside it
-  and not compared.
-- Contribution to Wall, SS, Corollary 3.12 or abc: none.
+`Iut.abc_of_cor312Variant` takes the universal variant hypothesis as input and returns the
+finite-exceptional-set formulation of abc. No edge to the constant-bound formulation has
+been inferred. `gap_pos` quantifies over genuine formal initial data in the chosen tensorAut
+model. The zero-gap results use specified smaller families. The numerical package
+counterexamples have the scope of `Thm311Package`.
 
-## Remaining work and blockers
-
-- Incomplete acceptance criteria: none for Phase 1.
-- Access / budget / publication constraints: the cloud session could not create repositories
-  (the GitHub API answered 403), so the owner created this repository. The LANA fork is on
-  hold until publication is approved (the owner's decision, 2026-12-06). Upstream
-  contributions, the license and the web hosting wait for the owner (`INVENTORY.md`,
-  section 6).
-- Reproduction steps for failures: none.
+All 14 formalizations have status `statement-formalized`. Previous IUT gate results are
+reported in [the inventory](INVENTORY.md#7-phase-2-inheritance). This execution checked the
+pinned source; it did not run Lean, compare the IUT papers or reproduce an axiom audit.
+It adds no result on Wall, SSIneq, Corollary 3.12 or abc.
 
 ## Next execution
 
-- Recommended next phase: Phase 2 (tasks in `ROADMAP.md`). Phase 4 can run in parallel, because
-  the schemas are fixed.
-- Dependencies: the Phase 1 pull request merged. The fork criterion of Phase 2 stays `partial`
-  until publication is approved (the owner's decision, 2026-12-06).
-- Exact starting instruction: the prompt of master plan section 0.3, followed by
-  "Phase 2 のみ実行してください".
-- Files to read first: `AGENTS.md`, then the files it lists.
+The owner reviews the private Navigator PR and decides its merge. To reproduce this work,
+use [AGENTS.md §7](AGENTS.md#7-updating-the-iut-index). For a later execution see the
+[roadmap](ROADMAP.md). The fork remains deferred. Problem 8(c) steps 3 and 4 are mathematically
+open, and work on step 3 is on hold in the separate IUT project.
