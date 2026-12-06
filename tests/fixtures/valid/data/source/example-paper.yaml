@@ -1,0 +1,25 @@
+id: source/example-paper
+kind: paper
+title: An example paper (test fixture)
+authors:
+  - A. Example
+locator:
+  url: https://example.org/paper
+  arxiv: "0000.00000"
+dates:
+  published: "2026-01-01"
+license: unknown
+tracks:
+  - track/example-track
+origin: tests/fixtures/valid (test fixture)
+retrieval:
+  status: verified
+  checked_on: "2026-01-02"
+  checked_by: test suite
+publication:
+  - value: preprint
+    as_of: "2026-01-02"
+    method: Test fixture.
+    checked_by: test suite
+    evidence:
+      - https://example.org/paper

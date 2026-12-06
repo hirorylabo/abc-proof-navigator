@@ -1,0 +1,25 @@
+id: source/lana-agents-iut
+kind: repository
+label: "LANA upstream"
+locator:
+  url: https://github.com/lana-agents/iut
+  repo: lana-agents/iut
+  commit: b4a9966ffe09b5019b57e05b2497972b22799e4a
+license: Apache-2.0
+prior_art_note: >-
+  The commit is the upstream base recorded in hirorylabo/iut-proof-explorer RESEARCH.md section 1
+  and in its prior-art/registry.tsv (reuse: base, checked 2026-12-02 by an earlier session). The
+  license was read from LICENSE at that commit in the local history of iut-proof-explorer; the
+  current upstream head was not re-checked.
+tracks:
+  - track/iut
+  - track/ai-formalization
+origin: >-
+  ABC_PROOF_NAVIGATOR_MASTER_PLAN.md section 3.1, candidate list (to be verified).
+retrieval:
+  status: unverified
+publication:
+  - value: unknown
+    as_of: "2026-12-06"
+    method: Not checked in Phase 1.
+    checked_by: Claude, Phase 1 session

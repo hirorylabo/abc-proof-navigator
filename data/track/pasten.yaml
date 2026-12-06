@@ -1,0 +1,14 @@
+id: track/pasten
+code: C
+name:
+  en: "Héctor Pasten / Shimura curves"
+  ja: "Héctor Pasten / 志村曲線"
+kind: approach
+summary:
+  en: >-
+    Shimura curves, modular forms, elliptic curves, Arakelov geometry, Frey and Szpiro type inequalities, and upper bounds of abc type.
+  ja: >-
+    志村曲線、モジュラー形式、楕円曲線、Arakelov 幾何学、Frey・Szpiro 型の不等式、ABC 型の上界。
+data_status: stub
+provenance: >-
+  ABC_PROOF_NAVIGATOR_MASTER_PLAN.md section 3 (2026-12-06). Names and scope only; not yet checked against primary sources.

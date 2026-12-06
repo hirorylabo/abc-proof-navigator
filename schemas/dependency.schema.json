@@ -1,0 +1,102 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://abc-proof-navigator.invalid/schemas/dependency.schema.json",
+  "title": "Dependency",
+  "description": "A typed edge. Logical kinds (implies, conditionally-implies, equivalent, uses) need evidence; an edge without logical evidence is recorded as related or analogue.",
+  "type": "object",
+  "required": [
+    "id",
+    "from",
+    "to",
+    "kind"
+  ],
+  "properties": {
+    "id": {
+      "$ref": "common.schema.json#/$defs/dependencyId"
+    },
+    "from": {
+      "$ref": "common.schema.json#/$defs/anyId"
+    },
+    "to": {
+      "$ref": "common.schema.json#/$defs/anyId"
+    },
+    "kind": {
+      "enum": [
+        "implies",
+        "conditionally-implies",
+        "equivalent",
+        "uses",
+        "criticizes",
+        "revises",
+        "related",
+        "analogue"
+      ]
+    },
+    "condition": {
+      "$ref": "common.schema.json#/$defs/text"
+    },
+    "basis": {
+      "description": "How the edge is supported: claimed in a source, established in the literature, kernel-checked by an audit record, or disputed.",
+      "enum": [
+        "claimed",
+        "established",
+        "kernel-checked",
+        "disputed"
+      ]
+    },
+    "evidence": {
+      "$ref": "common.schema.json#/$defs/evidenceList"
+    },
+    "notes": {
+      "$ref": "common.schema.json#/$defs/text"
+    }
+  },
+  "additionalProperties": false,
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "conditionally-implies"
+          }
+        },
+        "required": [
+          "kind"
+        ]
+      },
+      "then": {
+        "required": [
+          "condition"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "enum": [
+              "implies",
+              "conditionally-implies",
+              "equivalent",
+              "uses"
+            ]
+          }
+        },
+        "required": [
+          "kind"
+        ]
+      },
+      "then": {
+        "required": [
+          "basis",
+          "evidence"
+        ],
+        "properties": {
+          "evidence": {
+            "minItems": 1
+          }
+        }
+      }
+    }
+  ]
+}

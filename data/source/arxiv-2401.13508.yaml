@@ -1,0 +1,17 @@
+id: source/arxiv-2401.13508
+kind: paper
+label: "ATS III (candidate)"
+locator:
+  url: https://arxiv.org/abs/2401.13508
+  arxiv: "2401.13508"
+tracks:
+  - track/joshi-ats
+origin: >-
+  ABC_PROOF_NAVIGATOR_MASTER_PLAN.md section 3.1, candidate list (to be verified).
+retrieval:
+  status: unverified
+publication:
+  - value: unknown
+    as_of: "2026-12-06"
+    method: Not checked in Phase 1.
+    checked_by: Claude, Phase 1 session

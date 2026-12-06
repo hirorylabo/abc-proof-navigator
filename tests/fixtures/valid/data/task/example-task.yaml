@@ -1,0 +1,19 @@
+id: task/example-task
+title:
+  en: Remove hypothesis H (test fixture)
+tracks:
+  - track/example-track
+targets:
+  - claim/example-conjecture
+sources:
+  - source: source/example-paper
+    locator: Section 2
+prerequisites:
+  - None (test fixture).
+code:
+  - formalization/example-lemma-lean
+barriers:
+  - H is used in Lemma 1.
+done_when: A Lean statement without H passes the audit.
+verify: Run the audit commands of audit/example-audit.
+state: open

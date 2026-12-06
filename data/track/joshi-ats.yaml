@@ -1,0 +1,14 @@
+id: track/joshi-ats
+code: B
+name:
+  en: "Kirti Joshi / Arithmetic Teichmüller Spaces"
+  ja: "Kirti Joshi / 数論的タイヒミュラー空間"
+kind: approach
+summary:
+  en: >-
+    Perfectoid fields, tilts and untilts, the Fargues–Fontaine curve, tempered fundamental groups, Frobenius-shifting and global theta-volume estimates, together with the author's claims about abc and Szpiro; their status is recorded in Phase 3 with sources.
+  ja: >-
+    Perfectoid 体、tilt と untilt、Fargues–Fontaine 曲線、tempered 基本群、Frobenius-shifting、大域的な Theta 体積の評価。著者による ABC・Szpiro に関する主張の状態は Phase 3 で出典とともに記録する。
+data_status: stub
+provenance: >-
+  ABC_PROOF_NAVIGATOR_MASTER_PLAN.md section 3 (2026-12-06). Names and scope only; not yet checked against primary sources.

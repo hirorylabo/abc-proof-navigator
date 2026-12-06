@@ -1,0 +1,72 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://abc-proof-navigator.invalid/schemas/track.schema.json",
+  "title": "Research Track",
+  "description": "An area of the abc landscape (A-H in PROJECT_CONTEXT.md). A track is a way in, not a claim that it is an independent complete route.",
+  "type": "object",
+  "required": [
+    "id",
+    "code",
+    "name",
+    "kind",
+    "summary",
+    "data_status",
+    "provenance"
+  ],
+  "properties": {
+    "id": {
+      "$ref": "common.schema.json#/$defs/trackId"
+    },
+    "code": {
+      "type": "string",
+      "pattern": "^[A-Z]$"
+    },
+    "name": {
+      "$ref": "common.schema.json#/$defs/localized"
+    },
+    "kind": {
+      "description": "approach: a mathematical route or related framework (A-G). cross-cutting: a means of formalization and verification across routes (H).",
+      "enum": [
+        "approach",
+        "cross-cutting"
+      ]
+    },
+    "summary": {
+      "$ref": "common.schema.json#/$defs/localized"
+    },
+    "foundations": {
+      "$ref": "common.schema.json#/$defs/textList"
+    },
+    "people": {
+      "description": "Researchers associated with the track in the cited sources. Names only; no ranking or assessment of persons.",
+      "$ref": "common.schema.json#/$defs/textList"
+    },
+    "key_claims": {
+      "type": "array",
+      "items": {
+        "$ref": "common.schema.json#/$defs/claimId"
+      }
+    },
+    "open_tasks": {
+      "type": "array",
+      "items": {
+        "$ref": "common.schema.json#/$defs/taskId"
+      }
+    },
+    "data_status": {
+      "description": "stub: names and scope only, unverified. seeded: some records checked against primary sources. curated: key claims, sources and tasks checked (Phase 3/4 completion criteria).",
+      "enum": [
+        "stub",
+        "seeded",
+        "curated"
+      ]
+    },
+    "provenance": {
+      "$ref": "common.schema.json#/$defs/text"
+    },
+    "notes": {
+      "$ref": "common.schema.json#/$defs/text"
+    }
+  },
+  "additionalProperties": false
+}

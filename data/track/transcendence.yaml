@@ -1,0 +1,14 @@
+id: track/transcendence
+code: D
+name:
+  en: "Transcendence theory (Baker, Stewart–Yu, Zhang)"
+  ja: "超越数論（Baker、Stewart–Yu、Zhang）"
+kind: approach
+summary:
+  en: >-
+    Baker's theory of linear forms in logarithms, the bounds of Stewart–Yu, work of Ruiyi Zhang, subexponential-type bounds, and their Lean formalizations.
+  ja: >-
+    Baker の対数の一次形式の理論、Stewart–Yu の評価、Ruiyi Zhang の仕事、準指数型の評価、それらの Lean 形式化。
+data_status: stub
+provenance: >-
+  ABC_PROOF_NAVIGATOR_MASTER_PLAN.md section 3 (2026-12-06). Names and scope only; not yet checked against primary sources.

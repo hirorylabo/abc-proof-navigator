@@ -1,0 +1,25 @@
+id: audit/example-audit
+target: formalization/example-lemma-lean
+commit: 0123456789abcdef0123456789abcdef01234567
+kind: full
+performed_on: "2026-01-03"
+performed_by: test suite
+independent: true
+environment:
+  toolchain: leanprover/lean4:v0.0.0
+  cache: none
+commands:
+  - lake build
+  - lake env lean Audit.lean
+result: pass
+axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+semantic:
+  level: statement-compared
+  compared_with:
+    source: source/example-paper
+    locator: Lemma 1
+  findings: Test fixture.
+limits: Test fixture; nothing was run.

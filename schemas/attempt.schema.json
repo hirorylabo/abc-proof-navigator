@@ -1,0 +1,79 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://abc-proof-navigator.invalid/schemas/attempt.schema.json",
+  "title": "Research Attempt",
+  "description": "A record of one try, successful or not, written so that the next person can reproduce it and not repeat a dead end.",
+  "type": "object",
+  "required": [
+    "id",
+    "goal",
+    "approach",
+    "performed_on",
+    "performed_by",
+    "outcome",
+    "reproduce"
+  ],
+  "properties": {
+    "id": {
+      "$ref": "common.schema.json#/$defs/attemptId"
+    },
+    "task": {
+      "$ref": "common.schema.json#/$defs/taskId"
+    },
+    "goal": {
+      "$ref": "common.schema.json#/$defs/text"
+    },
+    "approach": {
+      "$ref": "common.schema.json#/$defs/text"
+    },
+    "performed_on": {
+      "$ref": "common.schema.json#/$defs/date"
+    },
+    "performed_by": {
+      "$ref": "common.schema.json#/$defs/text"
+    },
+    "changes": {
+      "$ref": "common.schema.json#/$defs/evidenceList"
+    },
+    "verification": {
+      "$ref": "common.schema.json#/$defs/evidenceList"
+    },
+    "outcome": {
+      "enum": [
+        "success",
+        "partial",
+        "failed",
+        "abandoned",
+        "inconclusive"
+      ]
+    },
+    "failure_reason": {
+      "$ref": "common.schema.json#/$defs/text"
+    },
+    "reproduce": {
+      "$ref": "common.schema.json#/$defs/text"
+    },
+    "notes": {
+      "$ref": "common.schema.json#/$defs/text"
+    }
+  },
+  "additionalProperties": false,
+  "if": {
+    "properties": {
+      "outcome": {
+        "enum": [
+          "failed",
+          "abandoned"
+        ]
+      }
+    },
+    "required": [
+      "outcome"
+    ]
+  },
+  "then": {
+    "required": [
+      "failure_reason"
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+id: source/arxiv-2403.10430
+kind: paper
+label: "ATS IV (candidate)"
+locator:
+  url: https://arxiv.org/abs/2403.10430
+  arxiv: "2403.10430"
+tracks:
+  - track/joshi-ats
+origin: >-
+  ABC_PROOF_NAVIGATOR_MASTER_PLAN.md section 3.1, candidate list (to be verified).
+retrieval:
+  status: unverified
+publication:
+  - value: unknown
+    as_of: "2026-12-06"
+    method: Not checked in Phase 1.
+    checked_by: Claude, Phase 1 session

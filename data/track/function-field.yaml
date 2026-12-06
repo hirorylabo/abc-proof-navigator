@@ -1,0 +1,14 @@
+id: track/function-field
+code: G
+name:
+  en: "Function field analogues"
+  ja: "関数体の類似"
+kind: approach
+summary:
+  en: >-
+    The Mason–Stothers theorem, abc for polynomials, differential and function-field methods, and what may transfer to the integers.
+  ja: >-
+    Mason–Stothers の定理、多項式の ABC、微分と関数体の手法、整数への応用の可能性。
+data_status: stub
+provenance: >-
+  ABC_PROOF_NAVIGATOR_MASTER_PLAN.md section 3 (2026-12-06). Names and scope only; not yet checked against primary sources.

@@ -1,0 +1,21 @@
+id: source/ryzfsu-abc-log-bound-subexponential
+kind: repository
+label: "Zhang formalization (candidate)"
+locator:
+  url: https://github.com/ryzfsu/abc-log-bound-subexponential
+  repo: ryzfsu/abc-log-bound-subexponential
+prior_art_note: >-
+  Named in hirorylabo/iut-proof-explorer PRIOR_ART.md section 6 among Lean repositories on abc
+  that do not use IUT, screened on 2026-12-04 (not a registry row). Not re-checked here.
+tracks:
+  - track/transcendence
+  - track/ai-formalization
+origin: >-
+  ABC_PROOF_NAVIGATOR_MASTER_PLAN.md section 3.1, candidate list (to be verified).
+retrieval:
+  status: unverified
+publication:
+  - value: unknown
+    as_of: "2026-12-06"
+    method: Not checked in Phase 1.
+    checked_by: Claude, Phase 1 session

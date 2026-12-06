@@ -1,0 +1,14 @@
+id: track/iut
+code: A
+name:
+  en: "IUT / LANA"
+  ja: "IUT / LANA"
+kind: approach
+summary:
+  en: >-
+    Anabelian geometry, Hodge theaters, the Θ-link and log-link, multiradiality, IUT III Theorem 3.11 and Corollary 3.12, and the compatibility conditions between them.
+  ja: >-
+    遠アーベル幾何学、Hodge theater、Θ-link、log-link、multiradiality、IUT III の Theorem 3.11 と Corollary 3.12、両者の間の互換性条件。
+data_status: stub
+provenance: >-
+  ABC_PROOF_NAVIGATOR_MASTER_PLAN.md section 3 (2026-12-06). Names and scope only; not yet checked against primary sources.

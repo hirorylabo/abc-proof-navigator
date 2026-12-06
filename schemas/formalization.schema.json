@@ -1,0 +1,94 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://abc-proof-navigator.invalid/schemas/formalization.schema.json",
+  "title": "Formalization",
+  "description": "Lean (or other) code for a claim at a pinned commit, with how faithfully it renders the source statement. Kernel-level status needs an audit record (see RESEARCH_POLICY.md).",
+  "type": "object",
+  "required": [
+    "id",
+    "claim",
+    "repo",
+    "commit",
+    "language",
+    "declarations",
+    "correspondence",
+    "status"
+  ],
+  "properties": {
+    "id": {
+      "$ref": "common.schema.json#/$defs/formalizationId"
+    },
+    "claim": {
+      "$ref": "common.schema.json#/$defs/claimId"
+    },
+    "repo": {
+      "$ref": "common.schema.json#/$defs/sourceId"
+    },
+    "commit": {
+      "$ref": "common.schema.json#/$defs/gitSha"
+    },
+    "language": {
+      "enum": [
+        "lean4",
+        "rocq",
+        "isabelle",
+        "other"
+      ]
+    },
+    "toolchain": {
+      "$ref": "common.schema.json#/$defs/text"
+    },
+    "library_pins": {
+      "description": "Mathlib and other pinned dependencies, as name -> revision.",
+      "type": "object",
+      "additionalProperties": {
+        "$ref": "common.schema.json#/$defs/text"
+      }
+    },
+    "files": {
+      "$ref": "common.schema.json#/$defs/textList"
+    },
+    "declarations": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "common.schema.json#/$defs/text"
+      }
+    },
+    "hypotheses": {
+      "description": "Hypotheses that appear in the formal statement but not in the source statement.",
+      "$ref": "common.schema.json#/$defs/textList"
+    },
+    "correspondence": {
+      "description": "faithful: as in the source. model-choice: a modelling decision differs from the source (say which in notes). weaker / stronger / different: the formal statement is not the source statement. unknown: not compared yet.",
+      "enum": [
+        "faithful",
+        "model-choice",
+        "weaker",
+        "stronger",
+        "different",
+        "unknown"
+      ]
+    },
+    "status": {
+      "type": "object",
+      "required": [
+        "formalization"
+      ],
+      "properties": {
+        "formalization": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "common.schema.json#/$defs/formalizationAssertion"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "notes": {
+      "$ref": "common.schema.json#/$defs/text"
+    }
+  },
+  "additionalProperties": false
+}

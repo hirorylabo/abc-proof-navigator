@@ -1,0 +1,11 @@
+id: attempt/example-attempt
+task: task/example-task
+goal: Drop H by a direct argument (test fixture).
+approach: Induction on X.
+performed_on: "2026-01-04"
+performed_by: test suite
+changes:
+  - https://example.org/repo/commit/0
+outcome: failed
+failure_reason: The induction step needs H again (test fixture).
+reproduce: Nothing to reproduce (test fixture).
