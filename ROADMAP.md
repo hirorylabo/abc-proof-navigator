@@ -9,7 +9,7 @@ every phase.
 | Phase | Goal | Depends on | Status | Basis |
 |---|---|---|---|---|
 | 1 | Foundation | none | done, in review | Criteria below; pull request #1 awaits the owner's review |
-| 2 | LANA integration and asset migration | 1 | pending | Can start. The fork and upstream contributions need the owner's decision first (below) |
+| 2 | LANA integration and asset migration | 1 | pending | Can start. The fork is on hold until publication is approved (the owner's decision, 2026-12-06); upstream contributions stay prohibited (below) |
 | 3 | Core research tracks A to D | 1, 2 | pending | |
 | 4 | Expand the landscape, E to H | 1 | pending | Can start now; the schemas are fixed |
 | 5 | Interactive web MVP | 3, 4 | pending | Hosting needs a decision: free GitHub Pages serves public repositories only ([INVENTORY.md](INVENTORY.md), section 6) |
@@ -45,9 +45,9 @@ Adjusted to the project rules. Nothing here publishes anything.
 1. **Re-check the relations.** Compare the current head of `lana-agents/iut` with the base
    `b4a9966` (`scripts/prior_art_check.sh --review` in `iut-proof-explorer`), and confirm again
    that `iut-proof-explorer` is not a GitHub fork.
-2. **Fork: the owner's decision.** A fork of `lana-agents/iut` would be public. Record either
-   "no fork; cross-reference the private research repository" (the current arrangement) or
-   "create the fork when publication is approved". Until a decision, the fork criterion of
+2. **Fork: on hold until publication is approved** (the owner's decision, 2026-12-06). A fork
+   of `lana-agents/iut` would be public. Until publication is approved, the Navigator
+   cross-references the private research repository by commit, and the fork criterion of
    Phase 2 stays `partial`, as master plan section 8 requires.
 3. **Upstream contributions: the owner's decision.** Prohibited by the project rules today.
    Nothing to do until the owner decides otherwise.
@@ -74,5 +74,6 @@ Adjusted to the project rules. Nothing here publishes anything.
 
 ## Decisions awaiting the owner
 
-The fork, upstream contributions, the license and the web hosting:
-[INVENTORY.md](INVENTORY.md), section 6. None of them blocks Phase 1.
+Upstream contributions, the license and the web hosting: [INVENTORY.md](INVENTORY.md),
+section 6. None of them blocks Phase 1. The fork is decided: on hold until publication is
+approved (the owner's decision, 2026-12-06).

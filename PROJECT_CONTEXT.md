@@ -29,7 +29,7 @@ says otherwise. Phase 1 adopted these adjustments.
 
 | Master plan | Adopted |
 |---|---|
-| Section 2.1: a LANA research fork with upstream pull requests | No push, pull request or issue to `lana-agents` or any other third-party repository. No fork is created, because a fork of a public repository is public ([INVENTORY.md](INVENTORY.md), section 4). IUT research stays in the private `hirorylabo/iut-proof-explorer`, cross-referenced from here. Any change is the owner's decision. |
+| Section 2.1: a LANA research fork with upstream pull requests | No push, pull request or issue to `lana-agents` or any other third-party repository. No fork is created, because a fork of a public repository is public ([INVENTORY.md](INVENTORY.md), section 4); the owner put it on hold until publication is approved (2026-12-06). IUT research stays in the private `hirorylabo/iut-proof-explorer`, cross-referenced from here. Any change is the owner's decision. |
 | Section 0.4: repository creation, pushes, visibility changes, deployment and posting within the permissions available | Private repositories only. No visibility change, deployment, external posting or paid service. |
 | Section 5.2: suggested layout `routes/<route>/`, `sources/`, `audits/`, `research-tasks/` | One record per file at `data/<type>/<slug>.yaml`. Tracks are tags, so a record that concerns several routes has a single home, and phases that run in parallel do not edit the same file. Directories are created when they get content. |
 | `.github/workflows/` | No workflow. `scripts/check.sh` runs the checks in a cloud session, as the owner decided for the research repository on 2026-12-02. |
@@ -64,7 +64,7 @@ form) are listed beside it and are not assumed equivalent until compared.
 | Navigator | `hirorylabo/abc-proof-navigator` (this repository) | private | Cross-route records, schemas, validation; later the web portal |
 | IUT research | `hirorylabo/iut-proof-explorer`, branch `cursor/iut-unexplored-paths-1a7c` | private | Lean research on top of `lana-agents/iut`; the source of the IUT track's formalization records |
 | Upstream | `lana-agents/iut` | public, third party | Referenced at pinned commits only |
-| LANA fork (master plan section 2.1) | not created | would be public | On hold until the owner decides |
+| LANA fork (master plan section 2.1) | not created | would be public | On hold until publication is approved (the owner's decision, 2026-12-06) |
 
 How the layers refer to each other:
 

@@ -102,7 +102,8 @@ formal-conjectures (track H).
 
 None of these blocks Phase 1.
 
-1. **LANA fork (Phase 2).** Creating it publishes a public repository. Until the public-release
+1. **LANA fork (Phase 2).** Decided: on hold until publication is approved (the owner's
+   decision, 2026-12-06). Creating it publishes a public repository. Until the public-release
    gate passes, the Navigator cross-references the private `iut-proof-explorer` instead.
 2. **Upstream contributions (master plan section 2.1).** Pull requests, issues and pushes to
    upstream are prohibited by the project rules. Any change is the owner's decision.

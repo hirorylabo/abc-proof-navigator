@@ -54,7 +54,8 @@
     external Lean repositories are SHA-1.
   - No GitHub Actions workflow: checks run with `scripts/check.sh` in cloud sessions, as the
     owner decided for the research repository.
-  - No `LICENSE` yet, no fork, no deployment: owner's decisions (`INVENTORY.md`, section 6).
+  - No `LICENSE` yet and no deployment: owner's decisions (`INVENTORY.md`, section 6). No fork:
+    on hold until publication is approved (the owner's decision, 2026-12-06).
   - Documents in English for international use, with a Japanese README.
 
 ## Verification
@@ -86,17 +87,18 @@ sources are deliberately unverified); `scripts/check.sh` on macOS.
 
 - Incomplete acceptance criteria: none for Phase 1.
 - Access / budget / publication constraints: the cloud session could not create repositories
-  (the GitHub API answered 403), so the owner created this repository. The LANA fork,
-  upstream contributions, the license and the web hosting wait for the owner
-  (`INVENTORY.md`, section 6).
+  (the GitHub API answered 403), so the owner created this repository. The LANA fork is on
+  hold until publication is approved (the owner's decision, 2026-12-06). Upstream
+  contributions, the license and the web hosting wait for the owner (`INVENTORY.md`,
+  section 6).
 - Reproduction steps for failures: none.
 
 ## Next execution
 
 - Recommended next phase: Phase 2 (tasks in `ROADMAP.md`). Phase 4 can run in parallel, because
   the schemas are fixed.
-- Dependencies: the Phase 1 pull request merged; for the fork criterion of Phase 2, the owner's
-  decision.
+- Dependencies: the Phase 1 pull request merged. The fork criterion of Phase 2 stays `partial`
+  until publication is approved (the owner's decision, 2026-12-06).
 - Exact starting instruction: the prompt of master plan section 0.3, followed by
   "Phase 2 のみ実行してください".
 - Files to read first: `AGENTS.md`, then the files it lists.
