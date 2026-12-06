@@ -1,0 +1,28 @@
+id: source/lana-agents-weil-curves
+kind: repository
+label: lana-agents/weil-curves
+locator:
+  url: https://github.com/lana-agents/weil-curves
+  repo: lana-agents/weil-curves
+origin: IUT Proof Explorer prior-art registry (see registry for the original row).
+retrieval:
+  status: unverified
+publication:
+- value: unknown
+  as_of: '2026-12-04'
+  method: The registry row makes no publication assessment.
+  checked_by: IUT registry importer
+registry:
+  source: source/hirorylabo-iut-proof-explorer
+  commit: 879a7365af262adb3b18d03a5b3dfe1528625d17
+  path: prior-art/registry.tsv
+  line: 64
+  branch: main
+  checked_sha: 1cadab4e0a16f6a315a18e52369fbf45048ec503
+  checked_date: '2026-12-04'
+  license: Apache-2.0
+  toolchain: v4.32.0
+  base: lana-dependency
+  reuse: require
+  topics:
+  - STAGE4

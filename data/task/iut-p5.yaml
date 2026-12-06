@@ -1,0 +1,24 @@
+id: task/iut-p5
+title:
+  en: Problem 5. Multi-container compatibility without ThetaShift
+tracks:
+- track/iut
+targets:
+- claim/iut-wall-theta-shift
+- claim/iut-single-container-variant
+- claim/iut-bounded-package
+sources:
+- source: source/hirorylabo-iut-proof-explorer
+  locator: OPEN_PROBLEMS.md, Problem 5.
+- source: source/hirorylabo-iut-proof-explorer
+  locator: Iut/WallEquiv/Synthesis.lean; Iut/WallEquiv/ContainerAndWall.lean
+- source: source/hirorylabo-iut-proof-explorer
+  locator: Iut/Wall/MultiContainer.lean; Iut/Wall/MultiConstraints.lean.
+barriers:
+- The single-container witness omits APT. The multi-container target also imposes distinct Kummer, alien
+  and volume conditions.
+done_when: Construct a witness meeting all Problem 5 requirements or derive the specified implication
+  to SSIneq from those requirements. State the role of ThetaShift.
+verify: Use the checks specified in the cited OPEN_PROBLEMS.md section. Build the resulting declaration
+  and inspect its exact type and axiom dependencies in IUT Proof Explorer.
+state: open

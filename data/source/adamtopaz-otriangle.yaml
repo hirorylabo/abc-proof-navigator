@@ -1,0 +1,28 @@
+id: source/adamtopaz-otriangle
+kind: repository
+label: adamtopaz/otriangle
+locator:
+  url: https://github.com/adamtopaz/otriangle
+  repo: adamtopaz/otriangle
+origin: IUT Proof Explorer prior-art registry (see registry for the original row).
+retrieval:
+  status: unverified
+publication:
+- value: unknown
+  as_of: '2026-12-04'
+  method: The registry row makes no publication assessment.
+  checked_by: IUT registry importer
+registry:
+  source: source/hirorylabo-iut-proof-explorer
+  commit: 879a7365af262adb3b18d03a5b3dfe1528625d17
+  path: prior-art/registry.tsv
+  line: 43
+  branch: main
+  checked_sha: 4378b1ec2bbca3f2e10665784f85ce305b4c953d
+  checked_date: '2026-12-04'
+  license: none
+  toolchain: v4.32.0
+  base: standalone
+  reuse: cite
+  topics:
+  - STAGE4

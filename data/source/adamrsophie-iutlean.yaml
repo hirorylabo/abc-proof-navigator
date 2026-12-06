@@ -1,0 +1,30 @@
+id: source/adamrsophie-iutlean
+kind: repository
+label: adamrsophie/IUTLean
+locator:
+  url: https://github.com/adamrsophie/IUTLean
+  repo: adamrsophie/IUTLean
+origin: IUT Proof Explorer prior-art registry (see registry for the original row).
+retrieval:
+  status: unverified
+publication:
+- value: unknown
+  as_of: '2026-12-04'
+  method: The registry row makes no publication assessment.
+  checked_by: IUT registry importer
+registry:
+  source: source/hirorylabo-iut-proof-explorer
+  commit: 879a7365af262adb3b18d03a5b3dfe1528625d17
+  path: prior-art/registry.tsv
+  line: 18
+  branch: main
+  checked_sha: 8ea46a2f99687b293a1e80ca6dd57c84f0483a26
+  checked_date: '2026-12-04'
+  license: GPL-3.0
+  toolchain: v4.36.0
+  base: standalone
+  reuse: cite
+  topics:
+  - IND2
+  - P5
+  - P6

@@ -20,3 +20,17 @@ publication:
     as_of: "2026-12-06"
     method: Not checked in Phase 1.
     checked_by: Claude, Phase 1 session
+registry:
+  source: source/hirorylabo-iut-proof-explorer
+  commit: 879a7365af262adb3b18d03a5b3dfe1528625d17
+  path: prior-art/registry.tsv
+  line: 74
+  branch: main
+  checked_sha: 645d91d561c8fd572af68d8e2be316e7cd5f4e4d
+  checked_date: '2026-12-04'
+  license: none
+  toolchain: v4.28.0
+  base: standalone
+  reuse: watch
+  topics:
+  - OTHER

@@ -1,0 +1,25 @@
+id: claim/iut-ism-log-shell
+kind: theorem
+title:
+  en: The logarithmic action sends each subgroup in the shell bounds into itself
+statement:
+  text: For y ∈ N, Reconstruction.ismLogEquiv (toRec ι) y belongs to N.
+  hypotheses:
+  - p is prime, K ⊆ PadicAlgCl p is finite-dimensional over ℚ_p, and ι ∈ PrimeStrip.Ism p K.
+  - N is an additive subgroup with N ≤ shell K and p^n · y ∈ N for every y ∈ shell K.
+  quantifiers: 'For each such p, K, ι, n : ℕ, N and y ∈ N.'
+stated_in:
+- source: source/hirorylabo-iut-proof-explorer
+  locator: Iut/WallEquiv/IsmLog.lean — Iut.WallEquiv.IsmLog.ismLogEquiv_mem_of_le
+tracks:
+- track/iut
+status:
+  mathematical:
+  - value: conditional-result
+    as_of: '2026-12-06'
+    checked_by: Codex, Navigator Phase 2
+    method: Read the declaration and its hypotheses in the pinned Lean file.
+    evidence:
+    - source/hirorylabo-iut-proof-explorer
+    limits: The declaration uses the upstream quotient and log-shell models. It is a membership statement.
+      ℚ_p-linearity and transport to Factor remain separate steps.

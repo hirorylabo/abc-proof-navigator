@@ -1,0 +1,24 @@
+id: claim/iut-cor312-variant
+kind: claim
+title:
+  en: The global Corollary 3.12 variant hypothesis
+statement:
+  text: For every initial theta datum D, the concrete variant data satisfy the variant inequality with
+    the distinguished-label right-hand side.
+  hypotheses: []
+  quantifiers: 'For each D : Iut.InitialThetaData.{0}.'
+stated_in:
+- source: source/hirorylabo-iut-proof-explorer
+  locator: Iut/Concrete/ThetaRegion.lean — Iut.Cor312VariantHolds, concreteVariantData and rhsData.
+tracks:
+- track/iut
+status:
+  mathematical:
+  - value: conjecture
+    as_of: '2026-12-06'
+    checked_by: Codex, Navigator Phase 2
+    method: Inspected the open universal hypothesis used by the comparator.
+    evidence:
+    - source/hirorylabo-iut-proof-explorer
+    limits: The choice of ivLabels implements the IUT IV reading. The literal union uses rhsDataLit. This
+      record describes the open input.

@@ -1,0 +1,28 @@
+id: source/wyx66624-abcconjecture
+kind: repository
+label: wyx66624/ABCConjecture
+locator:
+  url: https://github.com/wyx66624/ABCConjecture
+  repo: wyx66624/ABCConjecture
+origin: IUT Proof Explorer prior-art registry (see registry for the original row).
+retrieval:
+  status: unverified
+publication:
+- value: unknown
+  as_of: '2026-12-02'
+  method: The registry row makes no publication assessment.
+  checked_by: IUT registry importer
+registry:
+  source: source/hirorylabo-iut-proof-explorer
+  commit: 879a7365af262adb3b18d03a5b3dfe1528625d17
+  path: prior-art/registry.tsv
+  line: 31
+  branch: main
+  checked_sha: b61d9c46520432f0f1e20c2261af1e64ad3422cd
+  checked_date: '2026-12-02'
+  license: none
+  toolchain: v4.32.0
+  base: standalone
+  reuse: skip
+  topics:
+  - OTHER

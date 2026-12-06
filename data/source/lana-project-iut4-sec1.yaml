@@ -1,0 +1,29 @@
+id: source/lana-project-iut4-sec1
+kind: repository
+label: LANA-Project/iut4-sec1
+locator:
+  url: https://github.com/LANA-Project/iut4-sec1
+  repo: LANA-Project/iut4-sec1
+origin: IUT Proof Explorer prior-art registry (see registry for the original row).
+retrieval:
+  status: unverified
+publication:
+- value: unknown
+  as_of: '2026-12-02'
+  method: The registry row makes no publication assessment.
+  checked_by: IUT registry importer
+registry:
+  source: source/hirorylabo-iut-proof-explorer
+  commit: 879a7365af262adb3b18d03a5b3dfe1528625d17
+  path: prior-art/registry.tsv
+  line: 12
+  branch: main
+  checked_sha: a7551d2f575b7e462cf9e82c587d9c6308e7b15c
+  checked_date: '2026-12-02'
+  license: Apache-2.0
+  toolchain: v4.32.0
+  base: merged-into-upstream
+  reuse: base
+  topics:
+  - P1
+  - P2

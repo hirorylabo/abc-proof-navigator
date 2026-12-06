@@ -1,0 +1,28 @@
+id: source/roed-math-gq2-lean
+kind: repository
+label: roed-math/gq2-lean
+locator:
+  url: https://github.com/roed-math/gq2-lean
+  repo: roed-math/gq2-lean
+origin: IUT Proof Explorer prior-art registry (see registry for the original row).
+retrieval:
+  status: unverified
+publication:
+- value: unknown
+  as_of: '2026-12-04'
+  method: The registry row makes no publication assessment.
+  checked_by: IUT registry importer
+registry:
+  source: source/hirorylabo-iut-proof-explorer
+  commit: 879a7365af262adb3b18d03a5b3dfe1528625d17
+  path: prior-art/registry.tsv
+  line: 72
+  branch: master
+  checked_sha: 3c7b1abaf04ec8424decc2b1eb1b91bfe0ce5a33
+  checked_date: '2026-12-04'
+  license: Apache-2.0
+  toolchain: v4.31.0-rc2
+  base: standalone
+  reuse: watch
+  topics:
+  - P3

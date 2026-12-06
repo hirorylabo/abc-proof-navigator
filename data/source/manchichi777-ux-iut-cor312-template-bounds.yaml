@@ -1,0 +1,28 @@
+id: source/manchichi777-ux-iut-cor312-template-bounds
+kind: repository
+label: manchichi777-ux/iut-cor312-template-bounds
+locator:
+  url: https://github.com/manchichi777-ux/iut-cor312-template-bounds
+  repo: manchichi777-ux/iut-cor312-template-bounds
+origin: IUT Proof Explorer prior-art registry (see registry for the original row).
+retrieval:
+  status: unverified
+publication:
+- value: unknown
+  as_of: '2026-12-04'
+  method: The registry row makes no publication assessment.
+  checked_by: IUT registry importer
+registry:
+  source: source/hirorylabo-iut-proof-explorer
+  commit: 879a7365af262adb3b18d03a5b3dfe1528625d17
+  path: prior-art/registry.tsv
+  line: 42
+  branch: main
+  checked_sha: a274eb4c6c7335de00f225bf484b8e39d2d8482e
+  checked_date: '2026-12-04'
+  license: none
+  toolchain: paper
+  base: standalone
+  reuse: cite
+  topics:
+  - IND2

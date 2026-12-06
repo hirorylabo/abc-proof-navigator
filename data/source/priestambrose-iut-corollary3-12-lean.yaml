@@ -1,0 +1,28 @@
+id: source/priestambrose-iut-corollary3-12-lean
+kind: repository
+label: PriestAmbrose/IUT-Corollary3_12-Lean
+locator:
+  url: https://github.com/PriestAmbrose/IUT-Corollary3_12-Lean
+  repo: PriestAmbrose/IUT-Corollary3_12-Lean
+origin: IUT Proof Explorer prior-art registry (see registry for the original row).
+retrieval:
+  status: unverified
+publication:
+- value: unknown
+  as_of: '2026-12-02'
+  method: The registry row makes no publication assessment.
+  checked_by: IUT registry importer
+registry:
+  source: source/hirorylabo-iut-proof-explorer
+  commit: 879a7365af262adb3b18d03a5b3dfe1528625d17
+  path: prior-art/registry.tsv
+  line: 35
+  branch: main
+  checked_sha: e5d5d204d55bad97fc52c4585f65ee9f58151308
+  checked_date: '2026-12-02'
+  license: MIT
+  toolchain: v4.28.0
+  base: standalone
+  reuse: skip
+  topics:
+  - OTHER

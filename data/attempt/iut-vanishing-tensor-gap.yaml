@@ -1,0 +1,16 @@
+id: attempt/iut-vanishing-tensor-gap
+task: task/iut-p3
+goal: Seek vanishing of the tensorAut gap at genuine initial data.
+approach: Try to make all local terms vanish by appealing to unramified behaviour at the bad places.
+performed_on: '2026-12-02'
+performed_by: IUT Proof Explorer research contributors (historical entry)
+outcome: failed
+failure_reason: A place above a bad place has ramification index divisible by ℓ; the bad locus gives a
+  positive term and gap_pos.
+verification:
+- source/hirorylabo-iut-proof-explorer
+- formalization/iut-tensor-gap
+reproduce: At 879a7365af262adb3b18d03a5b3dfe1528625d17, open Iut/WallEquiv/Ind2Orbit.lean and inspect
+  ell_dvd_ramIdx_of_bad and gap_pos. Compare RESEARCH.md §5 item 3.
+notes: The date is the research checkpoint documenting the rejection. Navigator inspected the cited code;
+  it did not rerun this historical attempt.

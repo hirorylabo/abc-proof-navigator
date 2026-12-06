@@ -1,0 +1,28 @@
+id: source/magnus-gille-abc-conjecture
+kind: repository
+label: Magnus-Gille/abc-conjecture
+locator:
+  url: https://github.com/Magnus-Gille/abc-conjecture
+  repo: Magnus-Gille/abc-conjecture
+origin: IUT Proof Explorer prior-art registry (see registry for the original row).
+retrieval:
+  status: unverified
+publication:
+- value: unknown
+  as_of: '2026-12-05'
+  method: The registry row makes no publication assessment.
+  checked_by: IUT registry importer
+registry:
+  source: source/hirorylabo-iut-proof-explorer
+  commit: 879a7365af262adb3b18d03a5b3dfe1528625d17
+  path: prior-art/registry.tsv
+  line: 80
+  branch: main
+  checked_sha: 2e3c38af48d25046bf8345ba68e968b8df77b313
+  checked_date: '2026-12-05'
+  license: MIT
+  toolchain: v4.32.2
+  base: standalone
+  reuse: skip
+  topics:
+  - OTHER

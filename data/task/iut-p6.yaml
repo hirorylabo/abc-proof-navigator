@@ -1,0 +1,22 @@
+id: task/iut-p6
+title:
+  en: Problem 6. Fibre uniformity and literal versus selected labels
+tracks:
+- track/iut
+targets:
+- claim/iut-literal-labels
+- claim/iut-cor312-variant
+sources:
+- source: source/hirorylabo-iut-proof-explorer
+  locator: OPEN_PROBLEMS.md, Problem 6.
+- source: source/hirorylabo-iut-proof-explorer
+  locator: Iut/WallEquiv/Unexplored.lean
+- source: source/hirorylabo-iut-proof-explorer
+  locator: Iut/Concrete/Literal.lean; Iut/Concrete/Ind1Invariance.lean.
+barriers:
+- The known inequality is one-sided. Mixed reduction changes which label realizes the minimum.
+done_when: Prove the stated right-hand-side equality under explicit fibre uniformity, or establish strict
+  separation under precise hypotheses.
+verify: Use the checks specified in the cited OPEN_PROBLEMS.md section. Build the resulting declaration
+  and inspect its exact type and axiom dependencies in IUT Proof Explorer.
+state: open

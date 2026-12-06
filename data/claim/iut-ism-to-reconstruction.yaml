@@ -1,0 +1,24 @@
+id: claim/iut-ism-to-reconstruction
+kind: theorem
+title:
+  en: Prime-strip Ism acts through the reconstruction Ism
+statement:
+  text: toRec ι belongs to Reconstruction.Ism p (PadicAlgCl p) K.
+  hypotheses:
+  - p is prime, K is an intermediate field of ℚ_p in PadicAlgCl p, and ι ∈ PrimeStrip.Ism p K.
+  quantifiers: For all such p, K and ι.
+stated_in:
+- source: source/hirorylabo-iut-proof-explorer
+  locator: Iut/WallEquiv/IsmLog.lean — Iut.WallEquiv.IsmLog.toRec_mem_Ism
+tracks:
+- track/iut
+status:
+  mathematical:
+  - value: conditional-result
+    as_of: '2026-12-06'
+    checked_by: Codex, Navigator Phase 2
+    method: Read the declaration and its hypotheses in the pinned Lean file.
+    evidence:
+    - source/hirorylabo-iut-proof-explorer
+    limits: The prime-strip and reconstruction representations of units modulo torsion are definitionally
+      compatible. The theorem supplies the inclusion required for the logarithmic action.

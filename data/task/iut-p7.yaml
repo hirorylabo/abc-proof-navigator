@@ -1,0 +1,20 @@
+id: task/iut-p7
+title:
+  en: Problem 7. Dependence of Theorem 1.10 on the auxiliary prime
+tracks:
+- track/iut
+targets:
+- claim/iut-theorem110
+sources:
+- source: source/hirorylabo-iut-proof-explorer
+  locator: OPEN_PROBLEMS.md, Problem 7.
+- source: source/hirorylabo-iut-proof-explorer
+  locator: Iut/Implication/Theorem110.lean; Iut/Tripod/CyclicBound.lean; Iut/Cor312/ThetaData/TateTheoremB.lean.
+barriers:
+- Admissibility restricts the choice of ℓ relative to the conductor. The full dyadic cyclic bound and
+  the geometric-to-Galois comparison are separate documented gaps.
+done_when: Give the conductor-dependent admissibility hypotheses and explicit ℓ-dependent estimate. Track
+  the two secondary targets separately as in the source.
+verify: Use the checks specified in the cited OPEN_PROBLEMS.md section. Build the resulting declaration
+  and inspect its exact type and axiom dependencies in IUT Proof Explorer.
+state: open

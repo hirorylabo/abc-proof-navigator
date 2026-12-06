@@ -1,0 +1,25 @@
+id: claim/iut-single-container-variant
+kind: theorem
+title:
+  en: Single-container existence without ThetaShift
+statement:
+  text: There exists an EtaAlg D satisfying LGPLaw, SHESides, Multiradial, IPL, Wall D A and ¬A.ThetaShift
+    exactly when Corollary312Variant (concreteVariantData D) holds.
+  hypotheses: []
+  quantifiers: 'For each D : Iut.InitialThetaData.{0}. The left side quantifies existentially over A :
+    EtaAlg D.'
+stated_in:
+- source: source/hirorylabo-iut-proof-explorer
+  locator: Iut/WallEquiv/Synthesis.lean — Iut.WallEquiv.Synthesis.exists_lgpLaw_wall_not_thetaShift_iff_variant
+tracks:
+- track/iut
+status:
+  mathematical:
+  - value: partial-result
+    as_of: '2026-12-06'
+    checked_by: Codex, Navigator Phase 2
+    method: Read the declaration and its hypotheses in the pinned Lean file.
+    evidence:
+    - source/hirorylabo-iut-proof-explorer
+    limits: The single-container signature omits APT. The multi-container compatibility requirements in
+      Problem 5 add further constraints.

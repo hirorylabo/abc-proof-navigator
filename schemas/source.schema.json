@@ -40,9 +40,6 @@
     },
     "locator": {
       "type": "object",
-      "required": [
-        "url"
-      ],
       "properties": {
         "url": {
           "$ref": "common.schema.json#/$defs/url"
@@ -66,7 +63,21 @@
           "$ref": "common.schema.json#/$defs/text"
         }
       },
-      "additionalProperties": false
+      "additionalProperties": false,
+      "anyOf": [
+        {
+          "required": [
+            "url"
+          ]
+        },
+        {
+          "required": [
+            "repo",
+            "commit"
+          ]
+        }
+      ],
+      "description": "For a private repository, a repository coordinate and a commit can replace a URL."
     },
     "dates": {
       "type": "object",
@@ -148,7 +159,98 @@
     },
     "notes": {
       "$ref": "common.schema.json#/$defs/text"
+    },
+    "registry": {
+      "description": "One row of the IUT prior-art registry. commit identifies the registry snapshot; checked_sha and checked_date are the external revision and date reported by that row. The external project is identified by locator.repo.",
+      "type": "object",
+      "required": [
+        "source",
+        "commit",
+        "path",
+        "line",
+        "branch",
+        "checked_sha",
+        "checked_date",
+        "license",
+        "toolchain",
+        "base",
+        "reuse",
+        "topics"
+      ],
+      "properties": {
+        "source": {
+          "$ref": "common.schema.json#/$defs/sourceId"
+        },
+        "commit": {
+          "$ref": "common.schema.json#/$defs/gitSha"
+        },
+        "path": {
+          "const": "prior-art/registry.tsv"
+        },
+        "line": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "branch": {
+          "$ref": "common.schema.json#/$defs/text"
+        },
+        "checked_sha": {
+          "$ref": "common.schema.json#/$defs/gitSha"
+        },
+        "checked_date": {
+          "$ref": "common.schema.json#/$defs/date"
+        },
+        "license": {
+          "$ref": "common.schema.json#/$defs/text"
+        },
+        "toolchain": {
+          "$ref": "common.schema.json#/$defs/text"
+        },
+        "base": {
+          "$ref": "common.schema.json#/$defs/text"
+        },
+        "reuse": {
+          "enum": [
+            "base",
+            "require",
+            "port",
+            "cite",
+            "watch",
+            "skip"
+          ]
+        },
+        "topics": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "common.schema.json#/$defs/text"
+          }
+        }
+      },
+      "additionalProperties": false
     }
   },
-  "additionalProperties": false
+  "additionalProperties": false,
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "not": {
+              "const": "repository"
+            }
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "locator": {
+            "required": [
+              "url"
+            ]
+          }
+        }
+      }
+    }
+  ]
 }

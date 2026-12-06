@@ -1,0 +1,23 @@
+id: claim/iut-ind2-formula
+kind: theorem
+title:
+  en: A local Ind2 term in terms of the shell exponent
+statement:
+  text: The local term is (ordp of ind2Elt at ind2Place − ind2Exp) times log p.
+  hypotheses: []
+  quantifiers: 'For each D : Iut.InitialThetaData.{0}. For every capsule index i, prime p and tuple c.'
+stated_in:
+- source: source/hirorylabo-iut-proof-explorer
+  locator: Iut/WallEquiv/Ind2Orbit.lean — Iut.WallEquiv.ind2Term_eq
+tracks:
+- track/iut
+status:
+  mathematical:
+  - value: partial-result
+    as_of: '2026-12-06'
+    checked_by: Codex, Navigator Phase 2
+    method: Read the declaration and its hypotheses in the pinned Lean file.
+    evidence:
+    - source/hirorylabo-iut-proof-explorer
+    limits: The orbit uses tensorAut. The equality still contains the shell exponent at wild and dyadic
+      places.

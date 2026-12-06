@@ -1,0 +1,16 @@
+id: attempt/iut-literal-label-shrink
+task: task/iut-p6
+goal: Test whether union over all (Ind1) labels reduces the local Ind2 term.
+approach: Replace the distinguished label with the literal label set at the same packet.
+performed_on: '2026-12-02'
+performed_by: IUT Proof Explorer research contributors (historical entry)
+outcome: failed
+failure_reason: The selected region is contained in the union; the formal inequality goes in the opposite
+  direction to a strict decrease.
+verification:
+- source/hirorylabo-iut-proof-explorer
+- formalization/iut-literal-labels
+reproduce: At 879a7365af262adb3b18d03a5b3dfe1528625d17, open Iut/WallEquiv/Unexplored.lean and inspect
+  ind2Term_le_ind2TermLit. Compare RESEARCH.md §5 item 1.
+notes: The date is the research checkpoint documenting the rejection. Navigator inspected the cited code;
+  it did not rerun this historical attempt.

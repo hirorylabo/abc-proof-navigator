@@ -1,0 +1,28 @@
+id: claim/iut-theorem110
+kind: theorem
+title:
+  en: Theorem 1.10 estimate with its explicit numerical inputs
+statement:
+  text: (1/6) · X.qPilot.logQ ≤ (1 + 20 · X.dmod / X.ℓ) · (inv.logDtpd + inv.logFtpd) + 20 · (inv.eStar
+    · X.ℓ + pnt.η).
+  hypotheses:
+  - 'cert : Theorem110Certificate inv'
+  - 'est : inv.LocalEstimate'
+  - 'pnt : PrimeCountingBound'
+  - 'h312 : Corollary312Variant X'
+  quantifiers: 'For X : Corollary312VariantData and inv : Theorem110Invariants X with the stated inputs.'
+stated_in:
+- source: source/hirorylabo-iut-proof-explorer
+  locator: Iut/Implication/Theorem110.lean — Iut.Theorem110Invariants.theorem110
+tracks:
+- track/iut
+status:
+  mathematical:
+  - value: conditional-result
+    as_of: '2026-12-06'
+    checked_by: Codex, Navigator Phase 2
+    method: Read the declaration and its hypotheses in the pinned Lean file.
+    evidence:
+    - source/hirorylabo-iut-proof-explorer
+    limits: The local estimates, certificate and prime-counting bound are explicit inputs. Comparison
+      with the original paper's statement was not performed.

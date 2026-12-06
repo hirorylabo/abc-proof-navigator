@@ -1,0 +1,21 @@
+id: task/iut-p4
+title:
+  en: Problem 4. Exact archimedean hull defect
+tracks:
+- track/iut
+targets:
+- claim/iut-all-complex-hull-defect
+sources:
+- source: source/hirorylabo-iut-proof-explorer
+  locator: OPEN_PROBLEMS.md, Problem 4.
+- source: source/hirorylabo-iut-proof-explorer
+  locator: Iut/WallEquiv/Gap.lean; Iut/WallEquiv/VcI.lean
+barriers:
+- Existing bounds do not compute both the hull and shell volumes for general all-complex packets.
+done_when: For the all-complex packet, derive log(N!)/(2N), or record the exact hull-volume intermediate
+  result with the packet size specified.
+verify: Use the checks specified in the cited OPEN_PROBLEMS.md section. Build the resulting declaration
+  and inspect its exact type and axiom dependencies in IUT Proof Explorer.
+state: open
+code:
+- formalization/iut-packet-wall

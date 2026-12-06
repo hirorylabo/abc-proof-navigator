@@ -1,0 +1,28 @@
+id: source/ember-institute-kirtijoshi-abc
+kind: repository
+label: Ember-Institute/KirtiJoshi-abc
+locator:
+  url: https://github.com/Ember-Institute/KirtiJoshi-abc
+  repo: Ember-Institute/KirtiJoshi-abc
+origin: IUT Proof Explorer prior-art registry (see registry for the original row).
+retrieval:
+  status: unverified
+publication:
+- value: unknown
+  as_of: '2026-12-02'
+  method: The registry row makes no publication assessment.
+  checked_by: IUT registry importer
+registry:
+  source: source/hirorylabo-iut-proof-explorer
+  commit: 879a7365af262adb3b18d03a5b3dfe1528625d17
+  path: prior-art/registry.tsv
+  line: 30
+  branch: migration/lean-4.33.1-mathlib-0df444a
+  checked_sha: 110a33d878c4c83cbde4c34b1d22c11c2041e7a4
+  checked_date: '2026-12-02'
+  license: none
+  toolchain: v4.33.1
+  base: standalone
+  reuse: watch
+  topics:
+  - OTHER

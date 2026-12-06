@@ -1,0 +1,23 @@
+id: claim/iut-tensor-gap
+kind: theorem
+title:
+  en: Positivity of the tensorAut gap on initial theta data
+statement:
+  text: 0 < gap D for the tensorAut indeterminacy in the repository.
+  hypotheses: []
+  quantifiers: 'For each D : Iut.InitialThetaData.{0}.'
+stated_in:
+- source: source/hirorylabo-iut-proof-explorer
+  locator: Iut/WallEquiv/Ind2Orbit.lean — Iut.WallEquiv.gap_pos
+tracks:
+- track/iut
+status:
+  mathematical:
+  - value: partial-result
+    as_of: '2026-12-06'
+    checked_by: Codex, Navigator Phase 2
+    method: Read the declaration and its hypotheses in the pinned Lean file.
+    evidence:
+    - source/hirorylabo-iut-proof-explorer
+    limits: The quantifier covers genuine formal initial theta data. The chosen factor lattice automorphisms
+      enlarge the (Ind2) group; comparison with combined (Ind1) and (Ind2) remains open.

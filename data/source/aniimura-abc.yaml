@@ -1,0 +1,28 @@
+id: source/aniimura-abc
+kind: repository
+label: aniimura/ABC
+locator:
+  url: https://github.com/aniimura/ABC
+  repo: aniimura/ABC
+origin: IUT Proof Explorer prior-art registry (see registry for the original row).
+retrieval:
+  status: unverified
+publication:
+- value: unknown
+  as_of: '2026-12-02'
+  method: The registry row makes no publication assessment.
+  checked_by: IUT registry importer
+registry:
+  source: source/hirorylabo-iut-proof-explorer
+  commit: 879a7365af262adb3b18d03a5b3dfe1528625d17
+  path: prior-art/registry.tsv
+  line: 32
+  branch: main
+  checked_sha: 997922aa07e69f22f65dd8970f75f6d7f04165bf
+  checked_date: '2026-12-02'
+  license: none
+  toolchain: unknown
+  base: standalone
+  reuse: skip
+  topics:
+  - OTHER

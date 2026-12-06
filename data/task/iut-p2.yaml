@@ -1,0 +1,21 @@
+id: task/iut-p2
+title:
+  en: Problem 2. Galois and general packet index formulas
+tracks:
+- track/iut
+targets:
+- claim/iut-galois-packet-index
+sources:
+- source: source/hirorylabo-iut-proof-explorer
+  locator: OPEN_PROBLEMS.md, Problem 2.
+- source: source/hirorylabo-iut-proof-explorer
+  locator: Iut/WallEquiv/VcI.lean
+barriers:
+- The general discriminant comparison and its local-volume normalization remain open.
+done_when: Resolve PacketIndexFormulaGalois for its stated range or exhibit the obstruction; record the
+  scope of any extension to general packets.
+verify: Use the checks specified in the cited OPEN_PROBLEMS.md section. Build the resulting declaration
+  and inspect its exact type and axiom dependencies in IUT Proof Explorer.
+state: open
+code:
+- formalization/iut-packet-wall

@@ -1,0 +1,10 @@
+id: dependency/iut-variant-implies-abc-finiteness
+from: claim/iut-cor312-variant
+to: claim/abc-finiteness
+kind: conditionally-implies
+condition: Assume the concrete variant inequality holds for every Iut.InitialThetaData.{0}.
+basis: claimed
+evidence:
+- formalization/iut-variant-to-abc
+notes: Read from the pinned comparator signature. This edge concerns the finite-exceptional-set formulation.
+  A kernel audit has not been entered here.

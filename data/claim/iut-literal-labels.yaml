@@ -1,0 +1,24 @@
+id: claim/iut-literal-labels
+kind: theorem
+title:
+  en: Permitting all labels can only increase the local Ind2 term
+statement:
+  text: ind2Term D i p c ≤ ind2TermLit D i p c.
+  hypotheses: []
+  quantifiers: 'For each D : Iut.InitialThetaData.{0}. For every capsule index i, prime p and its label
+    tuple c.'
+stated_in:
+- source: source/hirorylabo-iut-proof-explorer
+  locator: Iut/WallEquiv/Unexplored.lean — Iut.WallEquiv.ind2Term_le_ind2TermLit
+tracks:
+- track/iut
+status:
+  mathematical:
+  - value: partial-result
+    as_of: '2026-12-06'
+    checked_by: Codex, Navigator Phase 2
+    method: Read the declaration and its hypotheses in the pinned Lean file.
+    evidence:
+    - source/hirorylabo-iut-proof-explorer
+    limits: The two terms use the selected-label and literal-union regions in the same formalization.
+      This inequality gives no equality criterion.

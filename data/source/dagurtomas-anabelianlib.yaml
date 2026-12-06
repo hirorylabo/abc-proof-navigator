@@ -1,0 +1,28 @@
+id: source/dagurtomas-anabelianlib
+kind: repository
+label: dagurtomas/AnabelianLib
+locator:
+  url: https://github.com/dagurtomas/AnabelianLib
+  repo: dagurtomas/AnabelianLib
+origin: IUT Proof Explorer prior-art registry (see registry for the original row).
+retrieval:
+  status: unverified
+publication:
+- value: unknown
+  as_of: '2026-12-02'
+  method: The registry row makes no publication assessment.
+  checked_by: IUT registry importer
+registry:
+  source: source/hirorylabo-iut-proof-explorer
+  commit: 879a7365af262adb3b18d03a5b3dfe1528625d17
+  path: prior-art/registry.tsv
+  line: 28
+  branch: main
+  checked_sha: d26c34120ea427340d8ee00ff8115e29efc7eb02
+  checked_date: '2026-12-02'
+  license: Apache-2.0
+  toolchain: v4.32.0-rc1
+  base: standalone
+  reuse: port
+  topics:
+  - STAGE4

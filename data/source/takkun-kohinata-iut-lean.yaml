@@ -1,0 +1,28 @@
+id: source/takkun-kohinata-iut-lean
+kind: repository
+label: Takkun-kohinata/IUT_LEAN
+locator:
+  url: https://github.com/Takkun-kohinata/IUT_LEAN
+  repo: Takkun-kohinata/IUT_LEAN
+origin: IUT Proof Explorer prior-art registry (see registry for the original row).
+retrieval:
+  status: unverified
+publication:
+- value: unknown
+  as_of: '2026-12-02'
+  method: The registry row makes no publication assessment.
+  checked_by: IUT registry importer
+registry:
+  source: source/hirorylabo-iut-proof-explorer
+  commit: 879a7365af262adb3b18d03a5b3dfe1528625d17
+  path: prior-art/registry.tsv
+  line: 22
+  branch: main
+  checked_sha: 9d56c46db270896876a83a484f857a7186a2a8bf
+  checked_date: '2026-12-02'
+  license: none
+  toolchain: v4.31.0
+  base: standalone
+  reuse: cite
+  topics:
+  - P5

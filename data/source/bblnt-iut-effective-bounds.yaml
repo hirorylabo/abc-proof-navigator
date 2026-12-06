@@ -1,0 +1,28 @@
+id: source/bblnt-iut-effective-bounds
+kind: repository
+label: bblnt/IUT-Effective-Bounds
+locator:
+  url: https://github.com/bblnt/IUT-Effective-Bounds
+  repo: bblnt/IUT-Effective-Bounds
+origin: IUT Proof Explorer prior-art registry (see registry for the original row).
+retrieval:
+  status: unverified
+publication:
+- value: unknown
+  as_of: '2026-12-04'
+  method: The registry row makes no publication assessment.
+  checked_by: IUT registry importer
+registry:
+  source: source/hirorylabo-iut-proof-explorer
+  commit: 879a7365af262adb3b18d03a5b3dfe1528625d17
+  path: prior-art/registry.tsv
+  line: 73
+  branch: main
+  checked_sha: 66d82c59107da74ed1e545fdf48dd8cd8d6250c8
+  checked_date: '2026-12-04'
+  license: none
+  toolchain: python
+  base: standalone
+  reuse: cite
+  topics:
+  - STAGE5

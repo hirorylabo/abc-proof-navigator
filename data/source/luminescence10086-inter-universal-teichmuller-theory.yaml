@@ -1,0 +1,28 @@
+id: source/luminescence10086-inter-universal-teichmuller-theory
+kind: repository
+label: Luminescence10086/Inter-universal-Teichmuller-Theory
+locator:
+  url: https://github.com/Luminescence10086/Inter-universal-Teichmuller-Theory
+  repo: Luminescence10086/Inter-universal-Teichmuller-Theory
+origin: IUT Proof Explorer prior-art registry (see registry for the original row).
+retrieval:
+  status: unverified
+publication:
+- value: unknown
+  as_of: '2026-12-02'
+  method: The registry row makes no publication assessment.
+  checked_by: IUT registry importer
+registry:
+  source: source/hirorylabo-iut-proof-explorer
+  commit: 879a7365af262adb3b18d03a5b3dfe1528625d17
+  path: prior-art/registry.tsv
+  line: 20
+  branch: main
+  checked_sha: 23c9ecff14efab4f1b4228b600b823912aaeca83
+  checked_date: '2026-12-02'
+  license: none
+  toolchain: v4.34.0
+  base: standalone
+  reuse: cite
+  topics:
+  - P5

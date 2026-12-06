@@ -1,0 +1,24 @@
+id: claim/iut-packet-wall
+kind: theorem
+title:
+  en: Packet-volume formulation of SSIneq
+statement:
+  text: SSIneq D is equivalent to (sFactor (nC D) − 1) · absLogQ ≤ (sum of hullPacket D i vQ over i and
+    places vQ) / nC D.
+  hypotheses: []
+  quantifiers: 'For each D : Iut.InitialThetaData.{0}.'
+stated_in:
+- source: source/hirorylabo-iut-proof-explorer
+  locator: Iut/WallEquiv/VcI.lean — Iut.WallEquiv.ssIneq_iff_packets
+tracks:
+- track/iut
+status:
+  mathematical:
+  - value: partial-result
+    as_of: '2026-12-06'
+    checked_by: Codex, Navigator Phase 2
+    method: Read the declaration and its hypotheses in the pinned Lean file.
+    evidence:
+    - source/hirorylabo-iut-proof-explorer
+    limits: hullPacket uses the repository’s global container and its volume conventions. Local shell,
+      order and archimedean terms are the subjects of Problems 1, 2 and 4.

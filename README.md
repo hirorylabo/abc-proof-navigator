@@ -5,10 +5,11 @@
 A research map of the approaches to the abc conjecture, for humans and AI agents: claims,
 sources, formal developments, audits, open tasks and failed attempts, each with its evidence.
 
-**Status:** private, pre-alpha, Phase 1 of 9 (Foundation). The eight track records are stubs and
-every source record is an unverified candidate. Nothing here states that the abc conjecture,
-IUT or any other route is settled. [Roadmap](ROADMAP.md) · [Handoff](HANDOFF.md) ·
-[日本語](README.ja.md)
+**Private, pre-alpha.** The [IUT track](data/track/iut.yaml) links the comparator, local
+indeterminacy results and eight open problems to a pinned research revision. The other seven
+tracks are stubs. Phase 2 is partial while the public LANA fork is on hold.
+[Inheritance and verification](INVENTORY.md#7-phase-2-inheritance) · [Roadmap](ROADMAP.md) ·
+[Handoff](HANDOFF.md) · [日本語](README.ja.md)
 
 ## What it is
 

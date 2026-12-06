@@ -1,0 +1,28 @@
+id: claim/iut-galois-packet-index
+kind: conjecture
+title:
+  en: Index formula for a Galois diagonal packet
+statement:
+  text: 'orderVol p (fun _ : Fin m => Place.finite w) = −((m − 1)/2) · differentExponent K w · log p,
+    with m coerced to ℝ before subtraction.'
+  hypotheses:
+  - residueChar w = p.
+  - The completion at w is Galois over ℚ_p.
+  quantifiers: 'For a prime p, a finite place w of K and m : ℕ, as quantified in the source.'
+stated_in:
+- source: source/hirorylabo-iut-proof-explorer
+  locator: Iut/WallEquiv/VcI.lean — Iut.LocalConstruct.PacketIndexFormulaGalois.
+- source: source/hirorylabo-iut-proof-explorer
+  locator: OPEN_PROBLEMS.md, Problem 2.
+tracks:
+- track/iut
+status:
+  mathematical:
+  - value: conjecture
+    as_of: '2026-12-06'
+    checked_by: Codex, Navigator Phase 2
+    method: Read the target and open scope in the pinned research tree.
+    evidence:
+    - source/hirorylabo-iut-proof-explorer
+    limits: 'The definition admits every m : ℕ. The open target must be checked at boundary values before
+      specializing it.'
