@@ -8,7 +8,8 @@
 - Repository / working directory: `hirorylabo/abc-proof-navigator` (private)
 - Branch: `claude/project-thread-mp2sfa`, pull request to `main`. `main` holds only an empty
   root commit, so the pull request shows all of Phase 1.
-- Commit(s): see the Phase 1 pull request
+- Commit(s): `196b4a63f451dde34b52fba7cfe29403485f9df6b501e839570af555e14cc65b` (Phase 1), on the
+  empty root `a57223c4`; pull request #1 to `main`
 - Object format: SHA-256. The repository was created that way on GitHub, so the local clone
   needs Git 2.29 or later, and SHA-1 repositories cannot be added as submodules.
 - Upstream references: `hirorylabo/iut-proof-explorer` research branch at `879a7365` (read
@@ -64,6 +65,7 @@
 | Validator tests | `python3 -m unittest discover -s tests` | 29 tests, all passed | run in this session |
 | Schemas against the 2020-12 meta-schema | `Draft202012Validator.check_schema`, inside `validate.py` | passed | same run |
 | Master plan copy | `sha256sum` of the copy and of the upload | identical | this session |
+| Clean checkout | `git clone --depth 1` of the pushed branch from GitHub, then `./scripts/check.sh` | exit 0 at `196b4a63` | this session |
 | Environment | Linux cloud session, Python 3.13.18, jsonschema 4.26.0, PyYAML 6.0.1 | | |
 
 Not run: any Lean build (there is no Lean code here); reachability of external links (the

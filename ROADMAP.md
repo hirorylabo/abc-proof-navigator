@@ -8,7 +8,7 @@ every phase.
 
 | Phase | Goal | Depends on | Status | Basis |
 |---|---|---|---|---|
-| 1 | Foundation | none | done, in review | Criteria below; the Phase 1 pull request awaits the owner's review |
+| 1 | Foundation | none | done, in review | Criteria below; pull request #1 awaits the owner's review |
 | 2 | LANA integration and asset migration | 1 | pending | Can start. The fork and upstream contributions need the owner's decision first (below) |
 | 3 | Core research tracks A to D | 1, 2 | pending | |
 | 4 | Expand the landscape, E to H | 1 | pending | Can start now; the schemas are fixed |
