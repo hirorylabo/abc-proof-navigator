@@ -1,0 +1,14 @@
+id: track/ai-formalization
+code: H
+name:
+  en: "AI-assisted formal mathematics"
+  ja: "AI 支援の形式数学"
+kind: cross-cutting
+summary:
+  en: >-
+    Lean 4, Mathlib and Formal Conjectures; formalization, proof search and independent audit with AI agents, across all routes. A means of checking, not a mathematical route of its own.
+  ja: >-
+    Lean 4、Mathlib、Formal Conjectures。AI エージェントによる形式化・証明探索・独立監査を、全ルートに横断して扱う。数学的な研究ルートではなく、検証の手段。
+data_status: stub
+provenance: >-
+  ABC_PROOF_NAVIGATOR_MASTER_PLAN.md section 3 (2026-12-06). Names and scope only; not yet checked against primary sources.

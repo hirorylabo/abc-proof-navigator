@@ -1,0 +1,17 @@
+id: claim/example-conjecture
+kind: conjecture
+title:
+  en: Example conjecture (test fixture)
+statement:
+  text: Every example object has property P.
+  hypotheses:
+    - X is an example object.
+  quantifiers: "∀ X"
+tracks:
+  - track/example-track
+status:
+  mathematical:
+    - value: conjecture
+      as_of: "2026-01-01"
+      method: Test fixture.
+      checked_by: test suite

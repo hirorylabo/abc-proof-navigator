@@ -1,0 +1,15 @@
+id: source/example-repo
+kind: repository
+locator:
+  url: https://example.org/repo
+  repo: example/repo
+  commit: 0123456789abcdef0123456789abcdef01234567
+license: Apache-2.0
+origin: tests/fixtures/valid (test fixture)
+retrieval:
+  status: unverified
+publication:
+  - value: unknown
+    as_of: "2026-01-01"
+    method: Test fixture.
+    checked_by: test suite

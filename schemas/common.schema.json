@@ -1,0 +1,222 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://abc-proof-navigator.invalid/schemas/common.schema.json",
+  "title": "Shared definitions for ABC Proof Navigator records",
+  "description": "Identifiers, dates, localized text and the four status axes of RESEARCH_POLICY.md section 4. Every record lives in data/<type>/<slug>.yaml and its id is <type>/<slug>.",
+  "$defs": {
+    "text": {
+      "type": "string",
+      "minLength": 1
+    },
+    "textList": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/text"
+      }
+    },
+    "date": {
+      "type": "string",
+      "format": "date",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+    },
+    "url": {
+      "type": "string",
+      "pattern": "^https?://[^\\s]+$"
+    },
+    "gitSha": {
+      "description": "A full commit id: 40 hex digits (SHA-1 repositories) or 64 (SHA-256 repositories, such as this one).",
+      "type": "string",
+      "pattern": "^(?:[0-9a-f]{40}|[0-9a-f]{64})$"
+    },
+    "slugPattern": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:[-.][a-z0-9]+)*$"
+    },
+    "anyId": {
+      "type": "string",
+      "pattern": "^(track|claim|source|dependency|formalization|audit|task|attempt)/[a-z0-9]+(?:[-.][a-z0-9]+)*$"
+    },
+    "trackId": {
+      "type": "string",
+      "pattern": "^track/[a-z0-9]+(?:[-.][a-z0-9]+)*$"
+    },
+    "claimId": {
+      "type": "string",
+      "pattern": "^claim/[a-z0-9]+(?:[-.][a-z0-9]+)*$"
+    },
+    "sourceId": {
+      "type": "string",
+      "pattern": "^source/[a-z0-9]+(?:[-.][a-z0-9]+)*$"
+    },
+    "dependencyId": {
+      "type": "string",
+      "pattern": "^dependency/[a-z0-9]+(?:[-.][a-z0-9]+)*$"
+    },
+    "formalizationId": {
+      "type": "string",
+      "pattern": "^formalization/[a-z0-9]+(?:[-.][a-z0-9]+)*$"
+    },
+    "auditId": {
+      "type": "string",
+      "pattern": "^audit/[a-z0-9]+(?:[-.][a-z0-9]+)*$"
+    },
+    "taskId": {
+      "type": "string",
+      "pattern": "^task/[a-z0-9]+(?:[-.][a-z0-9]+)*$"
+    },
+    "attemptId": {
+      "type": "string",
+      "pattern": "^attempt/[a-z0-9]+(?:[-.][a-z0-9]+)*$"
+    },
+    "evidenceRef": {
+      "description": "A record id, or a URL when no record exists yet.",
+      "anyOf": [
+        {
+          "$ref": "#/$defs/anyId"
+        },
+        {
+          "$ref": "#/$defs/url"
+        }
+      ]
+    },
+    "evidenceList": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/evidenceRef"
+      }
+    },
+    "localized": {
+      "type": "object",
+      "required": [
+        "en"
+      ],
+      "properties": {
+        "en": {
+          "$ref": "#/$defs/text"
+        },
+        "ja": {
+          "$ref": "#/$defs/text"
+        }
+      },
+      "additionalProperties": false
+    },
+    "assertionBase": {
+      "description": "One dated status statement with who checked it, how, on what evidence and with what limits. A list of these is kept per axis, so concurrent values (for example proof-claimed and disputed) and history (until) are not collapsed into one label.",
+      "type": "object",
+      "required": [
+        "value",
+        "as_of",
+        "method",
+        "checked_by"
+      ],
+      "properties": {
+        "value": true,
+        "as_of": {
+          "$ref": "#/$defs/date"
+        },
+        "until": {
+          "$ref": "#/$defs/date"
+        },
+        "target_version": {
+          "$ref": "#/$defs/text"
+        },
+        "method": {
+          "$ref": "#/$defs/text"
+        },
+        "checked_by": {
+          "$ref": "#/$defs/text"
+        },
+        "evidence": {
+          "$ref": "#/$defs/evidenceList"
+        },
+        "limits": {
+          "$ref": "#/$defs/text"
+        }
+      }
+    },
+    "publicationStatus": {
+      "enum": [
+        "unknown",
+        "unpublished",
+        "preprint",
+        "peer-reviewed",
+        "revised",
+        "withdrawn"
+      ]
+    },
+    "mathematicalStatus": {
+      "enum": [
+        "conjecture",
+        "proof-claimed",
+        "partial-result",
+        "conditional-result",
+        "established-theorem",
+        "disputed",
+        "refuted"
+      ]
+    },
+    "formalizationStatus": {
+      "enum": [
+        "unknown",
+        "not-formalized",
+        "statement-formalized",
+        "partially-formalized",
+        "conditional-proof",
+        "kernel-checked",
+        "independently-reproduced"
+      ]
+    },
+    "semanticAuditStatus": {
+      "enum": [
+        "not-audited",
+        "statement-compared",
+        "assumptions-checked",
+        "axiom-dependencies-checked",
+        "independently-reviewed"
+      ]
+    },
+    "publicationAssertion": {
+      "$ref": "#/$defs/assertionBase",
+      "properties": {
+        "value": {
+          "$ref": "#/$defs/publicationStatus"
+        }
+      },
+      "unevaluatedProperties": false
+    },
+    "mathematicalAssertion": {
+      "$ref": "#/$defs/assertionBase",
+      "properties": {
+        "value": {
+          "$ref": "#/$defs/mathematicalStatus"
+        }
+      },
+      "unevaluatedProperties": false
+    },
+    "formalizationAssertion": {
+      "$ref": "#/$defs/assertionBase",
+      "properties": {
+        "value": {
+          "$ref": "#/$defs/formalizationStatus"
+        }
+      },
+      "unevaluatedProperties": false
+    },
+    "sourceRef": {
+      "description": "A pointer into a source: which record, and where inside it.",
+      "type": "object",
+      "required": [
+        "source"
+      ],
+      "properties": {
+        "source": {
+          "$ref": "#/$defs/sourceId"
+        },
+        "locator": {
+          "$ref": "#/$defs/text"
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

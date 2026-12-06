@@ -1,0 +1,20 @@
+id: source/arxiv-2410.12234
+kind: paper
+label: "Exceptional set paper (candidate)"
+locator:
+  url: https://arxiv.org/abs/2410.12234
+  arxiv: "2410.12234"
+prior_art_note: >-
+  hirorylabo/iut-proof-explorer PRIOR_ART.md section 6 screened b-mehta/ABC-Exceptions (Lean, abc
+  without IUT). Whether that repository formalizes this paper was not checked.
+tracks:
+  - track/analytic
+origin: >-
+  ABC_PROOF_NAVIGATOR_MASTER_PLAN.md section 3.1, candidate list (to be verified).
+retrieval:
+  status: unverified
+publication:
+  - value: unknown
+    as_of: "2026-12-06"
+    method: Not checked in Phase 1.
+    checked_by: Claude, Phase 1 session

@@ -1,0 +1,22 @@
+id: source/sfingali-joshi-abc-formalization
+kind: repository
+label: "Joshi formalization (candidate)"
+locator:
+  url: https://github.com/sfingali/joshi-abc-formalization
+  repo: sfingali/joshi-abc-formalization
+prior_art_note: >-
+  Already a row of hirorylabo/iut-proof-explorer prior-art/registry.tsv (reuse: watch, topic OTHER,
+  checked_sha 645d91d561c8fd572af68d8e2be316e7cd5f4e4d on 2026-12-04, license recorded as none,
+  toolchain v4.28.0). Recorded by an earlier session; not re-checked here.
+tracks:
+  - track/joshi-ats
+  - track/ai-formalization
+origin: >-
+  ABC_PROOF_NAVIGATOR_MASTER_PLAN.md section 3.1, candidate list (to be verified).
+retrieval:
+  status: unverified
+publication:
+  - value: unknown
+    as_of: "2026-12-06"
+    method: Not checked in Phase 1.
+    checked_by: Claude, Phase 1 session

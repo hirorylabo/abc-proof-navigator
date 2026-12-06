@@ -1,0 +1,31 @@
+id: claim/example-lemma
+kind: lemma
+title:
+  en: Example lemma (test fixture)
+statement:
+  text: If H holds, then every example object has property P.
+  hypotheses:
+    - H holds.
+  quantifiers: "∀ X"
+stated_in:
+  - source: source/example-paper
+    locator: Lemma 1
+abc_formulation: claim/example-conjecture
+tracks:
+  - track/example-track
+status:
+  mathematical:
+    - value: proof-claimed
+      as_of: "2026-01-01"
+      until: "2026-02-01"
+      method: Test fixture.
+      checked_by: test suite
+      evidence:
+        - source/example-paper
+    - value: conditional-result
+      as_of: "2026-02-01"
+      method: Test fixture.
+      checked_by: test suite
+      evidence:
+        - source/example-paper
+        - audit/example-audit

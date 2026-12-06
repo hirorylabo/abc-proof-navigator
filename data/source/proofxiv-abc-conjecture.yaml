@@ -1,0 +1,17 @@
+id: source/proofxiv-abc-conjecture
+kind: website
+label: "Related service (candidate)"
+locator:
+  url: https://proofxiv.org/problems/abc-conjecture-abc
+prior_art_note: Not in hirorylabo/iut-proof-explorer prior-art/registry.tsv or PRIOR_ART.md (checked 2026-12-06).
+tracks:
+  - track/ai-formalization
+origin: >-
+  ABC_PROOF_NAVIGATOR_MASTER_PLAN.md section 3.1, candidate list (to be verified).
+retrieval:
+  status: unverified
+publication:
+  - value: unknown
+    as_of: "2026-12-06"
+    method: Not checked in Phase 1.
+    checked_by: Claude, Phase 1 session

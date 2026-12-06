@@ -1,0 +1,22 @@
+id: source/formal-conjectures
+kind: repository
+label: "formal-conjectures ABC.abc"
+locator:
+  url: https://github.com/google-deepmind/formal-conjectures/blob/1646ca16afd6cc7a693d3bdc9f066c4d3cc01a89/FormalConjectures/Wikipedia/ABC.lean
+  repo: google-deepmind/formal-conjectures
+  commit: 1646ca16afd6cc7a693d3bdc9f066c4d3cc01a89
+license: Apache-2.0
+prior_art_note: >-
+  The license is taken from the notice copied into Comparator/Challenge.lean; the repository
+  itself was not opened in Phase 1.
+tracks:
+  - track/ai-formalization
+origin: >-
+  hirorylabo/iut-proof-explorer@879a7365 Comparator/Challenge.lean, which copies ABC.abc and ABC.radical verbatim from this commit with their Apache-2.0 notice.
+retrieval:
+  status: unverified
+publication:
+  - value: unknown
+    as_of: "2026-12-06"
+    method: Not checked in Phase 1.
+    checked_by: Claude, Phase 1 session

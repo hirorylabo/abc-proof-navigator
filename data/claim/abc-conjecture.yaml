@@ -1,0 +1,47 @@
+id: claim/abc-conjecture
+kind: conjecture
+title:
+  en: The abc conjecture
+  ja: ABC 予想
+statement:
+  text: >-
+    For every ε > 0 there is a constant C_ε > 0 such that every triple of positive
+    integers (a, b, c) with a + b = c and gcd(a, b) = 1 satisfies
+    c ≤ C_ε · rad(abc)^(1+ε), where rad(n) is the product of the distinct primes dividing n.
+  hypotheses:
+    - a, b and c are positive integers.
+    - a + b = c.
+    - gcd(a, b) = 1, so that a, b and c are pairwise coprime.
+  quantifiers: "∀ ε > 0, ∃ C_ε > 0, ∀ (a, b, c) as above"
+  constants: C_ε depends only on ε.
+  latex: >-
+    \forall \varepsilon>0\ \exists C_\varepsilon>0\ \forall (a,b,c):\quad
+    c \le C_\varepsilon \operatorname{rad}(abc)^{1+\varepsilon}
+formulations:
+  - label: formal-conjectures ABC.abc (finiteness form)
+    text: >-
+      For every real ε > 0, the set of triples (a, b, c) of natural numbers with 0 < a, 0 < b,
+      0 < c, {a, b, c} pairwise coprime, a + b = c and rad(abc)^(1+ε) < c is finite.
+    stated_in:
+      source: source/formal-conjectures
+      locator: FormalConjectures/Wikipedia/ABC.lean, theorem ABC.abc
+    comparison: >-
+      Not compared here. The quantifiers differ in form (a finite exceptional set and a strict
+      inequality, against a constant C_ε). The relation between the two forms is recorded with
+      evidence in Phase 7. The text above was read from the verbatim copy in
+      hirorylabo/iut-proof-explorer@879a7365 Comparator/Challenge.lean, not from formal-conjectures
+      itself.
+status:
+  mathematical:
+    - value: conjecture
+      as_of: "2026-12-06"
+      method: >-
+        Common name and status of the statement. Claims that it has been settled, and the
+        disputes about them, are recorded in Phase 3 with their sources.
+      checked_by: Claude, Phase 1 session
+      limits: >-
+        The absence of other statuses in this record is not a judgment on any claim; Phase 3
+        adds them with sources.
+notes: >-
+  The common target of every track (PROJECT_CONTEXT.md). Statement as in the master plan,
+  section 3.2; the original sources are added in Phase 3 after verification.

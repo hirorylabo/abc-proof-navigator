@@ -1,0 +1,123 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://abc-proof-navigator.invalid/schemas/claim.schema.json",
+  "title": "Claim / Theorem / Lemma / Conjecture",
+  "description": "A mathematical statement with explicit hypotheses and quantifiers, a pointer to where it is stated, and its mathematical status. Formalization and audit status live in formalization and audit records, not here.",
+  "type": "object",
+  "required": [
+    "id",
+    "kind",
+    "title",
+    "statement",
+    "status"
+  ],
+  "properties": {
+    "id": {
+      "$ref": "common.schema.json#/$defs/claimId"
+    },
+    "kind": {
+      "enum": [
+        "conjecture",
+        "theorem",
+        "proposition",
+        "lemma",
+        "corollary",
+        "claim",
+        "definition"
+      ]
+    },
+    "title": {
+      "$ref": "common.schema.json#/$defs/localized"
+    },
+    "statement": {
+      "type": "object",
+      "required": [
+        "text",
+        "hypotheses",
+        "quantifiers"
+      ],
+      "properties": {
+        "text": {
+          "$ref": "common.schema.json#/$defs/text"
+        },
+        "hypotheses": {
+          "$ref": "common.schema.json#/$defs/textList"
+        },
+        "quantifiers": {
+          "$ref": "common.schema.json#/$defs/text"
+        },
+        "constants": {
+          "$ref": "common.schema.json#/$defs/text"
+        },
+        "latex": {
+          "$ref": "common.schema.json#/$defs/text"
+        }
+      },
+      "additionalProperties": false
+    },
+    "stated_in": {
+      "type": "array",
+      "items": {
+        "$ref": "common.schema.json#/$defs/sourceRef"
+      }
+    },
+    "formulations": {
+      "description": "Other formulations of the same statement (for example a library's). Not assumed equivalent: comparison says what has been compared.",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "label",
+          "text",
+          "stated_in",
+          "comparison"
+        ],
+        "properties": {
+          "label": {
+            "$ref": "common.schema.json#/$defs/text"
+          },
+          "text": {
+            "$ref": "common.schema.json#/$defs/text"
+          },
+          "stated_in": {
+            "$ref": "common.schema.json#/$defs/sourceRef"
+          },
+          "comparison": {
+            "$ref": "common.schema.json#/$defs/text"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "abc_formulation": {
+      "description": "The abc formulation this claim is about or relates to, when it is not the claim itself.",
+      "$ref": "common.schema.json#/$defs/claimId"
+    },
+    "tracks": {
+      "type": "array",
+      "items": {
+        "$ref": "common.schema.json#/$defs/trackId"
+      }
+    },
+    "status": {
+      "type": "object",
+      "required": [
+        "mathematical"
+      ],
+      "properties": {
+        "mathematical": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "common.schema.json#/$defs/mathematicalAssertion"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "notes": {
+      "$ref": "common.schema.json#/$defs/text"
+    }
+  },
+  "additionalProperties": false
+}

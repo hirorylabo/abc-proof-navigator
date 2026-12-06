@@ -1,0 +1,14 @@
+id: track/vojta
+code: F
+name:
+  en: "Vojta / Diophantine geometry"
+  ja: "Vojta / ディオファントス幾何学"
+kind: approach
+summary:
+  en: >-
+    Vojta's conjectures, height theory, Nevanlinna theory, weak forms of abc, and arithmetic geometry.
+  ja: >-
+    Vojta 予想、高さの理論、ネヴァンリンナ理論、弱い ABC、数論幾何学。
+data_status: stub
+provenance: >-
+  ABC_PROOF_NAVIGATOR_MASTER_PLAN.md section 3 (2026-12-06). Names and scope only; not yet checked against primary sources.

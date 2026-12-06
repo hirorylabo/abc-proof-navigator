@@ -1,0 +1,21 @@
+id: formalization/example-lemma-lean
+claim: claim/example-lemma
+repo: source/example-repo
+commit: 0123456789abcdef0123456789abcdef01234567
+language: lean4
+toolchain: leanprover/lean4:v0.0.0
+library_pins:
+  mathlib: v0.0.0
+files:
+  - Example/Lemma.lean
+declarations:
+  - Example.lemma
+correspondence: faithful
+status:
+  formalization:
+    - value: kernel-checked
+      as_of: "2026-01-03"
+      method: Test fixture.
+      checked_by: test suite
+      evidence:
+        - audit/example-audit

@@ -1,0 +1,14 @@
+id: track/analytic
+code: E
+name:
+  en: "Analytic number theory"
+  ja: "解析的整数論"
+kind: approach
+summary:
+  en: >-
+    Exceptional sets, sieve methods, Fourier analysis and the geometry of numbers, including work of Bernert, Browning and others.
+  ja: >-
+    例外集合、篩法、フーリエ解析、数の幾何学。Bernert、Browning らの仕事を含む。
+data_status: stub
+provenance: >-
+  ABC_PROOF_NAVIGATOR_MASTER_PLAN.md section 3 (2026-12-06). Names and scope only; not yet checked against primary sources.

@@ -1,0 +1,13 @@
+id: track/example-track
+code: Z
+name:
+  en: Example track (test fixture)
+kind: approach
+summary:
+  en: Invented for the validator tests.
+key_claims:
+  - claim/example-lemma
+open_tasks:
+  - task/example-task
+data_status: stub
+provenance: tests/fixtures/valid (test fixture, not research data)

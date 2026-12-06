@@ -1,0 +1,156 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://abc-proof-navigator.invalid/schemas/audit.schema.json",
+  "title": "Audit",
+  "description": "What was actually run against a formalization, where, with what result and what it does not show. A timeout is its own result, not a failed proof.",
+  "type": "object",
+  "required": [
+    "id",
+    "target",
+    "commit",
+    "kind",
+    "performed_on",
+    "performed_by",
+    "independent",
+    "environment",
+    "commands",
+    "result",
+    "limits"
+  ],
+  "properties": {
+    "id": {
+      "$ref": "common.schema.json#/$defs/auditId"
+    },
+    "target": {
+      "$ref": "common.schema.json#/$defs/formalizationId"
+    },
+    "commit": {
+      "$ref": "common.schema.json#/$defs/gitSha"
+    },
+    "kind": {
+      "enum": [
+        "build",
+        "axioms",
+        "semantic",
+        "full"
+      ]
+    },
+    "performed_on": {
+      "$ref": "common.schema.json#/$defs/date"
+    },
+    "performed_by": {
+      "$ref": "common.schema.json#/$defs/text"
+    },
+    "independent": {
+      "description": "True when performed by someone other than the formalization's authors, from a clean checkout.",
+      "type": "boolean"
+    },
+    "environment": {
+      "type": "object",
+      "required": [
+        "toolchain"
+      ],
+      "properties": {
+        "toolchain": {
+          "$ref": "common.schema.json#/$defs/text"
+        },
+        "machine": {
+          "$ref": "common.schema.json#/$defs/text"
+        },
+        "cache": {
+          "description": "Whether build outputs were restored from a cache. Restoring a cache is not a kernel re-check.",
+          "$ref": "common.schema.json#/$defs/text"
+        }
+      },
+      "additionalProperties": false
+    },
+    "commands": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "common.schema.json#/$defs/text"
+      }
+    },
+    "result": {
+      "enum": [
+        "pass",
+        "fail",
+        "partial",
+        "timeout",
+        "not-run"
+      ]
+    },
+    "axioms": {
+      "description": "Axioms reported by #print axioms for the audited declarations.",
+      "$ref": "common.schema.json#/$defs/textList"
+    },
+    "semantic": {
+      "type": "object",
+      "required": [
+        "level"
+      ],
+      "properties": {
+        "level": {
+          "$ref": "common.schema.json#/$defs/semanticAuditStatus"
+        },
+        "compared_with": {
+          "$ref": "common.schema.json#/$defs/sourceRef"
+        },
+        "findings": {
+          "$ref": "common.schema.json#/$defs/text"
+        }
+      },
+      "additionalProperties": false
+    },
+    "log": {
+      "$ref": "common.schema.json#/$defs/text"
+    },
+    "limits": {
+      "$ref": "common.schema.json#/$defs/text"
+    }
+  },
+  "additionalProperties": false,
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "enum": [
+              "axioms",
+              "full"
+            ]
+          },
+          "result": {
+            "const": "pass"
+          }
+        },
+        "required": [
+          "kind",
+          "result"
+        ]
+      },
+      "then": {
+        "required": [
+          "axioms"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "semantic"
+          }
+        },
+        "required": [
+          "kind"
+        ]
+      },
+      "then": {
+        "required": [
+          "semantic"
+        ]
+      }
+    }
+  ]
+}
