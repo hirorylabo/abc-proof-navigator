@@ -7,8 +7,8 @@ Updated 2026-12-06 JST. Private repository `hirorylabo/abc-proof-navigator`, bra
 The Phase 2 data, importer, tests and operating instructions are at
 `953d363e8e9d46c4ddb3fc70553c92f7da29ab1029e342d3f9b78fdf7c8858e1` (SHA-256).
 
-**Phase 2 is partial.** The private migration is complete on this branch. The owner deferred
-creation of a formal LANA fork until the publication decision. The research pin is
+**Phase 2 is partial.** The migration is complete on this branch. The owner decided on
+2026-12-07 that no formal LANA fork is made. The research pin is
 `879a7365af262adb3b18d03a5b3dfe1528625d17` (SHA-1). Its upstream base matches
 `lana-agents/iut` main as checked on December 6. See the [inventory](INVENTORY.md#7-phase-2-inheritance)
 for the Git relationships, original modules, licenses and setup for a future fork.
@@ -54,9 +54,32 @@ reported in [the inventory](INVENTORY.md#7-phase-2-inheritance). This execution 
 pinned source; it did not run Lean, compare the IUT papers or reproduce an axiom audit.
 It adds no result on Wall, SSIneq, Corollary 3.12 or abc.
 
+## Release preparation for v0.1.0-beta (branch `claude/release-v0.1.0-beta`)
+
+Prepared 2026-12-07 on top of PR #2. It adds `LICENSE` (Apache-2.0), `LICENSE-DATA`
+(CC BY 4.0), `CITATION.cff` and `RELEASE_NOTES.md`; updates README.md, README.ja.md,
+ROADMAP.md and INVENTORY.md section 6 to the owner's decisions of 2026-12-07. It does not
+change `data/`, the visibility, tags or releases. The `v0.1.0-beta` release is separate from
+Phase 9, and no phase status changed.
+
+TODO on the publication day (planned 2026-12-10), after the owner publishes
+`iut-proof-explorer`:
+
+- [ ] Replace the research pin `879a7365af262adb3b18d03a5b3dfe1528625d17` and the private
+  repository coordinate in `data/` (IUT track, formalizations, the research-repository source,
+  AGENTS.md section 7) with `https://github.com/hirorylabo/iut-proof-explorer` and the new
+  SHA of the same tree; rerun
+  `python3 scripts/import_iut_registry.py ../iut-proof-explorer <new-sha> --check` and
+  `./scripts/check.sh`.
+- [ ] Update the wording that says the repositories are private (README, PROJECT_CONTEXT.md,
+  AGENTS.md section 2) and the Related repositories entry.
+- [ ] Merge PR #2 and this PR (owner's decision), then change the repository visibility.
+- [ ] Add `date-released` to `CITATION.cff`.
+- [ ] Create the `v0.1.0-beta` tag and the GitHub release (pre-release) from `RELEASE_NOTES.md`.
+
 ## Next execution
 
-The owner reviews the private Navigator PR and decides its merge. To reproduce this work,
+The owner reviews the Navigator PRs and decides their merge. To reproduce the Phase 2 work,
 use [AGENTS.md §7](AGENTS.md#7-updating-the-iut-index). For a later execution see the
-[roadmap](ROADMAP.md). The fork remains deferred. Problem 8(c) steps 3 and 4 are mathematically
-open, and work on step 3 is on hold in the separate IUT project.
+[roadmap](ROADMAP.md). No LANA fork will be made (owner, 2026-12-07). Problem 8(c) steps 3 and
+4 are mathematically open, and work on step 3 is on hold in the separate IUT project.

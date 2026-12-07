@@ -102,19 +102,23 @@ formal-conjectures (track H).
 
 None of these blocks Phase 1.
 
-1. **LANA fork (Phase 2).** Decided: on hold until publication is approved (the owner's
-   decision, 2026-12-06). Creating it publishes a public repository. Until the public-release
-   gate passes, the Navigator cross-references the private `iut-proof-explorer` instead.
+1. **LANA fork (Phase 2).** Decided (2026-12-07): no formal fork is made. The IUT research is
+   published as a new independent repository, `hirorylabo/iut-proof-explorer` (not a GitHub
+   fork), which refers to `lana-agents/iut` by pinned commits. This settles the hold of
+   2026-12-06.
 2. **Upstream contributions (master plan section 2.1).** Pull requests, issues and pushes to
    upstream are prohibited by the project rules. Any change is the owner's decision.
-3. **License of this repository.** Needed before any release (Phase 9). One option is Apache-2.0
-   for code, as upstream and Mathlib use, and CC BY 4.0 for data and text.
-4. **Hosting of the web portal (Phase 5).** On a free personal account, GitHub Pages serves public
-   repositories only; Pages for a private repository needs a paid plan, and the site is public
-   even then. Build and check locally until the release decision.
+3. **License of this repository.** Decided (2026-12-07): Apache-2.0 for code (`scripts/`,
+   `schemas/`, `tests/`, `requirements.txt` and similar), CC BY 4.0 for data (`data/`) and
+   documents (`*.md`). See `LICENSE` and `LICENSE-DATA`.
+4. **Hosting of the web portal (Phase 5).** Not decided. On a free personal account, GitHub
+   Pages serves public repositories only, so it is available once this repository is public.
    [GitHub's plans](https://docs.github.com/en/get-started/learning-about-github/githubs-plans)
-5. **Commit metadata in the history of `iut-proof-explorer`.** Its review limits what can be
-   migrated together with history. The Navigator's own commits are made under a generic name.
+5. **Commit metadata in the history of `iut-proof-explorer`.** Decided (2026-12-07): the
+   public repository is published from a history with the author email replaced by a noreply
+   address, so commit SHAs change while the tree stays the same; the previous private
+   repository is kept as `iut-proof-explorer-private`. The Navigator's own commits are made
+   under a generic name.
 
 ## 7. Phase 2 inheritance
 
