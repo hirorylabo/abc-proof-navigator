@@ -1,0 +1,20 @@
+id: task/iut-p3
+title:
+  en: Problem 3. Shell exponent at wild and dyadic places
+tracks:
+- track/iut
+targets:
+- claim/iut-ind2-formula
+- claim/iut-tensor-gap
+sources:
+- source: source/hirorylabo-iut-proof-explorer
+  locator: OPEN_PROBLEMS.md, Problem 3.
+- source: source/hirorylabo-iut-proof-explorer
+  locator: Iut/WallEquiv/Ind2Orbit.lean; Iut/WallEquiv/VcI.lean
+barriers:
+- The exact local term contains κ. The tame floor formula does not cover all wild or dyadic shells.
+done_when: Determine logShellExp or ind2Exp for an explicit nontrivial wild or dyadic family and state
+  the hypotheses.
+verify: Use the checks specified in the cited OPEN_PROBLEMS.md section. Build the resulting declaration
+  and inspect its exact type and axiom dependencies in IUT Proof Explorer.
+state: open

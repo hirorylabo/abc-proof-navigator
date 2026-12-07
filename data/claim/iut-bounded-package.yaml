@@ -1,0 +1,24 @@
+id: claim/iut-bounded-package
+kind: theorem
+title:
+  en: Bounded numerical packages need not satisfy Xi or Var
+statement:
+  text: Xi implies Var in Thm311Package. Bounded packages exist with Xi and Var and with Var but without
+    Xi. Boundedness alone forces neither Xi nor Var.
+  hypotheses: []
+  quantifiers: The implications and counterexamples range over abstract Thm311Package values.
+stated_in:
+- source: source/hirorylabo-iut-proof-explorer
+  locator: Iut/WallEquiv/ContainerAndWall.lean — Iut.WallEquiv.NonDerivable.bounded_nonDerivability
+tracks:
+- track/iut
+status:
+  mathematical:
+  - value: partial-result
+    as_of: '2026-12-06'
+    checked_by: Codex, Navigator Phase 2
+    method: Read the declaration and its hypotheses in the pinned Lean file.
+    evidence:
+    - source/hirorylabo-iut-proof-explorer
+    limits: IsBoundedPackage encodes a volume lower bound and an upper estimate. The counterexamples are
+      numerical packages; realization by an initial theta datum is a separate question.

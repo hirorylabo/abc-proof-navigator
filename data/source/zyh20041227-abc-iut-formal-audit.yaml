@@ -1,0 +1,28 @@
+id: source/zyh20041227-abc-iut-formal-audit
+kind: repository
+label: zyh20041227/abc-iut-formal-audit
+locator:
+  url: https://github.com/zyh20041227/abc-iut-formal-audit
+  repo: zyh20041227/abc-iut-formal-audit
+origin: IUT Proof Explorer prior-art registry (see registry for the original row).
+retrieval:
+  status: unverified
+publication:
+- value: unknown
+  as_of: '2026-12-02'
+  method: The registry row makes no publication assessment.
+  checked_by: IUT registry importer
+registry:
+  source: source/hirorylabo-iut-proof-explorer
+  commit: 879a7365af262adb3b18d03a5b3dfe1528625d17
+  path: prior-art/registry.tsv
+  line: 37
+  branch: main
+  checked_sha: a69c1a41ee4951c4a19e525b58a689b004720015
+  checked_date: '2026-12-02'
+  license: none
+  toolchain: python
+  base: standalone
+  reuse: skip
+  topics:
+  - OTHER

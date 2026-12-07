@@ -115,3 +115,55 @@ None of these blocks Phase 1.
    [GitHub's plans](https://docs.github.com/en/get-started/learning-about-github/githubs-plans)
 5. **Commit metadata in the history of `iut-proof-explorer`.** Its review limits what can be
    migrated together with history. The Navigator's own commits are made under a generic name.
+
+## 7. Phase 2 inheritance
+
+On 2026-12-06 the public upstream `main` was `b4a9966ffe09b5019b57e05b2497972b22799e4a`.
+The research repository's `./scripts/prior_art_check.sh --topic ALL --review` compared the
+two ALL-tagged repositories and found both unchanged. GitHub's forks endpoint listed
+`tdupu/iut`. GitHub reported `fork=false` for the owner's private research repository.
+`git merge-base --is-ancestor` found the upstream base in research commit
+`879a7365af262adb3b18d03a5b3dfe1528625d17`, and `git diff` found no changes to LICENSE
+or Comparator between those commits. Navigator's own Phase 1 merged at `4ded0031`.
+
+The owner's Mac research checkout was clean at `dfe74b7`, 12 commits behind the research
+pin. The migration read a separate clone at the pin. The [IUT track](data/track/iut.yaml)
+references the eight added modules below. The original trees retain their authorship and
+Apache-2.0 notices. The table gives the commits where the files first appeared in that history.
+
+| Research module under `Iut/WallEquiv/` | First commit | Navigator entry |
+|---|---|---|
+| Unexplored | `b83443d` | [Label-union inequality](data/formalization/iut-literal-labels.yaml) |
+| Ind2Orbit | `a3df8ab` | [Local term](data/formalization/iut-ind2-formula.yaml) and [positive tensor gap](data/formalization/iut-tensor-gap.yaml) |
+| Ind2Tiers | `2c2243b` | [Field/unit family](data/formalization/iut-field-unit-gap.yaml) |
+| ContainerAndWall | `e2e9940` | [Bounds and counterexamples in Thm311Package](data/formalization/iut-bounded-package.yaml) |
+| Synthesis | `fad25d5` | [Single-container existence with the variant as condition](data/formalization/iut-single-container-variant.yaml) |
+| Ind2Fidelity | `aca2eb7` | [Open-stable family](data/formalization/iut-open-stable-gap.yaml) |
+| IsmNorm | `7ea89dc` | [Finite-index subgroups](data/formalization/iut-ism-finite-index.yaml) |
+| IsmLog | `41c7179` | [Comparison of Ism definitions](data/formalization/iut-ism-to-reconstruction.yaml) and [log-shell subgroup bound](data/formalization/iut-ism-log-shell.yaml) |
+
+The IUT registry credits Urahigashi's `ind2-gap` paper (DOI 10.5281/zenodo.24039377)
+for the closed form and positivity on LANA's definitions. Its mixed licensing is recorded
+in the [registry row](data/source/turahigashi-iut-explicit-initial-theta.yaml).
+The four other formalization records index upstream material in the private research tree:
+[the comparator](data/formalization/iut-variant-to-abc.yaml), [ThetaShift and the wall](data/formalization/iut-wall-theta-shift.yaml),
+[the packet sum](data/formalization/iut-packet-wall.yaml) and [Theorem 1.10](data/formalization/iut-theorem110.yaml).
+
+All 67 rows of the canonical registry are represented, including `skip` rows. Two matched
+existing source IDs. The import covers metadata only. Each row carries the source snapshot
+and line as well as the external project's previously reviewed SHA, date, license and reuse
+decision. No external code or paper text was imported. The original eight problems and five
+rejected hypotheses are indexed in source order or linked to the relevant task. Instructions
+for refreshing the data are in [AGENTS.md](AGENTS.md#7-updating-the-iut-index).
+
+The IUT project's December 6 report for the merged research pin records a cached gate pass,
+with IsmNorm, IsmLog and Iut recompiled. Navigator read the declarations and did not rerun
+that gate. Its records use `statement-formalized`. There is no Navigator audit record for
+this revision.
+
+**Fork handoff.** Until the owner approves publication, the source coordinate and research
+pin above are the integration point. If a formal fork is later authorized, create it from
+the upstream repository, check its GitHub parent and visibility, and clone it separately
+with the owner's fork as `origin` and LANA as `upstream`. Check the new base against the
+recorded research pin before proposing any migration of patches. A reverse link from the
+private research repository requires its own approved PR.

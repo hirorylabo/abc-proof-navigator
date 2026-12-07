@@ -1,0 +1,22 @@
+id: task/iut-p1
+title:
+  en: Problem 1. Additivity of packet shell excess
+tracks:
+- track/iut
+targets:
+- claim/iut-packet-shell-additivity
+sources:
+- source: source/hirorylabo-iut-proof-explorer
+  locator: OPEN_PROBLEMS.md, Problem 1.
+- source: source/hirorylabo-iut-proof-explorer
+  locator: Iut/WallEquiv/VcI.lean
+barriers:
+- The odd tame formula for the shell excess is available. The general tensor-product Haar modulus is the
+  missing step.
+done_when: Derive ShellExcessAdditive for the packet hypotheses in Problem 1, with the normalization of
+  factorShellVol.
+verify: Use the checks specified in the cited OPEN_PROBLEMS.md section. Build the resulting declaration
+  and inspect its exact type and axiom dependencies in IUT Proof Explorer.
+state: open
+code:
+- formalization/iut-packet-wall

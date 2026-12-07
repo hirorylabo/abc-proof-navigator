@@ -68,3 +68,31 @@ Update [HANDOFF.md](HANDOFF.md) (template in master plan section 16) and the sta
 your phase in [ROADMAP.md](ROADMAP.md): what changed, the commit, the commands you ran and
 their results, what you did not verify, and the next bounded task. Do not write a phase as
 `done` unless its completion criteria are met; use `partial` or `blocked` with the reason.
+
+## 7. Updating the IUT index
+
+Open a Navigator PR against `main`. Changes to IUT declarations and the canonical prior-art
+registry belong in a research PR against `cursor/iut-unexplored-paths-1a7c` of
+`hirorylabo/iut-proof-explorer`. Its `ROADMAP.md` §3 calls for preserving the WallEquiv
+modules and running `.orchestra/validation.sh` after an upstream merge.
+
+For a Navigator update, inspect the research working tree with `git status`, select the full
+research commit, and review the delta from the previous pin. Use a separate clone for reading
+a different revision. The private research source uses `locator.repo` and `locator.commit`.
+Each formalization pins its own commit, file and declaration. Before changing a status,
+read the type and apply [the research policy](RESEARCH_POLICY.md).
+
+From the Navigator root, with the two repositories checked out side by side:
+
+```sh
+revision=879a7365af262adb3b18d03a5b3dfe1528625d17
+python3 scripts/import_iut_registry.py ../iut-proof-explorer "$revision"
+python3 scripts/import_iut_registry.py ../iut-proof-explorer "$revision" --check
+./scripts/check.sh
+```
+
+The importer reads the committed TSV and matches existing sources by GitHub repository
+coordinate. The `registry` field contains the recorded external revision, license, reuse
+decision and physical TSV line. A source's retrieval status requires its own evidence.
+A row removed in a newer snapshot retains its previous pin in Navigator until a reviewer
+decides what to do with the historical record. Review the Git diff before committing.

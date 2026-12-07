@@ -1,0 +1,28 @@
+id: source/taucetiproject-tauceti
+kind: repository
+label: TauCetiProject/TauCeti
+locator:
+  url: https://github.com/TauCetiProject/TauCeti
+  repo: TauCetiProject/TauCeti
+origin: IUT Proof Explorer prior-art registry (see registry for the original row).
+retrieval:
+  status: unverified
+publication:
+- value: unknown
+  as_of: '2026-12-04'
+  method: The registry row makes no publication assessment.
+  checked_by: IUT registry importer
+registry:
+  source: source/hirorylabo-iut-proof-explorer
+  commit: 879a7365af262adb3b18d03a5b3dfe1528625d17
+  path: prior-art/registry.tsv
+  line: 71
+  branch: main
+  checked_sha: 5947ee3c22fa4df4a52bd5116217d409d4dc024f
+  checked_date: '2026-12-04'
+  license: Apache-2.0
+  toolchain: v4.37.0-rc1
+  base: standalone
+  reuse: port
+  topics:
+  - P7

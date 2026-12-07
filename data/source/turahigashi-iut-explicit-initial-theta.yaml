@@ -1,0 +1,34 @@
+id: source/turahigashi-iut-explicit-initial-theta
+kind: repository
+label: turahigashi/iut-explicit-initial-theta
+locator:
+  url: https://github.com/turahigashi/iut-explicit-initial-theta
+  repo: turahigashi/iut-explicit-initial-theta
+origin: IUT Proof Explorer prior-art registry (see registry for the original row).
+retrieval:
+  status: unverified
+publication:
+- value: unknown
+  as_of: '2026-12-02'
+  method: The registry row makes no publication assessment.
+  checked_by: IUT registry importer
+registry:
+  source: source/hirorylabo-iut-proof-explorer
+  commit: 879a7365af262adb3b18d03a5b3dfe1528625d17
+  path: prior-art/registry.tsv
+  line: 15
+  branch: main
+  checked_sha: a1d1b6c7f076f4b57f9523f23191a20113b46125
+  checked_date: '2026-12-02'
+  license: Apache-2.0;CC-BY-4.0(ind2-gap,log-shell-edge)
+  toolchain: v4.30.0
+  base: standalone
+  reuse: port
+  topics:
+  - IND2
+  - P1
+  - P2
+  - P3
+  - P5
+  - P6
+  - P7

@@ -1,0 +1,30 @@
+id: source/tommac-cor312-obstruction-lean
+kind: repository
+label: tommac/cor312-obstruction-lean
+locator:
+  url: https://github.com/tommac/cor312-obstruction-lean
+  repo: tommac/cor312-obstruction-lean
+origin: IUT Proof Explorer prior-art registry (see registry for the original row).
+retrieval:
+  status: unverified
+publication:
+- value: unknown
+  as_of: '2026-12-02'
+  method: The registry row makes no publication assessment.
+  checked_by: IUT registry importer
+registry:
+  source: source/hirorylabo-iut-proof-explorer
+  commit: 879a7365af262adb3b18d03a5b3dfe1528625d17
+  path: prior-art/registry.tsv
+  line: 16
+  branch: main
+  checked_sha: cf5b70c63b587f46ad32b58bd20e28ea4bf2906c
+  checked_date: '2026-12-02'
+  license: MIT(code);CC-BY-4.0(paper)
+  toolchain: v4.35.0
+  base: standalone
+  reuse: port
+  topics:
+  - IND2
+  - P5
+  - P6

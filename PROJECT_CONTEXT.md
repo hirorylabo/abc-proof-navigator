@@ -17,10 +17,10 @@ claimed, what is formalized and what failed are the product. Full text:
 
 ## 2. Where the project stands
 
-- Phase 1 (Foundation) of the [roadmap](ROADMAP.md): schemas, validation, documents, and an
-  inventory of existing assets. The current state is in [HANDOFF.md](HANDOFF.md).
-- The repository is private and pre-alpha. The track records are stubs, and every source
-  record is an unverified candidate.
+- Phase 1 merged in PR #1. The private [IUT track](data/track/iut.yaml) now indexes statements,
+  declarations, open problems and rejected approaches at a specific research commit.
+- The other seven tracks remain stubs. The [inventory](INVENTORY.md#7-phase-2-inheritance)
+  records the sources inspected in Phase 2 and how to reproduce the registry import.
 
 ## 3. Rules that take precedence over the master plan
 
@@ -33,7 +33,7 @@ says otherwise. Phase 1 adopted these adjustments.
 | Section 0.4: repository creation, pushes, visibility changes, deployment and posting within the permissions available | Private repositories only. No visibility change, deployment, external posting or paid service. |
 | Section 5.2: suggested layout `routes/<route>/`, `sources/`, `audits/`, `research-tasks/` | One record per file at `data/<type>/<slug>.yaml`. Tracks are tags, so a record that concerns several routes has a single home, and phases that run in parallel do not edit the same file. Directories are created when they get content. |
 | `.github/workflows/` | No workflow. `scripts/check.sh` runs the checks in a cloud session, as the owner decided for the research repository on 2026-12-02. |
-| Research priorities | Unchanged. The order of the IUT research in `iut-proof-explorer` (its `OPEN_PROBLEMS.md`; Problem 8 (c) step 3 is next) is not set by this repository. |
+| Research priorities | Unchanged. The order of the IUT research in `iut-proof-explorer` (its `OPEN_PROBLEMS.md`; the owner deferred work on Problem 8(c) step 3 during OSS preparation) is not set by this repository. |
 | Wording | No "proved", "correct", "first" or "only" for IUT, Corollary 3.12 or abc ([RESEARCH_POLICY.md](RESEARCH_POLICY.md), section 2). |
 
 ## 4. Landscape

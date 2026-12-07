@@ -1,0 +1,25 @@
+id: claim/iut-variant-to-abc
+kind: theorem
+title:
+  en: The global variant implies the comparator's finiteness statement
+statement:
+  text: Iut.Cor312VariantHolds implies the proposition _root_.ABC.
+  hypotheses:
+  - Iut.Cor312VariantHolds.
+  quantifiers: 'One implication between propositions. The hypothesis ranges over all D : InitialThetaData.{0}.'
+stated_in:
+- source: source/hirorylabo-iut-proof-explorer
+  locator: Comparator/Solution.lean — Iut.abc_of_cor312Variant
+tracks:
+- track/iut
+status:
+  mathematical:
+  - value: conditional-result
+    as_of: '2026-12-06'
+    checked_by: Codex, Navigator Phase 2
+    method: Read the declaration and its hypotheses in the pinned Lean file.
+    evidence:
+    - source/hirorylabo-iut-proof-explorer
+    limits: The consequent uses the finite-set statement. The antecedent uses the repository’s concrete
+      IUT IV label model. Its truth for all initial theta data is open.
+abc_formulation: claim/abc-finiteness

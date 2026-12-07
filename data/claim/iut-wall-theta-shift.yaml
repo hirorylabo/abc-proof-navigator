@@ -1,0 +1,24 @@
+id: claim/iut-wall-theta-shift
+kind: theorem
+title:
+  en: ThetaShift identifies the single-container wall with SSIneq
+statement:
+  text: For an algorithm satisfying ThetaShift, Wall D A ↔ SSIneq D.
+  hypotheses:
+  - A.ThetaShift.
+  quantifiers: 'For each D : Iut.InitialThetaData.{0}. For each A : EtaAlg D.'
+stated_in:
+- source: source/hirorylabo-iut-proof-explorer
+  locator: Iut/WallEquiv/Basic.lean — Iut.WallEquiv.wall_iff_ss_of_thetaShift
+tracks:
+- track/iut
+status:
+  mathematical:
+  - value: conditional-result
+    as_of: '2026-12-06'
+    checked_by: Codex, Navigator Phase 2
+    method: Read the declaration and its hypotheses in the pinned Lean file.
+    evidence:
+    - source/hirorylabo-iut-proof-explorer
+    limits: EtaAlg and its ThetaShift property belong to the single-container model. The equivalence does
+      not supply an algorithm with the wall.

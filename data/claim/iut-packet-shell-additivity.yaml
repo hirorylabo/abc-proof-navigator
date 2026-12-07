@@ -1,0 +1,25 @@
+id: claim/iut-packet-shell-additivity
+kind: conjecture
+title:
+  en: Additivity of shell excess
+statement:
+  text: shellExcess p c = ∑ j, factorShellVol (finPart K (c j)) p.
+  hypotheses:
+  - Number-field packet and place tuple in the signature of ShellExcessAdditive.
+  quantifiers: For each prime p and packet c as in VcI.lean.
+stated_in:
+- source: source/hirorylabo-iut-proof-explorer
+  locator: Iut/WallEquiv/VcI.lean — Iut.LocalConstruct.ShellExcessAdditive.
+- source: source/hirorylabo-iut-proof-explorer
+  locator: OPEN_PROBLEMS.md, Problem 1.
+tracks:
+- track/iut
+status:
+  mathematical:
+  - value: conjecture
+    as_of: '2026-12-06'
+    checked_by: Codex, Navigator Phase 2
+    method: Read the target and open scope in the pinned research tree.
+    evidence:
+    - source/hirorylabo-iut-proof-explorer
+    limits: This is the open general formula. The cited Lean declaration defines a proposition.

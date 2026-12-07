@@ -1,0 +1,30 @@
+id: task/iut-p8
+title:
+  en: Problem 8. Ind1-faithful tier and the Ism bridge to OpenStable
+tracks:
+- track/iut
+targets:
+- claim/iut-ism-factor-transport
+- claim/iut-tensor-gap
+- claim/iut-open-stable-gap
+sources:
+- source: source/hirorylabo-iut-proof-explorer
+  locator: OPEN_PROBLEMS.md, Problem 8.
+- source: source/hirorylabo-iut-proof-explorer
+  locator: Iut/WallEquiv/Ind2Fidelity.lean; Iut/WallEquiv/IsmNorm.lean; Iut/WallEquiv/IsmLog.lean
+barriers:
+- For part (c), finite index and the logarithmic subgroup step are recorded. ℚ_p-linearity on K and transport
+  to a factor automorphism with OpenStable remain open.
+done_when: 'Address the remaining subparts individually: compare the Ind1/Ind2 tier at small places, treat
+  wild and dyadic places, or build the remaining linearity and factor-transport steps of part (c).'
+verify: Use the checks specified in the cited OPEN_PROBLEMS.md section. Build the resulting declaration
+  and inspect its exact type and axiom dependencies in IUT Proof Explorer.
+state: open
+notes: Research scheduling lies with IUT Proof Explorer. The owner deferred starting step 3 during OSS
+  preparation on 2026-12-06.
+code:
+- formalization/iut-open-stable-gap
+- formalization/iut-ism-finite-index
+- formalization/iut-ism-to-reconstruction
+- formalization/iut-ism-log-shell
+- formalization/iut-tensor-gap

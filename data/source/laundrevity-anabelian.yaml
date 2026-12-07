@@ -1,0 +1,28 @@
+id: source/laundrevity-anabelian
+kind: repository
+label: laundrevity/anabelian
+locator:
+  url: https://github.com/laundrevity/anabelian
+  repo: laundrevity/anabelian
+origin: IUT Proof Explorer prior-art registry (see registry for the original row).
+retrieval:
+  status: unverified
+publication:
+- value: unknown
+  as_of: '2026-12-02'
+  method: The registry row makes no publication assessment.
+  checked_by: IUT registry importer
+registry:
+  source: source/hirorylabo-iut-proof-explorer
+  commit: 879a7365af262adb3b18d03a5b3dfe1528625d17
+  path: prior-art/registry.tsv
+  line: 29
+  branch: master
+  checked_sha: f57ff11b55b0f271215b14b906a268c79858f511
+  checked_date: '2026-12-02'
+  license: none
+  toolchain: v4.35.0-rc2
+  base: standalone
+  reuse: cite
+  topics:
+  - STAGE4

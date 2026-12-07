@@ -1,0 +1,23 @@
+id: formalization/iut-bounded-package
+claim: claim/iut-bounded-package
+repo: source/hirorylabo-iut-proof-explorer
+commit: 879a7365af262adb3b18d03a5b3dfe1528625d17
+language: lean4
+toolchain: leanprover/lean4:v4.32.0
+library_pins:
+  mathlib: 81a5d257c8e410db227a6665ed08f64fea08e997
+files:
+- Iut/WallEquiv/ContainerAndWall.lean
+declarations:
+- Iut.WallEquiv.NonDerivable.bounded_nonDerivability
+correspondence: model-choice
+status:
+  formalization:
+  - value: statement-formalized
+    as_of: '2026-12-06'
+    method: Inspected the Lean source at the pinned commit. No Lean build or axiom audit in this run.
+    checked_by: Codex, Navigator Phase 2
+    evidence:
+    - source/hirorylabo-iut-proof-explorer
+notes: IsBoundedPackage encodes a volume lower bound and an upper estimate. The counterexamples are numerical
+  packages; realization by an initial theta datum is a separate question.

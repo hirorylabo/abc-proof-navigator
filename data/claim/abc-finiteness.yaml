@@ -1,0 +1,26 @@
+id: claim/abc-finiteness
+kind: conjecture
+title:
+  en: The formal-conjectures finiteness formulation of abc
+statement:
+  text: For every positive real ε, the set of triples of positive naturals a, b, c with a + b = c, pairwise
+    coprimality of {a, b, c}, and rad(abc)^(1+ε) < c is finite.
+  hypotheses:
+  - The radical is the product of distinct prime factors.
+  quantifiers: 'For every ε : ℝ with 0 < ε, the indicated set of triples is finite.'
+stated_in:
+- source: source/hirorylabo-iut-proof-explorer
+  locator: Comparator/Solution.lean — the root definition ABC and ABC.radical.
+- source: source/formal-conjectures
+  locator: FormalConjectures/Wikipedia/ABC.lean at 1646ca16; attribution in the comparator.
+abc_formulation: claim/abc-conjecture
+tracks:
+- track/iut
+- track/ai-formalization
+status:
+  mathematical:
+  - value: conjecture
+    as_of: '2026-12-06'
+    method: Read the comparator target and its quantifiers.
+    checked_by: Codex, Navigator Phase 2
+    limits: The constant-bound formulation listed in the general abc record has not been compared here.

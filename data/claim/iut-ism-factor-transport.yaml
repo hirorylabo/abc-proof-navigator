@@ -1,0 +1,28 @@
+id: claim/iut-ism-factor-transport
+kind: conjecture
+title:
+  en: The remaining local transport in Problem 8(c)
+statement:
+  text: The logarithmic action associated to ι induces a ℚ_p-linear factor automorphism through the local
+    field equivalence and factorMk; the induced map preserves the factor log-shell and its prescribed
+    open submodules.
+  hypotheses:
+  - 'D : InitialThetaData.{0}, a nonarchimedean place v, and ι ∈ IsmV D v.'
+  quantifiers: For each admissible local datum and each such ι.
+stated_in:
+- source: source/hirorylabo-iut-proof-explorer
+  locator: Iut/WallEquiv/IsmLog.lean, module introduction; Iut/WallEquiv/Ind2Fidelity.lean, OpenStable.
+- source: source/hirorylabo-iut-proof-explorer
+  locator: OPEN_PROBLEMS.md, Problem 8.
+tracks:
+- track/iut
+status:
+  mathematical:
+  - value: conjecture
+    as_of: '2026-12-06'
+    checked_by: Codex, Navigator Phase 2
+    method: Read the target and open scope in the pinned research tree.
+    evidence:
+    - source/hirorylabo-iut-proof-explorer
+    limits: Proposed conclusion for part (c), steps 3 and 4. The (Ind1) and wild/dyadic comparison questions
+      in parts (a) and (b) remain separate.

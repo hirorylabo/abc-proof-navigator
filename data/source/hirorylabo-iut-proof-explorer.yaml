@@ -1,0 +1,23 @@
+id: source/hirorylabo-iut-proof-explorer
+kind: repository
+title: IUT Proof Explorer
+locator:
+  repo: hirorylabo/iut-proof-explorer
+  commit: 879a7365af262adb3b18d03a5b3dfe1528625d17
+license: Apache-2.0
+tracks:
+  - track/iut
+origin: Research repository identified in the Phase 1 inventory.
+retrieval:
+  status: verified
+  checked_on: "2026-12-06"
+  checked_by: Codex, Navigator Phase 2
+  note: >-
+    Cloned the private research branch at this commit. Inspected LICENSE, the Lake manifest,
+    the declarations cited in the IUT index, OPEN_PROBLEMS.md, RESEARCH.md and prior-art/registry.tsv.
+    The GitHub API reports fork=false. The upstream commit is an ancestor and LICENSE is byte-identical.
+publication:
+  - value: unknown
+    as_of: "2026-12-06"
+    method: Repository inspection covered source and provenance. Publication of individual results was not assessed.
+    checked_by: Codex, Navigator Phase 2

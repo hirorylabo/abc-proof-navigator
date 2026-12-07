@@ -1,0 +1,28 @@
+id: source/lana-agents-continuous-kummer-theory
+kind: repository
+label: lana-agents/continuous-kummer-theory
+locator:
+  url: https://github.com/lana-agents/continuous-kummer-theory
+  repo: lana-agents/continuous-kummer-theory
+origin: IUT Proof Explorer prior-art registry (see registry for the original row).
+retrieval:
+  status: unverified
+publication:
+- value: unknown
+  as_of: '2026-12-04'
+  method: The registry row makes no publication assessment.
+  checked_by: IUT registry importer
+registry:
+  source: source/hirorylabo-iut-proof-explorer
+  commit: 879a7365af262adb3b18d03a5b3dfe1528625d17
+  path: prior-art/registry.tsv
+  line: 62
+  branch: main
+  checked_sha: 2e4b7bf12b3f5d461b2fc4b4f87b2031734a8337
+  checked_date: '2026-12-04'
+  license: Apache-2.0
+  toolchain: v4.32.0
+  base: lana-dependency
+  reuse: require
+  topics:
+  - STAGE4

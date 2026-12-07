@@ -1,0 +1,26 @@
+id: claim/iut-all-complex-hull-defect
+kind: conjecture
+title:
+  en: Exact defect of an all-complex archimedean packet
+statement:
+  text: archDefect c = log(N!) / (2N), where N = 2^(m−1) and m is the number of complex factors.
+  hypotheses:
+  - The packet consists of complex archimedean factors, with the volume normalization of archDefect.
+  quantifiers: For the nonempty all-complex tuples described in Problem 4.
+stated_in:
+- source: source/hirorylabo-iut-proof-explorer
+  locator: Iut/WallEquiv/Gap.lean — Iut.LocalTheory.archDefect.
+- source: source/hirorylabo-iut-proof-explorer
+  locator: OPEN_PROBLEMS.md, Problem 4.
+tracks:
+- track/iut
+status:
+  mathematical:
+  - value: conjecture
+    as_of: '2026-12-06'
+    checked_by: Codex, Navigator Phase 2
+    method: Read the target and open scope in the pinned research tree.
+    evidence:
+    - source/hirorylabo-iut-proof-explorer
+    limits: The existing code provides bounds. The precise volume formula is a target in the research
+      notes.

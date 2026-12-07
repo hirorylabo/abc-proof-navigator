@@ -1,0 +1,28 @@
+id: source/telleroutlook-abc-conjecture-verification
+kind: repository
+label: telleroutlook/abc-conjecture-verification
+locator:
+  url: https://github.com/telleroutlook/abc-conjecture-verification
+  repo: telleroutlook/abc-conjecture-verification
+origin: IUT Proof Explorer prior-art registry (see registry for the original row).
+retrieval:
+  status: unverified
+publication:
+- value: unknown
+  as_of: '2026-12-05'
+  method: The registry row makes no publication assessment.
+  checked_by: IUT registry importer
+registry:
+  source: source/hirorylabo-iut-proof-explorer
+  commit: 879a7365af262adb3b18d03a5b3dfe1528625d17
+  path: prior-art/registry.tsv
+  line: 79
+  branch: main
+  checked_sha: b692fc6f980a869970ee90af98e6e56d67ee3264
+  checked_date: '2026-12-05'
+  license: unverified
+  toolchain: python
+  base: standalone
+  reuse: skip
+  topics:
+  - OTHER

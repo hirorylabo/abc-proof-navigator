@@ -1,0 +1,28 @@
+id: source/competemath-tengoku
+kind: repository
+label: competemath/tengoku
+locator:
+  url: https://github.com/competemath/tengoku
+  repo: competemath/tengoku
+origin: IUT Proof Explorer prior-art registry (see registry for the original row).
+retrieval:
+  status: unverified
+publication:
+- value: unknown
+  as_of: '2026-12-04'
+  method: The registry row makes no publication assessment.
+  checked_by: IUT registry importer
+registry:
+  source: source/hirorylabo-iut-proof-explorer
+  commit: 879a7365af262adb3b18d03a5b3dfe1528625d17
+  path: prior-art/registry.tsv
+  line: 70
+  branch: main
+  checked_sha: 4278ae6274809344af6d91485aa4ab01768b226c
+  checked_date: '2026-12-04'
+  license: Apache-2.0
+  toolchain: v4.34.0-rc2
+  base: standalone
+  reuse: watch
+  topics:
+  - OTHER

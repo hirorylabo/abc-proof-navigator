@@ -1,0 +1,29 @@
+id: source/laichunwing-iut-verification
+kind: repository
+label: laichunwing/IUT-Verification
+locator:
+  url: https://github.com/laichunwing/IUT-Verification
+  repo: laichunwing/IUT-Verification
+origin: IUT Proof Explorer prior-art registry (see registry for the original row).
+retrieval:
+  status: unverified
+publication:
+- value: unknown
+  as_of: '2026-12-04'
+  method: The registry row makes no publication assessment.
+  checked_by: IUT registry importer
+registry:
+  source: source/hirorylabo-iut-proof-explorer
+  commit: 879a7365af262adb3b18d03a5b3dfe1528625d17
+  path: prior-art/registry.tsv
+  line: 45
+  branch: main
+  checked_sha: 31456480bce5b11b40e682c676625f4d41397ddd
+  checked_date: '2026-12-04'
+  license: none
+  toolchain: sage
+  base: standalone
+  reuse: cite
+  topics:
+  - P7
+  - STAGE5

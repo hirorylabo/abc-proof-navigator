@@ -1,0 +1,28 @@
+id: source/talaatharb-abc
+kind: repository
+label: TalaatHarb/abc
+locator:
+  url: https://github.com/TalaatHarb/abc
+  repo: TalaatHarb/abc
+origin: IUT Proof Explorer prior-art registry (see registry for the original row).
+retrieval:
+  status: unverified
+publication:
+- value: unknown
+  as_of: '2026-12-05'
+  method: The registry row makes no publication assessment.
+  checked_by: IUT registry importer
+registry:
+  source: source/hirorylabo-iut-proof-explorer
+  commit: 879a7365af262adb3b18d03a5b3dfe1528625d17
+  path: prior-art/registry.tsv
+  line: 78
+  branch: master
+  checked_sha: 41d3680b160851e09c3f1c9e1a5ab9e1d0c21f77
+  checked_date: '2026-12-05'
+  license: unverified
+  toolchain: docs
+  base: standalone
+  reuse: skip
+  topics:
+  - OTHER

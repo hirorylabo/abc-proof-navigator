@@ -1,0 +1,28 @@
+id: source/drabx123-iut-lean
+kind: repository
+label: DrAbx123/iut-lean
+locator:
+  url: https://github.com/DrAbx123/iut-lean
+  repo: DrAbx123/iut-lean
+origin: IUT Proof Explorer prior-art registry (see registry for the original row).
+retrieval:
+  status: unverified
+publication:
+- value: unknown
+  as_of: '2026-12-05'
+  method: The registry row makes no publication assessment.
+  checked_by: IUT registry importer
+registry:
+  source: source/hirorylabo-iut-proof-explorer
+  commit: 879a7365af262adb3b18d03a5b3dfe1528625d17
+  path: prior-art/registry.tsv
+  line: 77
+  branch: master
+  checked_sha: 02ab3deda6b296f74257138c28ff25ecb51aac67
+  checked_date: '2026-12-05'
+  license: Apache-2.0
+  toolchain: v4.30.0
+  base: standalone
+  reuse: port
+  topics:
+  - STAGE4

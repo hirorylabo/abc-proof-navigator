@@ -1,0 +1,28 @@
+id: source/moheetbrain-iut-bridge-audit
+kind: repository
+label: MoheetBrain/iut-bridge-audit
+locator:
+  url: https://github.com/MoheetBrain/iut-bridge-audit
+  repo: MoheetBrain/iut-bridge-audit
+origin: IUT Proof Explorer prior-art registry (see registry for the original row).
+retrieval:
+  status: unverified
+publication:
+- value: unknown
+  as_of: '2026-12-02'
+  method: The registry row makes no publication assessment.
+  checked_by: IUT registry importer
+registry:
+  source: source/hirorylabo-iut-proof-explorer
+  commit: 879a7365af262adb3b18d03a5b3dfe1528625d17
+  path: prior-art/registry.tsv
+  line: 23
+  branch: main
+  checked_sha: 5098565e7f88e75718344702640d5d769e3f3074
+  checked_date: '2026-12-02'
+  license: none
+  toolchain: unknown
+  base: standalone
+  reuse: cite
+  topics:
+  - P5

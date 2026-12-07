@@ -1,0 +1,28 @@
+id: source/shinsuke-hamaji-acb-proof-lean4-for-iut
+kind: repository
+label: Shinsuke-Hamaji/acb-proof-lean4-for-iut
+locator:
+  url: https://github.com/Shinsuke-Hamaji/acb-proof-lean4-for-iut
+  repo: Shinsuke-Hamaji/acb-proof-lean4-for-iut
+origin: IUT Proof Explorer prior-art registry (see registry for the original row).
+retrieval:
+  status: unverified
+publication:
+- value: unknown
+  as_of: '2026-12-02'
+  method: The registry row makes no publication assessment.
+  checked_by: IUT registry importer
+registry:
+  source: source/hirorylabo-iut-proof-explorer
+  commit: 879a7365af262adb3b18d03a5b3dfe1528625d17
+  path: prior-art/registry.tsv
+  line: 33
+  branch: main
+  checked_sha: 088cff7bad17672a6ca5b3953d43ad4b5b2f063f
+  checked_date: '2026-12-02'
+  license: none
+  toolchain: unknown
+  base: standalone
+  reuse: skip
+  topics:
+  - OTHER

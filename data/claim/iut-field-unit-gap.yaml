@@ -1,0 +1,22 @@
+id: claim/iut-field-unit-gap
+kind: theorem
+title:
+  en: The mixed field/unit family has zero gap
+statement:
+  text: gapWith D (fieldUnitAutFamily D.Kt) = 0.
+  hypotheses: []
+  quantifiers: 'For each D : Iut.InitialThetaData.{0}.'
+stated_in:
+- source: source/hirorylabo-iut-proof-explorer
+  locator: Iut/WallEquiv/Ind2Tiers.lean — Iut.WallEquiv.Ind2Tiers.gapFieldUnit_eq_zero
+tracks:
+- track/iut
+status:
+  mathematical:
+  - value: partial-result
+    as_of: '2026-12-06'
+    checked_by: Codex, Navigator Phase 2
+    method: Read the declaration and its hypotheses in the pinned Lean file.
+    evidence:
+    - source/hirorylabo-iut-proof-explorer
+    limits: The automorphism family is a model parameter. This declaration uses the field/unit family.

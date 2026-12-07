@@ -1,0 +1,28 @@
+id: source/lana-agents-conjugacy-separability
+kind: repository
+label: lana-agents/conjugacy-separability
+locator:
+  url: https://github.com/lana-agents/conjugacy-separability
+  repo: lana-agents/conjugacy-separability
+origin: IUT Proof Explorer prior-art registry (see registry for the original row).
+retrieval:
+  status: unverified
+publication:
+- value: unknown
+  as_of: '2026-12-04'
+  method: The registry row makes no publication assessment.
+  checked_by: IUT registry importer
+registry:
+  source: source/hirorylabo-iut-proof-explorer
+  commit: 879a7365af262adb3b18d03a5b3dfe1528625d17
+  path: prior-art/registry.tsv
+  line: 53
+  branch: main
+  checked_sha: 96a9a6ca1d7db7e08b65f6a60b4fe6ae4c008a15
+  checked_date: '2026-12-04'
+  license: Apache-2.0
+  toolchain: v4.32.0
+  base: standalone
+  reuse: skip
+  topics:
+  - OTHER

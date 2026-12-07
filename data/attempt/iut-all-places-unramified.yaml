@@ -1,0 +1,16 @@
+id: attempt/iut-all-places-unramified
+task: task/iut-p3
+goal: Apply the all-places unramified vanishing condition at a bad rational prime.
+approach: Assume ramIdx = 1 at every place over p and try to specialize to p in D.badChars.
+performed_on: '2026-12-02'
+performed_by: IUT Proof Explorer research contributors (historical entry)
+outcome: failed
+failure_reason: A place above the bad place must have ℓ dividing its ramification index. A single unramified
+  place over a mixed-profile prime can still meet the local criterion.
+verification:
+- source/hirorylabo-iut-proof-explorer
+- formalization/iut-ind2-formula
+reproduce: At 879a7365af262adb3b18d03a5b3dfe1528625d17, open Iut/WallEquiv/Ind2Orbit.lean and inspect
+  ell_dvd_ramIdx_of_bad and ind2Term_eq_zero_of_unramified. Compare RESEARCH.md §5 item 5.
+notes: The date is the research checkpoint documenting the rejection. Navigator inspected the cited code;
+  it did not rerun this historical attempt.

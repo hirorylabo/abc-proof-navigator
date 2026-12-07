@@ -10,16 +10,35 @@ prior_art_note: >-
   The commit is the upstream base recorded in hirorylabo/iut-proof-explorer RESEARCH.md section 1
   and in its prior-art/registry.tsv (reuse: base, checked 2026-12-02 by an earlier session). The
   license was read from LICENSE at that commit in the local history of iut-proof-explorer; the
-  current upstream head was not re-checked.
+  Phase 2 review found the same commit at upstream main on 2026-12-06.
 tracks:
   - track/iut
   - track/ai-formalization
 origin: >-
   ABC_PROOF_NAVIGATOR_MASTER_PLAN.md section 3.1, candidate list (to be verified).
 retrieval:
-  status: unverified
+  status: verified
+  checked_on: "2026-12-06"
+  checked_by: Codex, Navigator Phase 2
+  note: >-
+    Checked upstream main with git ls-remote via the IUT prior-art checker. The commit
+    matches the research base. Inspected LICENSE in its Git tree. No Lean build in this run.
 publication:
   - value: unknown
     as_of: "2026-12-06"
     method: Not checked in Phase 1.
     checked_by: Claude, Phase 1 session
+registry:
+  source: source/hirorylabo-iut-proof-explorer
+  commit: 879a7365af262adb3b18d03a5b3dfe1528625d17
+  path: prior-art/registry.tsv
+  line: 9
+  branch: main
+  checked_sha: b4a9966ffe09b5019b57e05b2497972b22799e4a
+  checked_date: '2026-12-02'
+  license: Apache-2.0
+  toolchain: v4.32.0
+  base: upstream
+  reuse: base
+  topics:
+  - ALL

@@ -1,0 +1,26 @@
+id: claim/iut-ism-finite-index
+kind: theorem
+title:
+  en: Ism preserves each finite-index subgroup of the unit lattice
+statement:
+  text: V.map ι.toMonoidHom = V.
+  hypotheses:
+  - p is prime and K is an intermediate field of the p-adic algebraic closure, finite-dimensional over
+    ℚ_p.
+  - ι ∈ PrimeStrip.Ism p K, V ≤ latticeH p K ⊤, and V.relIndex (latticeH p K ⊤) ≠ 0.
+  quantifiers: For every such p, K, automorphism ι and subgroup V.
+stated_in:
+- source: source/hirorylabo-iut-proof-explorer
+  locator: Iut/WallEquiv/IsmNorm.lean — Iut.WallEquiv.IsmNorm.map_eq_of_relIndex_ne_zero
+tracks:
+- track/iut
+status:
+  mathematical:
+  - value: conditional-result
+    as_of: '2026-12-06'
+    checked_by: Codex, Navigator Phase 2
+    method: Read the declaration and its hypotheses in the pinned Lean file.
+    evidence:
+    - source/hirorylabo-iut-proof-explorer
+    limits: PrimeStrip.Ism acts on units modulo torsion in the upstream model. The declaration is at the
+      multiplicative lattice, before passage to logarithms.

@@ -1,0 +1,23 @@
+id: claim/iut-open-stable-gap
+kind: theorem
+title:
+  en: The open-stable family has zero gap
+statement:
+  text: gapWith D (openStableAutFamily D.Kt) = 0.
+  hypotheses: []
+  quantifiers: 'For each D : Iut.InitialThetaData.{0}.'
+stated_in:
+- source: source/hirorylabo-iut-proof-explorer
+  locator: Iut/WallEquiv/Ind2Fidelity.lean — Iut.WallEquiv.Ind2Fidelity.gapOpenStable_eq_zero
+tracks:
+- track/iut
+status:
+  mathematical:
+  - value: partial-result
+    as_of: '2026-12-06'
+    checked_by: Codex, Navigator Phase 2
+    method: Read the declaration and its hypotheses in the pinned Lean file.
+    evidence:
+    - source/hirorylabo-iut-proof-explorer
+    limits: The family preserves the specified open submodules. A map from Ism into factor automorphisms
+      satisfying OpenStable is still needed.

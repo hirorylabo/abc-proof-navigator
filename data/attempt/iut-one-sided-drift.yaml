@@ -1,0 +1,17 @@
+id: attempt/iut-one-sided-drift
+task: task/iut-p5
+goal: Derive the variant or SS from one directed wall or the bounded numerical estimate.
+approach: Work in Thm311Package with nonnegative V and compare the one-sided Kummer drift and upper estimate.
+performed_on: '2026-12-02'
+performed_by: IUT Proof Explorer research contributors (historical entry)
+outcome: failed
+failure_reason: The explicit numerical packages violate the proposed implication. They do not give counterexamples
+  at genuine initial theta data.
+verification:
+- source/hirorylabo-iut-proof-explorer
+- formalization/iut-bounded-package
+reproduce: At 879a7365af262adb3b18d03a5b3dfe1528625d17, open Iut/WallEquiv/Unexplored.lean and inspect
+  NonDerivable.exists_package_rowWall_not_var; also ContainerAndWall.lean, NonDerivable.bounded_nonDerivability.
+  Compare RESEARCH.md §5 item 4.
+notes: The date is the research checkpoint documenting the rejection. Navigator inspected the cited code;
+  it did not rerun this historical attempt.
