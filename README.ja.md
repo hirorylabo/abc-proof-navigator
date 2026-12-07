@@ -5,11 +5,13 @@
 ABC 予想へのアプローチを、人間と AI エージェントのために見渡す研究地図です。命題、出典、
 形式化、監査、未解決の課題、失敗した試行を、それぞれ根拠とともに記録します。
 
-**Private・プレアルファ。** [IUT の索引](data/track/iut.yaml)から、比較器の条件付き含意、
-局所不定性の結果、8 件の未解決課題について固定コミットの宣言と出典をたどれます。
-ほかの 7 トラックは雛形です。正式 Fork の作成は公開判断まで保留のため、Phase 2 は部分完了です。
-[継承した研究資産](INVENTORY.md#7-phase-2-inheritance) · [ロードマップ](ROADMAP.md) ·
-[引き継ぎ](HANDOFF.md) · [English](README.md)
+**早い段階の公開ベータ（v0.1.0-beta）。** 中身を持つのは [IUT の索引](data/track/iut.yaml)だけで、
+比較器の条件付き含意、局所不定性の結果、8 件の未解決課題を固定コミットの宣言と出典にたどれます。
+ほかの 7 トラックは雛形で、Web ポータルはまだありません（YAML レコードと検証スクリプトのみ）。
+このベータは、[ロードマップ](ROADMAP.md)の Phase 9（v0.1.0 正式版）とは別のもので、Phase 9 の
+完了条件は満たしていません。
+[リリースノート](RELEASE_NOTES.md)（英語） · [継承した研究資産](INVENTORY.md#7-phase-2-inheritance) ·
+[ロードマップ](ROADMAP.md) · [引き継ぎ](HANDOFF.md) · [English](README.md)
 
 ## これは何か
 
@@ -36,7 +38,18 @@ python3 -m pip install -r requirements.txt
 （英語）にあります。全体の計画は [マスタープラン](ABC_PROOF_NAVIGATOR_MASTER_PLAN.md)、
 計画より優先するプロジェクトのルールは [PROJECT_CONTEXT.md](PROJECT_CONTEXT.md) の第 3 節です。
 
+## 関連リポジトリ
+
+- [`hirorylabo/iut-proof-explorer`](https://github.com/hirorylabo/iut-proof-explorer): IUT の
+  Lean 研究。GitHub の fork ではない、新しい独立のリポジトリです。ここに記録した研究の固定版は、
+  公開時にこのリポジトリの版へ替えます（[HANDOFF.md](HANDOFF.md)）。
+
 ## ライセンス
 
-未定です。Private のうちは定めず、公開の前に決めます（[INVENTORY.md](INVENTORY.md) 第 6 節）。
-第三者の成果はリンクで参照し、複製しません。
+| 部分 | ライセンス |
+|---|---|
+| コード（`scripts/`、`schemas/`、`tests/`、`requirements.txt` など） | [Apache-2.0](LICENSE) |
+| データ（`data/`）と文書（`*.md`） | [CC BY 4.0](LICENSE-DATA) |
+
+第三者の成果（論文、リポジトリ、Lean コード）は固定した版へのリンクで参照し、複製していません。
+それぞれ元のライセンスに従います。引用は [CITATION.cff](CITATION.cff) を参照してください。

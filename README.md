@@ -5,11 +5,13 @@
 A research map of the approaches to the abc conjecture, for humans and AI agents: claims,
 sources, formal developments, audits, open tasks and failed attempts, each with its evidence.
 
-**Private, pre-alpha.** The [IUT track](data/track/iut.yaml) links the comparator, local
-indeterminacy results and eight open problems to a pinned research revision. The other seven
-tracks are stubs. Phase 2 is partial while the public LANA fork is on hold.
-[Inheritance and verification](INVENTORY.md#7-phase-2-inheritance) · [Roadmap](ROADMAP.md) ·
-[Handoff](HANDOFF.md) · [日本語](README.ja.md)
+**Early public beta (v0.1.0-beta).** Only the [IUT track](data/track/iut.yaml) has content: it
+links the comparator, local indeterminacy results and eight open problems to a pinned research
+revision. The other seven tracks are stubs. There is no web portal yet; the data are YAML
+records and a validator. This beta is not the v0.1.0 release of Phase 9 of the
+[roadmap](ROADMAP.md), whose completion criteria are not met.
+[Release notes](RELEASE_NOTES.md) · [Inheritance and verification](INVENTORY.md#7-phase-2-inheritance) ·
+[Roadmap](ROADMAP.md) · [Handoff](HANDOFF.md) · [日本語](README.ja.md)
 
 ## What it is
 
@@ -55,11 +57,20 @@ python3 -m pip install -r requirements.txt
 
 ## Related repositories
 
-- `hirorylabo/iut-proof-explorer` (private): Lean research on IUT, on top of `lana-agents/iut`.
+- [`hirorylabo/iut-proof-explorer`](https://github.com/hirorylabo/iut-proof-explorer): Lean
+  research on IUT, on top of `lana-agents/iut`. It is a new independent repository, not a GitHub
+  fork. The research pin recorded here is replaced by a revision of that repository when this
+  beta is published ([HANDOFF.md](HANDOFF.md)).
 - [`lana-agents/iut`](https://github.com/lana-agents/iut) (public, Apache-2.0 at the pinned
   base commit): referenced at pinned commits only.
 
 ## License
 
-Not chosen yet. The repository is private, and a license will be decided before any release
-([INVENTORY.md](INVENTORY.md), section 6). Third-party works are linked, not copied.
+| Part | License |
+|---|---|
+| Code: `scripts/`, `schemas/`, `tests/`, `requirements.txt` and similar | [Apache-2.0](LICENSE) |
+| Data: `data/`, and documents: `*.md` | [CC BY 4.0](LICENSE-DATA) |
+
+Third-party works (papers, repositories, Lean code) are linked at pinned revisions and are not
+copied; they stay under their own licenses. To cite this project, see
+[CITATION.cff](CITATION.cff).
