@@ -1,8 +1,8 @@
 # Release notes: v0.1.0-beta
 
-An early public beta of ABC Proof Navigator. It is not the v0.1.0 release of Phase 9 of the
-[roadmap](ROADMAP.md); the completion criteria of that phase are not met. The planned
-publication date is 2026-12-10.
+An early public beta of ABC Proof Navigator, published on 2026-12-08, ahead of the IUT research
+repository (planned for 2026-12-11). It is not the v0.1.0 release of Phase 9 of the
+[roadmap](ROADMAP.md); the completion criteria of that phase are not met.
 
 ## What is in it
 
@@ -33,9 +33,16 @@ python3 -m pip install -r requirements.txt
   YAML records.
 - Every formalization record has status `statement-formalized`. This repository has no audit
   records of its own, and has not run Lean or reproduced an axiom audit.
-- The IUT research pin in `data/` points at a revision of the research repository from before
-  its public release. At publication it is replaced by the corresponding revision of the new
-  public `iut-proof-explorer` repository, whose commit ids differ (same tree).
+- The IUT research repository, `hirorylabo/iut-proof-explorer`, is not public yet. Until its
+  publication, planned for 2026-12-11, outside readers cannot open the IUT track's references,
+  which pin its revision `879a7365af262adb3b18d03a5b3dfe1528625d17`. After the publication they
+  are replaced by the corresponding revision of the new public repository, whose commit ids
+  differ (same tree).
+- This repository uses SHA-256 object ids, a public preview on GitHub. Cloning it needs Git
+  2.30 or later.
+- The history up to `66aef95` was made in an earlier private repository. The pull request
+  numbers #1 to #3 in its merge commits refer to that repository; on GitHub they may link to
+  unrelated items of this repository, or to nothing.
 - The records state what the pinned sources contain. They do not assess whether IUT,
   Corollary 3.12 or the abc conjecture is proved.
 

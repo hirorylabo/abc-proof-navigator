@@ -8,7 +8,7 @@ every phase.
 
 | Phase | Goal | Depends on | Status | Basis |
 |---|---|---|---|---|
-| 1 | Foundation | none | done | PR #1 merged at `4ded0031` |
+| 1 | Foundation | none | done | PR #1 (earlier private repository) merged at `4ded0031` |
 | 2 | LANA integration and asset migration | 1 | partial | Index, importer, source checks and handoff complete. No formal LANA fork will be made (owner, 2026-12-07); the master-plan criterion is settled that way, and the phase stays `partial` until the owner confirms it as met. |
 | 3 | Core research tracks A to D | 1, 2 | pending | |
 | 4 | Expand the landscape, E to H | 1 | pending | Can start now; the schemas are fixed |
@@ -21,9 +21,10 @@ every phase.
 ## v0.1.0-beta: early public release (not Phase 9)
 
 On 2026-12-07 the owner decided to publish this repository and `iut-proof-explorer` as open
-source, planned for 2026-12-10, announced as `v0.1.0-beta`. It is an early public beta of what
-exists after Phase 2: one IUT track with content, seven stub tracks, no web portal, no
-Navigator audit records. It is separate from Phase 9 (the formal v0.1.0), whose completion
+source, announced as `v0.1.0-beta`. On 2026-12-08 the owner moved the publication of this
+repository forward to that day, ahead of `iut-proof-explorer` (planned for 2026-12-11). It is an
+early public beta of what exists after Phase 2: one IUT track with content, seven stub tracks,
+no web portal, no Navigator audit records. It is separate from Phase 9 (the formal v0.1.0), whose completion
 criteria are not met, and it does not change the status of any phase. What remains for the
 publication day is listed in [HANDOFF.md](HANDOFF.md); the contents and limits are in
 [RELEASE_NOTES.md](RELEASE_NOTES.md).
@@ -61,7 +62,8 @@ formal-conjectures formulation beside it, and ten source records that are all un
 ## Decisions awaiting the owner
 
 Decided on 2026-12-07: the license (Apache-2.0 for code, CC BY 4.0 for data and documents),
-the publication of both repositories as `v0.1.0-beta` (planned 2026-12-10), the form of the
+the publication of both repositories as `v0.1.0-beta` (this repository on 2026-12-08,
+`iut-proof-explorer` planned for 2026-12-11), the form of the
 `iut-proof-explorer` publication (a new independent repository with noreply commit metadata),
 and no formal LANA fork. Still open: upstream contributions and the web hosting
 ([INVENTORY.md](INVENTORY.md), section 6). Neither blocks the beta.

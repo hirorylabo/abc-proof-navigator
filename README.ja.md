@@ -5,8 +5,10 @@
 ABC 予想へのアプローチを、人間と AI エージェントのために見渡す研究地図です。命題、出典、
 形式化、監査、未解決の課題、失敗した試行を、それぞれ根拠とともに記録します。
 
-**早い段階の公開ベータ（v0.1.0-beta）。** 中身を持つのは [IUT の索引](data/track/iut.yaml)だけで、
-比較器の条件付き含意、局所不定性の結果、8 件の未解決課題を固定コミットの宣言と出典にたどれます。
+**早い段階の公開ベータ（v0.1.0-beta、2026-12-08 公開）。** 中身を持つのは
+[IUT の索引](data/track/iut.yaml)だけで、比較器の条件付き含意、局所不定性の結果、8 件の未解決課題を
+固定コミットの宣言と出典にたどれます。その固定コミットは IUT の研究リポジトリのもので、その研究
+リポジトリはまだ公開されていません（2026-12-11 に公開の予定）。それまでは、外部の方はその参照先を開けません。
 ほかの 7 トラックは雛形で、Web ポータルはまだありません（YAML レコードと検証スクリプトのみ）。
 このベータは、[ロードマップ](ROADMAP.md)の Phase 9（v0.1.0 正式版）とは別のもので、Phase 9 の
 完了条件は満たしていません。
@@ -34,6 +36,9 @@ python3 -m pip install -r requirements.txt
 ./scripts/check.sh
 ```
 
+このリポジトリは SHA-256 のオブジェクト ID を使います。GitHub ではまだ public preview の機能で、
+clone には Git 2.30 以上が必要です（[GitHub の説明](https://docs.github.com/en/repositories/creating-and-managing-repositories/about-repositories)）。
+
 レコードの追加方法とルールは [AGENTS.md](AGENTS.md) と [RESEARCH_POLICY.md](RESEARCH_POLICY.md)
 （英語）にあります。全体の計画は [マスタープラン](ABC_PROOF_NAVIGATOR_MASTER_PLAN.md)、
 計画より優先するプロジェクトのルールは [PROJECT_CONTEXT.md](PROJECT_CONTEXT.md) の第 3 節です。
@@ -41,8 +46,9 @@ python3 -m pip install -r requirements.txt
 ## 関連リポジトリ
 
 - [`hirorylabo/iut-proof-explorer`](https://github.com/hirorylabo/iut-proof-explorer): IUT の
-  Lean 研究。GitHub の fork ではない、新しい独立のリポジトリです。ここに記録した研究の固定版は、
-  公開時にこのリポジトリの版へ替えます（[HANDOFF.md](HANDOFF.md)）。
+  Lean 研究。まだ公開されていません。GitHub の fork ではない新しい独立のリポジトリとして、
+  2026-12-11 に公開する予定です。ここに記録した研究の固定版は、その公開後に、その研究リポジトリの
+  対応する版へ替えます（[HANDOFF.md](HANDOFF.md)）。
 
 ## ライセンス
 

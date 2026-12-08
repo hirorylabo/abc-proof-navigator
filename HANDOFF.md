@@ -2,7 +2,15 @@
 
 ## Current state
 
-Updated 2026-12-06 JST. Private repository `hirorylabo/abc-proof-navigator`, branch
+Updated 2026-12-08 JST. On 2026-12-08 the owner had this repository recreated as a new
+repository with SHA-256 object ids and the same history up to
+`66aef951e6b2b2a4a8d6feb54cbdc713fb71cf28dbd9cc808df40f69a80eea1b` (pull requests #1 to #3
+were made in the earlier private repository), and moved its publication as `v0.1.0-beta`
+forward to that day, ahead of `iut-proof-explorer` (planned for 2026-12-11). What remains is
+listed under [Release preparation](#release-preparation-for-v010-beta-branch-clauderelease-v010-beta).
+The rest of this section describes Phase 2 as of 2026-12-06.
+
+Phase 2 as of 2026-12-06 JST: repository `hirorylabo/abc-proof-navigator` (private then), branch
 `codex/navigator-phase2-iut-index`, based on the merge of Phase 1 PR #1 (`4ded0031`).
 The Phase 2 data, importer, tests and operating instructions are at
 `953d363e8e9d46c4ddb3fc70553c92f7da29ab1029e342d3f9b78fdf7c8858e1` (SHA-256).
@@ -62,20 +70,27 @@ ROADMAP.md and INVENTORY.md section 6 to the owner's decisions of 2026-12-07. It
 change `data/`, the visibility, tags or releases. The `v0.1.0-beta` release is separate from
 Phase 9, and no phase status changed.
 
-TODO on the publication day (planned 2026-12-10), after the owner publishes
-`iut-proof-explorer`:
+The publication was first planned for 2026-12-10, after `iut-proof-explorer`. On 2026-12-08
+the owner moved this repository's publication forward to that day. TODO:
 
-- [ ] Replace the research pin `879a7365af262adb3b18d03a5b3dfe1528625d17` and the private
-  repository coordinate in `data/` (IUT track, formalizations, the research-repository source,
-  AGENTS.md section 7) with `https://github.com/hirorylabo/iut-proof-explorer` and the new
-  SHA of the same tree; rerun
+- [x] Merge PR #2 and PR #3 of the earlier private repository (2026-12-07).
+- [x] Update the wording that says the repositories are private (README.md, README.ja.md,
+  PROJECT_CONTEXT.md, AGENTS.md, ROADMAP.md, HANDOFF.md, INVENTORY.md) and the Related
+  repositories entry; set the publication date in the release notes and `date-released` in
+  `CITATION.cff` (early-release pull request, 2026-12-08).
+- [ ] Change the repository visibility to public (the owner confirms it first).
+- [ ] Create the `v0.1.0-beta` tag and the GitHub release (pre-release) from `RELEASE_NOTES.md`
+  (the owner confirms it first).
+- [ ] After `iut-proof-explorer` is published (planned 2026-12-11): replace the research pin
+  `879a7365af262adb3b18d03a5b3dfe1528625d17` and the private repository coordinate in `data/`
+  (IUT track, formalizations, the research-repository source, AGENTS.md section 7) with
+  `https://github.com/hirorylabo/iut-proof-explorer` and the new SHA of the same tree; rerun
   `python3 scripts/import_iut_registry.py ../iut-proof-explorer <new-sha> --check` and
-  `./scripts/check.sh`.
-- [ ] Update the wording that says the repositories are private (README, PROJECT_CONTEXT.md,
-  AGENTS.md section 2) and the Related repositories entry.
-- [ ] Merge PR #2 and this PR (owner's decision), then change the repository visibility.
-- [ ] Add `date-released` to `CITATION.cff`.
-- [ ] Create the `v0.1.0-beta` tag and the GitHub release (pre-release) from `RELEASE_NOTES.md`.
+  `./scripts/check.sh`; then remove the notes about the unpublished research repository from
+  README.md, README.ja.md and RELEASE_NOTES.md.
+- [ ] Add records with sources to four tracks (function field analogues, transcendence theory,
+  Pasten / Shimura curves, Joshi / Arithmetic Teichmüller Spaces) by pull request. The owner
+  reads the Joshi track before it is merged.
 
 ## Next execution
 

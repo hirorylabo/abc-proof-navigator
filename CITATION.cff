@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "If you use this project, please cite it using the metadata in this file."
 title: "ABC Proof Navigator"
 version: "0.1.0-beta"
+date-released: "2026-12-08"
 repository-code: "https://github.com/hirorylabo/abc-proof-navigator"
 license:
   - Apache-2.0

@@ -17,7 +17,7 @@ claimed, what is formalized and what failed are the product. Full text:
 
 ## 2. Where the project stands
 
-- Phase 1 merged in PR #1. The private [IUT track](data/track/iut.yaml) now indexes statements,
+- Phase 1 merged in PR #1 of the earlier private repository. The [IUT track](data/track/iut.yaml) now indexes statements,
   declarations, open problems and rejected approaches at a specific research commit.
 - The other seven tracks remain stubs. The [inventory](INVENTORY.md#7-phase-2-inheritance)
   records the sources inspected in Phase 2 and how to reproduce the registry import.
@@ -29,8 +29,8 @@ says otherwise. Phase 1 adopted these adjustments.
 
 | Master plan | Adopted |
 |---|---|
-| Section 2.1: a LANA research fork with upstream pull requests | No push, pull request or issue to `lana-agents` or any other third-party repository. No fork is created, because a fork of a public repository is public ([INVENTORY.md](INVENTORY.md), section 4); the owner put it on hold until publication is approved (2026-12-06). IUT research stays in the private `hirorylabo/iut-proof-explorer`, cross-referenced from here. Any change is the owner's decision. |
-| Section 0.4: repository creation, pushes, visibility changes, deployment and posting within the permissions available | Private repositories only. No visibility change, deployment, external posting or paid service. |
+| Section 2.1: a LANA research fork with upstream pull requests | No push, pull request or issue to `lana-agents` or any other third-party repository. No fork is created, because a fork of a public repository is public ([INVENTORY.md](INVENTORY.md), section 4); on 2026-12-07 the owner decided that no formal fork is made. IUT research is in `hirorylabo/iut-proof-explorer` (private until its publication, planned for 2026-12-11), cross-referenced from here. Any change is the owner's decision. |
+| Section 0.4: repository creation, pushes, visibility changes, deployment and posting within the permissions available | On 2026-12-07 the owner decided to publish this repository and `iut-proof-explorer` as open source; this repository was published on 2026-12-08. Any other visibility change, deployment, external posting or paid service is the owner's decision. |
 | Section 5.2: suggested layout `routes/<route>/`, `sources/`, `audits/`, `research-tasks/` | One record per file at `data/<type>/<slug>.yaml`. Tracks are tags, so a record that concerns several routes has a single home, and phases that run in parallel do not edit the same file. Directories are created when they get content. |
 | `.github/workflows/` | No workflow. `scripts/check.sh` runs the checks in a cloud session, as the owner decided for the research repository on 2026-12-02. |
 | Research priorities | Unchanged. The order of the IUT research in `iut-proof-explorer` (its `OPEN_PROBLEMS.md`; the owner deferred work on Problem 8(c) step 3 during OSS preparation) is not set by this repository. |
@@ -61,10 +61,10 @@ form) are listed beside it and are not assumed equivalent until compared.
 
 | Layer | Repository | Visibility | Role |
 |---|---|---|---|
-| Navigator | `hirorylabo/abc-proof-navigator` (this repository) | private | Cross-route records, schemas, validation; later the web portal |
-| IUT research | `hirorylabo/iut-proof-explorer`, branch `cursor/iut-unexplored-paths-1a7c` | private | Lean research on top of `lana-agents/iut`; the source of the IUT track's formalization records |
+| Navigator | `hirorylabo/abc-proof-navigator` (this repository) | public since 2026-12-08 | Cross-route records, schemas, validation; later the web portal |
+| IUT research | `hirorylabo/iut-proof-explorer`, branch `cursor/iut-unexplored-paths-1a7c` | private; publication planned for 2026-12-11 as a new independent repository | Lean research on top of `lana-agents/iut`; the source of the IUT track's formalization records |
 | Upstream | `lana-agents/iut` | public, third party | Referenced at pinned commits only |
-| LANA fork (master plan section 2.1) | not created | would be public | On hold until publication is approved (the owner's decision, 2026-12-06) |
+| LANA fork (master plan section 2.1) | not created | would be public | Not made (the owner's decision, 2026-12-07) |
 
 How the layers refer to each other:
 
@@ -77,8 +77,8 @@ How the layers refer to each other:
 
 ```mermaid
 flowchart LR
-    U["lana-agents/iut (public, third party)"] -->|pinned commit| R["iut-proof-explorer (private)"]
-    R -->|"repo + commit + declaration"| N["abc-proof-navigator (private)"]
+    U["lana-agents/iut (public, third party)"] -->|pinned commit| R["iut-proof-explorer (private until 2026-12-11, planned)"]
+    R -->|"repo + commit + declaration"| N["abc-proof-navigator (public)"]
     X["other routes: papers and repositories"] -->|source records| N
 ```
 

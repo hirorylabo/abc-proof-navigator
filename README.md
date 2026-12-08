@@ -5,11 +5,13 @@
 A research map of the approaches to the abc conjecture, for humans and AI agents: claims,
 sources, formal developments, audits, open tasks and failed attempts, each with its evidence.
 
-**Early public beta (v0.1.0-beta).** Only the [IUT track](data/track/iut.yaml) has content: it
-links the comparator, local indeterminacy results and eight open problems to a pinned research
-revision. The other seven tracks are stubs. There is no web portal yet; the data are YAML
-records and a validator. This beta is not the v0.1.0 release of Phase 9 of the
-[roadmap](ROADMAP.md), whose completion criteria are not met.
+**Early public beta (v0.1.0-beta), published on 2026-12-08.** Only the
+[IUT track](data/track/iut.yaml) has content: it links the comparator, local indeterminacy
+results and eight open problems to a pinned research revision. That revision belongs to the IUT
+research repository, which is not public yet (its publication is planned for 2026-12-11), so
+outside readers cannot open those references until then. The other seven tracks are stubs.
+There is no web portal yet; the data are YAML records and a validator. This beta is not the
+v0.1.0 release of Phase 9 of the [roadmap](ROADMAP.md), whose completion criteria are not met.
 [Release notes](RELEASE_NOTES.md) · [Inheritance and verification](INVENTORY.md#7-phase-2-inheritance) ·
 [Roadmap](ROADMAP.md) · [Handoff](HANDOFF.md) · [日本語](README.ja.md)
 
@@ -44,6 +46,9 @@ python3 -m pip install -r requirements.txt
 ./scripts/check.sh
 ```
 
+This repository uses SHA-256 object ids, a public preview on GitHub, so cloning it needs Git
+2.30 or later ([GitHub's note](https://docs.github.com/en/repositories/creating-and-managing-repositories/about-repositories)).
+
 ## Documents
 
 - [PROJECT_CONTEXT.md](PROJECT_CONTEXT.md): purpose, landscape, repository architecture, and
@@ -58,9 +63,10 @@ python3 -m pip install -r requirements.txt
 ## Related repositories
 
 - [`hirorylabo/iut-proof-explorer`](https://github.com/hirorylabo/iut-proof-explorer): Lean
-  research on IUT, on top of `lana-agents/iut`. It is a new independent repository, not a GitHub
-  fork. The research pin recorded here is replaced by a revision of that repository when this
-  beta is published ([HANDOFF.md](HANDOFF.md)).
+  research on IUT, on top of `lana-agents/iut`. Not public yet: it is to be published as a new
+  independent repository, not a GitHub fork, on 2026-12-11 (planned). The research pin recorded
+  here is then replaced by the corresponding revision of that repository
+  ([HANDOFF.md](HANDOFF.md)).
 - [`lana-agents/iut`](https://github.com/lana-agents/iut) (public, Apache-2.0 at the pinned
   base commit): referenced at pinned commits only.
 

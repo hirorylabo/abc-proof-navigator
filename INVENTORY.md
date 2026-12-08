@@ -1,6 +1,8 @@
 # Inventory of existing assets (Phase 1)
 
-Snapshot of 2026-12-06, taken by the Phase 1 session. Each row says how it was checked.
+Snapshot of 2026-12-06, taken by the Phase 1 session. Each row says how it was checked. It
+describes the repositories as they were then, when both were private; this repository was
+published on 2026-12-08 ([release notes](RELEASE_NOTES.md)).
 Nothing in the inventoried repositories was changed, and nothing was pushed upstream.
 
 ## 1. Method and limits
