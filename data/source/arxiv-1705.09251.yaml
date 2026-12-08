@@ -1,0 +1,49 @@
+id: source/arxiv-1705.09251
+kind: paper
+title: "Shimura curves and the abc conjecture"
+authors:
+  - Hector Pasten
+locator:
+  url: https://arxiv.org/abs/1705.09251v4
+  arxiv: "1705.09251"
+  doi: 10.1016/j.jnt.2023.07.002
+  version: arXiv v4 (2018-07-05); J. Number Theory 254 (2024) 214–335
+dates:
+  published: "2017-05-25"
+  revised: "2018-07-05"
+tracks:
+  - track/pasten
+origin: Research note of 2026-12-08 (pasten_shimura.md, Q1); checked on 2026-12-08.
+retrieval:
+  status: verified
+  checked_on: "2026-12-08"
+  checked_by: Claude (Opus 5.5), Navigator records session
+  note: >-
+    arXiv API metadata (v1 2017-05-25, v4 2018-07-05, the comment of v4 and the abstract) and the
+    Crossref record of the DOI (Journal of Number Theory 254, pages 214–335, issued January 2024).
+    arXiv has no HTML version of this paper; neither the arXiv full text nor the journal text was
+    read. The abc-triple bound in claim/pasten-shimura-valuation-product was read in the author's
+    restatement in arXiv:2312.03566v1.
+publication:
+  - value: preprint
+    as_of: "2026-12-08"
+    target_version: arXiv v1–v4 (2017–2018)
+    method: The arXiv API lists no journal reference for the arXiv versions.
+    checked_by: Claude (Opus 5.5), Navigator records session
+    evidence:
+      - https://export.arxiv.org/api/query?id_list=1705.09251
+  - value: peer-reviewed
+    as_of: "2026-12-08"
+    target_version: J. Number Theory 254 (2024) 214–335
+    method: Crossref lists a journal article with this title and author in the Journal of Number Theory (Elsevier).
+    checked_by: Claude (Opus 5.5), Navigator records session
+    evidence:
+      - https://api.crossref.org/works/10.1016/j.jnt.2023.07.002
+    limits: Whether the journal text equals arXiv v4 was not checked.
+notes: >-
+  The abstract describes a framework for Szpiro's conjecture and the abc conjecture through Shimura
+  curves and their maps to elliptic curves, with unconditional results that include effective bounds
+  for the Faltings height of elliptic curves over ℚ in terms of the conductor and bounds for products
+  of p-adic valuations of discriminants. The comment of v4 says that the degree comparison of section
+  6 was redone to bypass a technical gap in the literature, and that an appendix by R. Lemke Oliver and
+  J. Thorner relaxes some conditions in the totally real case.

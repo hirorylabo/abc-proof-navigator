@@ -1,0 +1,29 @@
+id: source/mathlib4
+kind: repository
+label: "Mathlib (leanprover-community/mathlib4)"
+locator:
+  url: https://github.com/leanprover-community/mathlib4
+  repo: leanprover-community/mathlib4
+  commit: 9f5e3ee2890d150b4b0cd169c90365256c03287b
+  version: master head on 2026-12-08 (commit dated 2026-12-07 22:04 UTC)
+license: Apache-2.0 (header of the file read)
+tracks:
+  - track/function-field
+  - track/ai-formalization
+origin: Research note of 2026-12-08 (unconditional_bounds.md, section 4); checked on 2026-12-08.
+retrieval:
+  status: verified
+  checked_on: "2026-12-08"
+  checked_by: Claude (Opus 5.5), Navigator records session
+  note: >-
+    GitHub API: master head 9f5e3ee2890d150b4b0cd169c90365256c03287b; lean-toolchain at that commit is leanprover/lean4:v4.37.0-rc2;
+    Mathlib/NumberTheory/FLT/MasonStothers.lean read at that commit, and its commit history read (first
+    added in c5adc80d438877328f3307b59a66357d9b1f95b3, "feat: Mason-Stothers theorem (polynomial ABC)
+    (#15706)", 2024-11-07; last changed in 9c98189ea3eebebb36e263edb82e7ffc6b037303, 2026-11-17).
+publication:
+  - value: unpublished
+    as_of: "2026-12-08"
+    method: A code repository, not a paper.
+    checked_by: Claude (Opus 5.5), Navigator records session
+    evidence:
+      - https://github.com/leanprover-community/mathlib4

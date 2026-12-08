@@ -1,0 +1,11 @@
+id: dependency/pasten-2612-02284-uses-shimura-valuation-product
+from: claim/pasten-2612-02284-loglog
+to: claim/pasten-shimura-valuation-product
+kind: uses
+basis: claimed
+evidence:
+  - source/arxiv-2612.02284
+notes: >-
+  Section 5.1 of arXiv:2612.02284v1 uses, "from our previous work [3]" (the J. Number Theory paper), the
+  bound ∏_{p|R} v_p(abc) ≪ R^3. It follows from Theorem 16.8 as restated (exponent 8/3 + ε) by taking
+  ε = 1/3. The use is stated by the author; the proof was not checked.

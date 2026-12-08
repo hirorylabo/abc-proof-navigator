@@ -1,21 +1,46 @@
 id: source/ryzfsu-abc-log-bound-subexponential
 kind: repository
-label: "Zhang formalization (candidate)"
+label: "ryzfsu/abc-log-bound-subexponential (Lean 4 formalization accompanying Zhang's preprint)"
+authors:
+  - Ruiyi Zhang
 locator:
   url: https://github.com/ryzfsu/abc-log-bound-subexponential
   repo: ryzfsu/abc-log-bound-subexponential
+  commit: 7cec356e3dba70397bfbf81a74313a89ab370693
+  version: release and tag v1
+dates:
+  published: "2026-11-20"
+license: >-
+  The Lean files read carry an Apache 2.0 header; GitHub's license field shows NOASSERTION; the
+  Zenodo record of the preprint lists CC BY 4.0.
 prior_art_note: >-
   Named in hirorylabo/iut-proof-explorer PRIOR_ART.md section 6 among Lean repositories on abc
-  that do not use IUT, screened on 2026-12-04 (not a registry row). Not re-checked here.
+  that do not use IUT, screened on 2026-12-04 (not a registry row).
 tracks:
   - track/transcendence
   - track/ai-formalization
 origin: >-
-  ABC_PROOF_NAVIGATOR_MASTER_PLAN.md section 3.1, candidate list (to be verified).
+  ABC_PROOF_NAVIGATOR_MASTER_PLAN.md section 3.1, candidate list; checked on 2026-12-08 with the
+  research note of that day (unconditional_bounds.md, section 2).
 retrieval:
-  status: unverified
+  status: verified
+  checked_on: "2026-12-08"
+  checked_by: Claude (Opus 5.5), Navigator records session
+  note: >-
+    GitHub API: created 2026-11-20 18:29 UTC, last push 2026-11-20 23:55 UTC; six commits on main,
+    head c352801e3e2f6ed37aed745cdb88d1aef50564d0; branch palomar at
+    7629a771c6f35598f1c56d32a5f13fb521e2ede0; release and tag v1 at 7cec356e3dba70397bfbf81a74313a89ab370693. The commits after v1 change
+    only README, citation, checksum, formalization.yaml and timestamp files (compare API).
+    lean/lean-toolchain is leanprover/lean4:v4.35.0-rc4, and lean/lake-manifest.json pins Mathlib
+    25e572b8074098af3f09d4cb2a4231cbdc584534.
 publication:
-  - value: unknown
-    as_of: "2026-12-06"
-    method: Not checked in Phase 1.
-    checked_by: Claude, Phase 1 session
+  - value: unpublished
+    as_of: "2026-12-08"
+    method: A code repository, not a paper.
+    checked_by: Claude (Opus 5.5), Navigator records session
+    evidence:
+      - https://github.com/ryzfsu/abc-log-bound-subexponential
+notes: >-
+  The formal statement is recorded in formalization/zhang-subexp-lean. The statements in the README
+  and in lean/formalization.yaml that the proof is complete and uses only the standard axioms are
+  self-reports (RESEARCH_POLICY.md section 2) and were not reproduced here.

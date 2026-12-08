@@ -1,17 +1,42 @@
 id: source/arxiv-2612.02284
 kind: paper
-label: "Pasten new paper (candidate)"
+title: "A bound related to the abc conjecture"
+authors:
+  - Hector Pasten
 locator:
-  url: https://arxiv.org/abs/2612.02284
+  url: https://arxiv.org/abs/2612.02284v1
   arxiv: "2612.02284"
+  version: v1
+dates:
+  published: "2026-12-01"
 tracks:
   - track/pasten
+  - track/transcendence
 origin: >-
-  ABC_PROOF_NAVIGATOR_MASTER_PLAN.md section 3.1, candidate list (to be verified).
+  ABC_PROOF_NAVIGATOR_MASTER_PLAN.md section 3.1, candidate list; checked on 2026-12-08 with the
+  research note of that day (pasten_shimura.md, Q3).
 retrieval:
-  status: unverified
+  status: verified
+  checked_on: "2026-12-08"
+  checked_by: Claude (Opus 5.5), Navigator records session
+  note: >-
+    arXiv API metadata (v1 only, submitted 2026-12-01 17:35 UTC, math.NT, comment "Feedback is very
+    welcome", no journal reference) and the arXiv HTML of v1, where the abstract, the introduction,
+    Theorem 1.1, the setup of section 5, section 6 (acknowledgements and use of AI) and the references
+    were read. The proof was not checked.
 publication:
-  - value: unknown
-    as_of: "2026-12-06"
-    method: Not checked in Phase 1.
-    checked_by: Claude, Phase 1 session
+  - value: preprint
+    as_of: "2026-12-08"
+    target_version: v1
+    method: The arXiv API lists no journal reference and no DOI.
+    checked_by: Claude (Opus 5.5), Navigator records session
+    evidence:
+      - https://export.arxiv.org/api/query?id_list=2612.02284
+notes: >-
+  The introduction says that the abc conjecture remains open and that even log c ≪ log R seems out of
+  reach; it describes the bounds of Stewart–Tijdeman and Stewart–Yu as being of the form
+  log log c ≪ log R, the strongest being log c ≪_ε R^(1/3+ε), and says that Zhang has proposed a proof
+  of log c ≪_ε R^ε (claim/zhang-subexp-log-c). Section 6 says that the work builds on Zhang's ideas,
+  that the proof ended up rather different, and that AI was used to study Zhang's paper, to explore
+  directions and to test the author's ideas. Funding named: ANID Fondecyt Regular 1230507 and CENIA
+  (FB210017 Basal ANID).

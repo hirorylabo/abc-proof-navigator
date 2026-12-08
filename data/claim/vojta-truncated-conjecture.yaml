@@ -1,0 +1,41 @@
+id: claim/vojta-truncated-conjecture
+kind: conjecture
+title:
+  en: "Vojta's conjecture with truncated counting functions, for rational points over ℚ"
+  ja: "切り詰めた個数関数による Vojta 予想（ℚ 上の有理点）"
+statement:
+  text: >-
+    Let X be a smooth projective variety over ℚ, D a reduced effective normal crossings divisor on X
+    defined over ℚ, A an ample line sheaf on X, and ε > 0. There is a proper Zariski closed set Z ⊆ X,
+    depending on these data, such that for all x ∈ X(ℚ) not in Z,
+    h_X(K_X ⊗ O(D), x) < N^(1)_X(D, x) + ε · h(A, x) + O(1), where K_X is the canonical sheaf and
+    N^(1) the truncated counting function. Stated as in Pasten, arXiv:2205.07841v3, Conjecture 1.4,
+    which attributes it to Vojta.
+  hypotheses:
+    - X is smooth and projective over ℚ; D is a reduced effective normal crossings divisor over ℚ; A is ample.
+  quantifiers: "∀ (X, D, A) as above, ∀ ε > 0, ∃ a proper Zariski closed Z ⊆ X, ∀ x ∈ X(ℚ) ∖ Z"
+  constants: The constant in O(1) may depend on all the data except x.
+  latex: h_X(\mathscr{K}_X\otimes\mathscr{O}(D),x)<N^{(1)}_X(D,x)+\epsilon\,h(\mathscr{A},x)+O(1)
+stated_in:
+  - source: source/arxiv-2205.07841
+    locator: v3, section 1.6, Conjecture 1.4
+  - source: source/arxiv-math-9806171
+    locator: the original formulation, cited by Pasten as [16] (Internat. Math. Res. Notices 1998); full text not read
+tracks:
+  - track/vojta
+status:
+  mathematical:
+    - value: conjecture
+      as_of: "2026-12-08"
+      method: Read Conjecture 1.4 and the remarks after it in the arXiv HTML of Pasten 2205.07841v3.
+      checked_by: Claude (Opus 5.5), Navigator records session
+      limits: >-
+        Recorded for rational points over ℚ as in the restatement; Vojta's general formulations (over
+        number fields, for algebraic points of bounded degree) were not read in the original. The
+        absence of other statuses is not a judgment on any claimed proof of a case of it.
+notes: >-
+  Pasten (2022) writes that, for varieties whose rational points are Zariski dense, the only
+  unconditional results then available were for P^1, namely the exponential bounds toward abc, and
+  states a higher-dimensional result in the direction of the conjecture (not recorded here). Soulé's
+  preprint arXiv:2611.05217 claimed a conjecture of Vojta for curves of genus two; the comment of its
+  v2 says the paper is false (source/arxiv-2611.05217).

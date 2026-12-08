@@ -1,0 +1,30 @@
+id: source/stewart-yu-2001
+kind: paper
+title: "On the abc conjecture, II"
+authors:
+  - C. L. Stewart
+  - Kunrui Yu
+locator:
+  url: https://doi.org/10.1215/S0012-7094-01-10815-6
+  doi: 10.1215/s0012-7094-01-10815-6
+  version: Duke Math. J. 108 (2001), no. 1, 169–181
+dates:
+  published: "2001-05-15"
+tracks:
+  - track/transcendence
+origin: Research note of 2026-12-08 (unconditional_bounds.md, section 1); bibliographic data checked on 2026-12-08.
+retrieval:
+  status: unverified
+  checked_on: "2026-12-08"
+  checked_by: Claude (Opus 5.5), Navigator records session
+  note: >-
+    Only the Crossref record of the DOI was read (title, authors, Duke Mathematical Journal 108,
+    issue 1, pages 169–181, 2001-05-15). The paper itself was not opened; its Theorem 1 was read in
+    later restatements (claim/stewart-yu-2001).
+publication:
+  - value: peer-reviewed
+    as_of: "2026-12-08"
+    method: Crossref lists a journal article in the Duke Mathematical Journal (Duke University Press).
+    checked_by: Claude (Opus 5.5), Navigator records session
+    evidence:
+      - https://api.crossref.org/works/10.1215/s0012-7094-01-10815-6

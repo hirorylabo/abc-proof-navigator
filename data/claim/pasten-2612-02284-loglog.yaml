@@ -1,0 +1,44 @@
+id: claim/pasten-2612-02284-loglog
+kind: claim
+title:
+  en: "arXiv:2612.02284v1, Theorem 1.1: log log c ≪ (log R)/log log R, as claimed by the author"
+  ja: "arXiv:2612.02284v1 の Theorem 1.1（log log c ≪ (log R)/log log R、著者の主張）"
+statement:
+  text: >-
+    As a, b, c vary over coprime positive integers with a + b = c and R = rad(abc),
+    log log c ≪ (log R)/(log log R); that is, there is a constant κ > 0 such that
+    log c ≤ R^(κ / log log R) for all but finitely many such triples. This record reports the author's
+    statement; it does not assert it.
+  hypotheses:
+    - a, b and c are coprime positive integers with a + b = c.
+  quantifiers: "∃ κ > 0, for all but finitely many triples (a, b, c) as above"
+  constants: >-
+    The paper does not say whether κ or the finite set of exceptions is effective; the proof argues by
+    contradiction along a sequence of triples (section 5.1).
+  latex: \log\log c\ll\frac{\log R}{\log\log R}
+stated_in:
+  - source: source/arxiv-2612.02284
+    locator: v1 (2026-12-01), Theorem 1.1; abstract
+tracks:
+  - track/pasten
+  - track/transcendence
+status:
+  mathematical:
+    - value: proof-claimed
+      as_of: "2026-12-08"
+      target_version: arXiv:2612.02284v1 (2026-12-01)
+      method: >-
+        Read the abstract, Theorem 1.1, the setup of the proof (section 5.1) and section 6 in the
+        arXiv HTML of v1. Recorded as the author's claim; the proof was not checked.
+      checked_by: Claude (Opus 5.5), Navigator records session
+      evidence:
+        - source/arxiv-2612.02284
+      limits: >-
+        A preprint posted seven days before this record; no refereeing, published comment or
+        independent check was found as of 2026-12-08. Not ranked against bounds of other forms.
+notes: >-
+  The paper presents the result as motivated by Zhang's proposed subexponential bound
+  (dependency/pasten-2612-02284-related-zhang-subexp) and says that its argument departs from Zhang's
+  at a technical level in several crucial points. Section 5.1 uses the valuation-product bound of the
+  author's Shimura-curve paper (dependency/pasten-2612-02284-uses-shimura-valuation-product). Whether
+  the constant is effective is task/pasten-p1.

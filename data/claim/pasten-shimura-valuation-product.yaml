@@ -1,0 +1,45 @@
+id: claim/pasten-shimura-valuation-product
+kind: theorem
+title:
+  en: "Pasten, Shimura curves and the abc conjecture, Theorem 16.8: a bound for the product of the valuations in an abc triple"
+  ja: "Pasten『Shimura curves and the abc conjecture』の Theorem 16.8（abc の三つ組の付値の積の評価）"
+statement:
+  text: >-
+    For every ε > 0 there is a number κ_ε depending only on ε such that, for all coprime positive
+    integers a, b, c with a + b = c, the product over the primes p dividing abc of the valuations
+    ν_p(abc) is at most κ_ε · rad(abc)^(8/3+ε). Read in the author's restatement as Theorem 2.5 of
+    arXiv:2312.03566v1, which cites it as Theorem 16.8 of the Journal of Number Theory paper.
+  hypotheses:
+    - a, b and c are coprime positive integers with a + b = c.
+  quantifiers: "∀ ε > 0, ∃ κ_ε, ∀ (a, b, c) as above"
+  constants: κ_ε depends only on ε; the restatement does not say whether it is effective.
+  latex: \prod_{p\mid abc}\nu_p(abc)\le\kappa_\varepsilon\,\mathrm{rad}(abc)^{8/3+\varepsilon}
+stated_in:
+  - source: source/arxiv-1705.09251
+    locator: J. Number Theory 254 (2024), Theorem 16.8 (as cited; not read in the original)
+  - source: source/arxiv-2312.03566
+    locator: v1, section 2, Theorem 2.5
+tracks:
+  - track/pasten
+status:
+  mathematical:
+    - value: partial-result
+      as_of: "2026-12-08"
+      target_version: J. Number Theory 254 (2024) 214–335, as restated in arXiv:2312.03566v1
+      method: >-
+        Read Theorem 2.5 and the sketch of its proof (Frey–Hellegouarch curves, degrees of modular
+        and Shimura-curve parametrizations) in the arXiv HTML of 2312.03566v1; publication checked in
+        Crossref. Recorded as a published result; the proof was not checked.
+      checked_by: Claude (Opus 5.5), Navigator records session
+      evidence:
+        - source/arxiv-1705.09251
+        - source/arxiv-2312.03566
+      limits: >-
+        The statement was not read in the original paper (no arXiv HTML; the journal text was not
+        opened), so the wording and the exponent come from the author's own restatement. It bounds a
+        product of valuations, not c in terms of rad(abc).
+notes: >-
+  Section 2 of arXiv:2312.03566v1 lists it among the results that paper needs
+  (dependency/pasten-invent-uses-shimura-valuation-product), and section 5.1 of arXiv:2612.02284v1
+  uses it in the form ∏_{p|R} v_p(abc) ≪ R^3, which follows with ε = 1/3
+  (dependency/pasten-2612-02284-uses-shimura-valuation-product).

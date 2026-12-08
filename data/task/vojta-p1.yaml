@@ -1,0 +1,21 @@
+id: task/vojta-p1
+title:
+  en: Write out the deduction of abc from Vojta's conjecture for P^1 and three points
+  ja: P^1 と 3 点についての Vojta 予想から abc を導く過程を書き出す
+tracks:
+  - track/vojta
+targets:
+  - claim/vojta-truncated-conjecture
+sources:
+  - source: source/arxiv-2205.07841
+    locator: v3, sections 1.5 and 1.6, formulation (1.3) and Conjecture 1.4
+  - source: source/arxiv-math-9806171
+    locator: v1
+barriers:
+  - The heights and the truncated counting function have to be normalized so that they match log c and log rad(abc), including the bounded terms.
+done_when: >-
+  A short written derivation goes from Conjecture 1.4 with X = P^1 and D = [0] + [1] + [∞] to the
+  statement of claim/abc-conjecture, stating each normalization and constant, and is stored as an
+  attempt record; the basis of dependency/vojta-truncated-implies-abc is then reviewed against it.
+verify: A second reader checks the derivation line by line against the cited sources.
+state: open

@@ -1,20 +1,54 @@
 id: source/arxiv-2410.12234
 kind: paper
-label: "Exceptional set paper (candidate)"
+title: "Bounds on the exceptional set in the abc conjecture"
+authors:
+  - Christian Bernert
+  - Tim Browning
+  - Jared Duker Lichtman
+  - Joni Teräväinen
 locator:
-  url: https://arxiv.org/abs/2410.12234
+  url: https://arxiv.org/abs/2410.12234v2
   arxiv: "2410.12234"
+  doi: 10.5802/crmath.862
+  version: arXiv v2 (2026-05-09); Comptes Rendus. Mathématique 364 (G3), 821–831 (2026-12-07)
+dates:
+  published: "2024-10-16"
+  revised: "2026-05-09"
 prior_art_note: >-
   hirorylabo/iut-proof-explorer PRIOR_ART.md section 6 screened b-mehta/ABC-Exceptions (Lean, abc
   without IUT). Whether that repository formalizes this paper was not checked.
 tracks:
   - track/analytic
 origin: >-
-  ABC_PROOF_NAVIGATOR_MASTER_PLAN.md section 3.1, candidate list (to be verified).
+  ABC_PROOF_NAVIGATOR_MASTER_PLAN.md section 3.1, candidate list; checked on 2026-12-08 with the
+  research note of that day (unconditional_bounds.md, section 3).
 retrieval:
-  status: unverified
+  status: verified
+  checked_on: "2026-12-08"
+  checked_by: Claude (Opus 5.5), Navigator records session
+  note: >-
+    arXiv API metadata (v1 2024-10-16, v2 2026-05-09, comment "12 pages; Python linear programming code
+    included in the appendix"); the arXiv HTML of v2, where the definitions, Proposition 1.1, Theorems
+    1.2 and 1.3, the acknowledgements and the references were read; and the Crossref record of the DOI
+    (Comptes Rendus. Mathématique 364, issue G3, pages 821–831, published online 2026-12-07, CC BY 4.0).
+    The journal page was not opened.
 publication:
-  - value: unknown
-    as_of: "2026-12-06"
-    method: Not checked in Phase 1.
-    checked_by: Claude, Phase 1 session
+  - value: preprint
+    as_of: "2026-12-08"
+    target_version: arXiv v1 and v2
+    method: The arXiv API lists no journal reference for the arXiv versions.
+    checked_by: Claude (Opus 5.5), Navigator records session
+    evidence:
+      - https://export.arxiv.org/api/query?id_list=2410.12234
+  - value: peer-reviewed
+    as_of: "2026-12-08"
+    target_version: Comptes Rendus. Mathématique 364 (2026) 821–831
+    method: Crossref lists a journal article with this title and these four authors, published online 2026-12-07.
+    checked_by: Claude (Opus 5.5), Navigator records session
+    evidence:
+      - https://api.crossref.org/works/10.5802/crmath.862
+    limits: The journal text was not compared with arXiv v2.
+notes: >-
+  Version 2 says that it merges an earlier article of the last three authors with a later improvement
+  and simplification by the first author. The acknowledgements thank Bhavik Mehta for his assistance with
+  using Lean to verify parts of an earlier version (task/bclt-lean-check).

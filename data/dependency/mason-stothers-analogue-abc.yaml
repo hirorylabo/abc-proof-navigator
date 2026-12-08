@@ -1,0 +1,10 @@
+id: dependency/mason-stothers-analogue-abc
+from: claim/mason-stothers
+to: claim/abc-conjecture
+kind: analogue
+evidence:
+  - source/arxiv-2408.15180
+notes: >-
+  Baek and Lee (arXiv:2408.15180, abstract) call the Mason–Stothers theorem a function field analogue
+  of the abc conjecture with a much more elementary proof; the degree of the radical plays the role of
+  log rad(abc). An analogy, not a logical edge: neither statement is derived from the other.

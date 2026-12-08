@@ -1,0 +1,10 @@
+id: dependency/pasten-invent-uses-shimura-valuation-product
+from: claim/pasten-invent-subexp-abc
+to: claim/pasten-shimura-valuation-product
+kind: uses
+basis: claimed
+evidence:
+  - source/arxiv-2312.03566
+notes: >-
+  Section 2 of arXiv:2312.03566v1 states Theorem 16.8 of the Shimura-curve paper as Theorem 2.5, among
+  "the results that we need". Which steps of the proof of Theorem 1.4 use it was not traced here.

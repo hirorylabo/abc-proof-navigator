@@ -1,0 +1,35 @@
+id: formalization/mathlib-polynomial-abc
+claim: claim/mason-stothers
+repo: source/mathlib4
+commit: 9f5e3ee2890d150b4b0cd169c90365256c03287b
+language: lean4
+toolchain: leanprover/lean4:v4.37.0-rc2
+files:
+  - Mathlib/NumberTheory/FLT/MasonStothers.lean
+declarations:
+  - Polynomial.abc
+hypotheses:
+  - "k : Type* with [Field k] and [DecidableEq k]"
+  - "ha : a ≠ 0, hb : b ≠ 0, hc : c ≠ 0"
+  - "hab : IsCoprime a b"
+  - "hsum : a + b + c = 0"
+correspondence: faithful
+status:
+  formalization:
+    - value: statement-formalized
+      as_of: "2026-12-08"
+      method: >-
+        Read the statement of Polynomial.abc at the pinned commit through the GitHub API: the
+        conclusion is (natDegree a + 1 ≤ (radical (a * b * c)).natDegree ∧ the same for b and c) ∨
+        (derivative a = 0 ∧ derivative b = 0 ∧ derivative c = 0). It matches the statement of
+        claim/mason-stothers, which is written in this form.
+      checked_by: Claude (Opus 5.5), Navigator records session
+      evidence:
+        - https://github.com/leanprover-community/mathlib4/blob/9f5e3ee2890d150b4b0cd169c90365256c03287b/Mathlib/NumberTheory/FLT/MasonStothers.lean
+      limits: >-
+        Mathlib's own continuous integration builds this file, but this session neither built it nor
+        ran #print axioms, so it is not recorded as kernel-checked (RESEARCH_POLICY.md section 4;
+        validator rule 8). See task/mathlib-polynomial-abc-audit.
+notes: >-
+  Added to Mathlib on 2024-11-07 (pull request #15706); copyright header Jineon Baek and Seewoo Lee,
+  2024. The docstring says the proof follows notes of Franz Lemmermeyer, essentially Snyder's proof.

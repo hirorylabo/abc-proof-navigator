@@ -6,9 +6,31 @@ name:
 kind: cross-cutting
 summary:
   en: >-
-    Lean 4, Mathlib and Formal Conjectures; formalization, proof search and independent audit with AI agents, across all routes. A means of checking, not a mathematical route of its own.
+    Lean 4, Mathlib and Formal Conjectures; formalization, proof search and independent audit with AI
+    agents, across all routes. A means of checking, not a mathematical route of its own.
   ja: >-
-    Lean 4、Mathlib、Formal Conjectures。AI エージェントによる形式化・証明探索・独立監査を、全ルートに横断して扱う。数学的な研究ルートではなく、検証の手段。
-data_status: stub
+    Lean 4、Mathlib、Formal Conjectures。AI エージェントによる形式化・証明探索・独立監査を、全ルートに横断して扱う。
+    数学的な研究ルートではなく、検証の手段。
+key_claims:
+  - claim/abc-finiteness
+  - claim/mason-stothers
+  - claim/zhang-subexp-log-c
+open_tasks:
+  - task/mathlib-polynomial-abc-audit
+  - task/zhang-subexp-audit
+  - task/bclt-lean-check
+data_status: seeded
 provenance: >-
-  ABC_PROOF_NAVIGATOR_MASTER_PLAN.md section 3 (2026-12-06). Names and scope only; not yet checked against primary sources.
+  Records added on 2026-12-08 from the GitHub API, the Zenodo API, the X post's page metadata and two
+  news pages, cross-checked with the research notes of 2026-12-08 in the owner's IUT project. The scope
+  comes from ABC_PROOF_NAVIGATOR_MASTER_PLAN.md section 3 (2026-12-06).
+notes: >-
+  State as of 2026-12-08. Formal statements recorded: the formal-conjectures finiteness form of abc,
+  Mathlib's Polynomial.abc and the Lean statement accompanying Zhang's preprint; none of them was built
+  or audited by this project, so all are statement-formalized. Items dated 2026-11-01 or later: the post
+  of Levent Alpöge on X (2026-12-07 23:21 UTC) announcing results that include abc over number fields,
+  obtained heavily using Claude; what was read is the opening of the post and two secondary reports, and
+  no manuscript, proof or independent check was found, so it is recorded as an announcement and its
+  sources only. It is neither an announcement by a company nor a result recorded here. The repository
+  Miyamoto-Renya/ABC-RESEARCH (2026-12-04) self-reports a Lean formalization of an unconditional bound
+  and is kept as a source until its code is read.

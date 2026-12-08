@@ -1,0 +1,50 @@
+id: source/arxiv-math-9806171
+kind: paper
+title: "A more general abc conjecture"
+authors:
+  - Paul Vojta
+locator:
+  url: https://arxiv.org/abs/math/9806171v1
+  doi: 10.1155/s1073792898000658
+  version: arXiv math/9806171 v1; Internat. Math. Res. Notices 1998, no. 21, 1103–1116
+dates:
+  published: "1998-06-09"
+tracks:
+  - track/vojta
+origin: Research note of 2026-12-08 (unconditional_bounds.md, section 5); checked on 2026-12-08.
+retrieval:
+  status: verified
+  checked_on: "2026-12-08"
+  checked_by: Claude (Opus 5.5), Navigator records session
+  note: >-
+    arXiv API metadata (v1 only, 1998-06-09, math.NT, no journal reference) and the abstract; the
+    Crossref record of the DOI; and the bibliography of Pasten, arXiv:2205.07841v3 (reference [16]).
+    The full text was not read. The schema's arxiv field takes only new-style identifiers, so the identifier is
+    given in the URL and the version.
+publication:
+  - value: preprint
+    as_of: "2026-12-08"
+    target_version: v1
+    method: The arXiv API lists no journal reference and no DOI.
+    checked_by: Claude (Opus 5.5), Navigator records session
+    evidence:
+      - https://export.arxiv.org/api/query?id_list=math/9806171
+  - value: peer-reviewed
+    as_of: "2026-12-08"
+    target_version: Internat. Math. Res. Notices 1998, no. 21, 1103–1116
+    method: >-
+      Pasten (arXiv:2205.07841v3, reference [16]) cites the paper under this title in that issue and on
+      those pages; Crossref lists an article by Vojta in that issue starting on page 1103, with an
+      empty title field.
+    checked_by: Claude (Opus 5.5), Navigator records session
+    evidence:
+      - https://api.crossref.org/works/10.1155/s1073792898000658
+      - https://arxiv.org/html/2205.07841v3
+    limits: The journal text was not compared with arXiv v1.
+notes: >-
+  The abstract formulates a conjecture that generalizes both the Masser–Oesterlé abc conjecture and the
+  author's conjecture for algebraic points of bounded degree, shows that it is implied by the earlier
+  conjecture, and says that the original abc conjecture corresponds to the Second Main Theorem with
+  truncated counting functions on P^1 for the divisor [0]+[1]+[∞], an analogy with Nevanlinna theory.
+  Pasten (arXiv:2205.07841v3) cites it as the source of the conjecture with truncated counting
+  functions (claim/vojta-truncated-conjecture) and calls it a far-reaching generalization of abc.

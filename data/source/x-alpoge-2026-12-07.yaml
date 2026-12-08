@@ -1,0 +1,39 @@
+id: source/x-alpoge-2026-12-07
+kind: website
+label: "Post by Levent Alpöge (@__alpoge__) on X, 2026-12-07 23:21 UTC"
+authors:
+  - Levent Alpöge
+locator:
+  url: https://x.com/__alpoge__/status/2130080183470411888
+dates:
+  published: "2026-12-07"
+tracks:
+  - track/ai-formalization
+origin: >-
+  Research notes of 2026-12-08 (alpoge_announcement.md; ai_formal_news.md, section 3), which took the
+  URL from secondary reports; checked on 2026-12-08.
+retrieval:
+  status: verified
+  checked_on: "2026-12-08"
+  checked_by: Claude (Opus 5.5), Navigator records session
+  note: >-
+    A plain request to the URL returned the page, whose description metadata held the opening of the
+    post, cut off in its fifth item; the rest of the post and any replies were not read. The research
+    note's earlier request had returned HTTP 402. The time, 23:21 UTC on 2026-12-07 (08:21 JST on
+    2026-12-08), is derived from the post id.
+publication:
+  - value: unpublished
+    as_of: "2026-12-08"
+    method: A post on a social network, not a paper.
+    checked_by: Claude (Opus 5.5), Navigator records session
+    evidence:
+      - https://x.com/__alpoge__/status/2130080183470411888
+notes: >-
+  The opening says that the author and a colleague, not named for now, obtained a list of results
+  heavily using Claude, a couple of days after "grh" (read by MLQ as his earlier announcement on the
+  Riemann hypothesis). The visible items are abc (over number fields, uniform, optimal to first order,
+  Szpiro), effective Roth (subspace), effective Mordell (Shafarevich), Vojta (Bombieri–Lang) and a fifth
+  item that is cut off. No manuscript or proof is linked in what was read. A statements-only Lean
+  archive that secondary reports attribute to the author (alpo.ge/statements_only.tar.gz) was not
+  downloaded and is not used in any record. No claim record is made, because the statements cannot be
+  read precisely from what is available.

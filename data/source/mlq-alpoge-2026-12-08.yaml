@@ -1,0 +1,29 @@
+id: source/mlq-alpoge-2026-12-08
+kind: website
+title: "Anthropic's Levent Alpöge claims Claude-aided proofs of abc and Vojta"
+label: MLQ.ai news article (secondary report)
+locator:
+  url: https://mlq.ai/news/anthropics-levent-alpoge-claims-claude-aided-proofs-of-abc-and-vojta/
+dates:
+  published: "2026-12-08"
+tracks:
+  - track/ai-formalization
+origin: Research note of 2026-12-08 (alpoge_announcement.md); checked on 2026-12-08.
+retrieval:
+  status: verified
+  checked_on: "2026-12-08"
+  checked_by: Claude (Opus 5.5), Navigator records session
+  note: >-
+    Read the page: published 2026-12-08 03:14 (UTC−5); it links the post on X and adds no primary
+    material.
+publication:
+  - value: unpublished
+    as_of: "2026-12-08"
+    method: A news article (secondary report), not a paper.
+    checked_by: Claude (Opus 5.5), Navigator records session
+    evidence:
+      - https://mlq.ai/news/anthropics-levent-alpoge-claims-claude-aided-proofs-of-abc-and-vojta/
+notes: >-
+  The article reports the post as a claim; it says that a full write-up is to come, that only a file of
+  statements was posted for now, that no independent mathematician had checked the claims, and that
+  Anthropic had not commented. Stage: a secondary report of an announcement.

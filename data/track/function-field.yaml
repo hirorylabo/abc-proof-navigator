@@ -6,9 +6,25 @@ name:
 kind: approach
 summary:
   en: >-
-    The Mason–Stothers theorem, abc for polynomials, differential and function-field methods, and what may transfer to the integers.
+    The Mason–Stothers theorem, abc for polynomials, differential and function-field methods, and what
+    may transfer to the integers.
   ja: >-
     Mason–Stothers の定理、多項式の ABC、微分と関数体の手法、整数への応用の可能性。
-data_status: stub
+people:
+  - W. W. Stothers
+  - R. C. Mason
+  - Noah Snyder
+key_claims:
+  - claim/mason-stothers
+open_tasks:
+  - task/mathlib-polynomial-abc-audit
+data_status: seeded
 provenance: >-
-  ABC_PROOF_NAVIGATOR_MASTER_PLAN.md section 3 (2026-12-06). Names and scope only; not yet checked against primary sources.
+  Records added on 2026-12-08 from Crossref, the arXiv API and the GitHub API (Mathlib), cross-checked
+  with the research notes of 2026-12-08 in the owner's IUT project. The scope comes from
+  ABC_PROOF_NAVIGATOR_MASTER_PLAN.md section 3 (2026-12-06).
+notes: >-
+  State as of 2026-12-08. The polynomial theorem is recorded with its Mathlib formalization, pinned at
+  a Mathlib commit and not audited here. The original papers were not opened. Formalizations in
+  Isabelle (the AFP entry Mason_Stothers) and Lean 3 are named in arXiv:2408.15180 and were not opened.
+  What may transfer from the function field case to the integers is not recorded yet.

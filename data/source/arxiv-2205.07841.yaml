@@ -1,0 +1,38 @@
+id: source/arxiv-2205.07841
+kind: paper
+title: "On the arithmetic case of Vojta's conjecture with truncated counting functions"
+authors:
+  - Hector Pasten
+locator:
+  url: https://arxiv.org/abs/2205.07841v3
+  arxiv: "2205.07841"
+  version: v3
+dates:
+  published: "2022-05-16"
+  revised: "2022-07-04"
+tracks:
+  - track/vojta
+  - track/transcendence
+origin: Research note of 2026-12-08 (unconditional_bounds.md, sections 1 and 5); checked on 2026-12-08.
+retrieval:
+  status: verified
+  checked_on: "2026-12-08"
+  checked_by: Claude (Opus 5.5), Navigator records session
+  note: >-
+    arXiv API metadata (v1 2022-05-16, v3 2022-07-04, comment "Updated references", no journal
+    reference) and the arXiv HTML of v3, where equations (1.1) and (1.3), Conjecture 1.4 and the
+    remarks after it were read.
+publication:
+  - value: preprint
+    as_of: "2026-12-08"
+    target_version: v1–v3
+    method: The arXiv API lists no journal reference and no DOI; no journal version was found in this session.
+    checked_by: Claude (Opus 5.5), Navigator records session
+    evidence:
+      - https://export.arxiv.org/api/query?id_list=2205.07841
+notes: >-
+  The abstract says that the paper proves a Diophantine approximation inequality for rational points
+  on varieties of any dimension in the direction of Vojta's conjecture with truncated counting
+  functions, gives a bound toward abc that is subexponential in several cases, and shows that the
+  Lang–Waldschmidt conjecture implies a special case of that conjecture. Its methods are based on
+  linear forms in logarithms.

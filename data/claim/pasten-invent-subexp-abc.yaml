@@ -1,0 +1,47 @@
+id: claim/pasten-invent-subexp-abc
+kind: theorem
+title:
+  en: "Pasten, Invent. Math. 236 (2024), Theorem 1.4: subexponential abc bounds under a size or prime-factor condition"
+  ja: "Pasten、Invent. Math. 236 (2024) の Theorem 1.4（大きさまたは素因数の条件のもとでの準指数的な abc の評価）"
+statement:
+  text: >-
+    Let a, b, c vary over coprime positive integers with a + b = c and write R = rad(abc).
+    (1) There is an absolute constant κ > 0 such that if a ≤ c^(1−η) for a number η > 0, then
+    log c ≤ η^(−1) · exp(κ · √((log R) · log_2 R)). (2) With q = min{P(a), P(b), P(c)}, where P is
+    the largest prime factor, there is an absolute constant κ > 0 for which
+    log c ≤ q · exp(κ · √((log R) · log_2 R)). Here log_2 is the twice iterated logarithm.
+  hypotheses:
+    - a, b and c are coprime positive integers with a + b = c.
+    - For (1), a ≤ c^(1−η) for some η > 0.
+  quantifiers: "∃ κ > 0 (absolute), ∀ (a, b, c) as above; for (1), also ∀ η > 0 with a ≤ c^(1−η)"
+  constants: >-
+    κ is absolute. The paper says that explicit values can be obtained with some bookkeeping for large
+    enough values of the variables, and does not compute them.
+  latex: >-
+    (1)\ a\le c^{1-\eta}\Rightarrow\log c\le\eta^{-1}\exp\bigl(\kappa\sqrt{(\log R)\log_2 R}\bigr);\quad
+    (2)\ \log c\le q\exp\bigl(\kappa\sqrt{(\log R)\log_2 R}\bigr)
+stated_in:
+  - source: source/arxiv-2312.03566
+    locator: v1, Theorem 1.4; Invent. Math. 236 (2024) 373–385
+tracks:
+  - track/pasten
+  - track/transcendence
+status:
+  mathematical:
+    - value: partial-result
+      as_of: "2026-12-08"
+      target_version: arXiv:2312.03566v1; Invent. Math. 236 (2024) 373–385
+      method: >-
+        Read Theorem 1.4 and the remarks after it in the arXiv HTML of v1; publication checked in
+        Crossref. Recorded as a published result; the proof was not checked.
+      checked_by: Claude (Opus 5.5), Navigator records session
+      evidence:
+        - source/arxiv-2312.03566
+      limits: >-
+        Read in arXiv v1; the journal text was not compared. Each bound needs its side condition (the
+        size of a in (1), the factor q in (2)), so neither bounds all triples in terms of R alone. The
+        paper presents item (2) as an improvement on Theorem 2 of Stewart–Yu (2001) after more than two
+        decades; it is not ranked here against bounds of other forms.
+notes: >-
+  The same paper also states P(n^2+1) ≥ κ (log_2 n)^2 / log_3 n (Theorem 1.1). Its inputs include the
+  Shimura-curve bounds of the author's Journal of Number Theory paper (section 2).

@@ -1,0 +1,38 @@
+id: source/arxiv-2408.15180
+kind: paper
+title: "Formalizing Mason-Stothers Theorem and its Corollaries in Lean 4"
+authors:
+  - Jineon Baek
+  - Seewoo Lee
+locator:
+  url: https://arxiv.org/abs/2408.15180v2
+  arxiv: "2408.15180"
+  version: v2
+dates:
+  published: "2024-08-27"
+  revised: "2025-09-25"
+tracks:
+  - track/function-field
+  - track/ai-formalization
+origin: Research note of 2026-12-08 (unconditional_bounds.md, section 4); checked on 2026-12-08.
+retrieval:
+  status: verified
+  checked_on: "2026-12-08"
+  checked_by: Claude (Opus 5.5), Navigator records session
+  note: >-
+    arXiv API metadata (v1 2024-08-27, v2 2025-09-25, comment "Addressed the latest reviews",
+    categories cs.LO and math.RA) and the abstract. The full text was not read.
+publication:
+  - value: preprint
+    as_of: "2026-12-08"
+    target_version: v1 and v2
+    method: The arXiv API lists no journal reference and no DOI.
+    checked_by: Claude (Opus 5.5), Navigator records session
+    evidence:
+      - https://export.arxiv.org/api/query?id_list=2408.15180
+notes: >-
+  The abstract calls the Mason–Stothers theorem a function field analogue of the abc conjecture with a
+  much more elementary proof, says that the authors formalize Snyder's proof in Lean 4 together with
+  consequences (Fermat–Cartan equations in polynomials, the nonparametrizability of a certain elliptic
+  curve, Davenport's theorem), and compares the work with formalizations by Eberl in Isabelle and by
+  Wagemaker in Lean 3.

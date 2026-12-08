@@ -6,9 +6,28 @@ name:
 kind: approach
 summary:
   en: >-
-    Shimura curves, modular forms, elliptic curves, Arakelov geometry, Frey and Szpiro type inequalities, and upper bounds of abc type.
+    Shimura curves, modular forms, elliptic curves, Arakelov geometry, Frey and Szpiro type
+    inequalities, and upper bounds of abc type, combined in later work with linear forms in logarithms.
   ja: >-
-    志村曲線、モジュラー形式、楕円曲線、Arakelov 幾何学、Frey・Szpiro 型の不等式、ABC 型の上界。
-data_status: stub
+    志村曲線、モジュラー形式、楕円曲線、Arakelov 幾何学、Frey・Szpiro 型の不等式、ABC 型の上界。後の仕事では、
+    対数の一次形式と組み合わせる。
+people:
+  - Hector Pasten
+key_claims:
+  - claim/pasten-shimura-valuation-product
+  - claim/pasten-invent-subexp-abc
+  - claim/pasten-2612-02284-loglog
+open_tasks:
+  - task/pasten-p1
+data_status: seeded
 provenance: >-
-  ABC_PROOF_NAVIGATOR_MASTER_PLAN.md section 3 (2026-12-06). Names and scope only; not yet checked against primary sources.
+  Records added on 2026-12-08 from the arXiv API, the arXiv HTML of 2312.03566v1 and 2612.02284v1,
+  and Crossref, cross-checked with the research notes of 2026-12-08 in the owner's IUT project. The
+  scope comes from ABC_PROOF_NAVIGATOR_MASTER_PLAN.md section 3 (2026-12-06).
+notes: >-
+  State as of 2026-12-08. Two published results (J. Number Theory 2024; Invent. Math. 2024) and one
+  preprint (arXiv:2612.02284v1, 2026-12-01) are recorded. Their bounds have different forms and side
+  conditions and are not ranked. No formalization of these results is recorded: the research note of
+  2026-12-08 found none in arXiv, Crossref and web searches and did not search GitHub code, Lean
+  Zulip, Mathlib or the Isabelle AFP; this session did not search further. No published critique or
+  erratum was found; the comment of arXiv:1705.09251v4 records the author's own change to section 6.

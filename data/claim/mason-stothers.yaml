@@ -1,0 +1,56 @@
+id: claim/mason-stothers
+kind: theorem
+title:
+  en: The Mason–Stothers theorem (abc for polynomials)
+  ja: Mason–Stothers の定理（多項式の abc）
+statement:
+  text: >-
+    Let k be a field and let a, b, c ∈ k[t] be nonzero polynomials with a + b + c = 0 and a, b
+    coprime. Then each of deg a, deg b and deg c is less than deg rad(abc), unless the derivatives of
+    a, b and c all vanish. Here rad is the product of the distinct irreducible factors. In
+    characteristic 0 a polynomial with vanishing derivative is constant, so the conclusion reads
+    max(deg a, deg b, deg c) < deg rad(abc) whenever a, b, c are not all constant. Stated in the form
+    of Mathlib's Polynomial.abc.
+  hypotheses:
+    - k is a field; a, b and c are nonzero polynomials over k.
+    - a + b + c = 0, and a and b are coprime (so a, b and c are pairwise coprime).
+  quantifiers: "∀ field k, ∀ a, b, c ∈ k[t] as above"
+  latex: >-
+    \deg a+1,\ \deg b+1,\ \deg c+1\ \le\ \deg\operatorname{rad}(abc)\quad\text{or}\quad a'=b'=c'=0
+stated_in:
+  - source: source/mathlib4
+    locator: Mathlib/NumberTheory/FLT/MasonStothers.lean, theorem Polynomial.abc, at the pinned commit
+  - source: source/stothers-1981
+    locator: original publication (not opened)
+  - source: source/mason-1984
+    locator: original publication (not opened)
+  - source: source/snyder-2000
+    locator: short proof (not opened)
+tracks:
+  - track/function-field
+  - track/ai-formalization
+status:
+  mathematical:
+    - value: established-theorem
+      as_of: "2026-12-08"
+      method: >-
+        Classified from the published proofs of Stothers (1981), Mason (1984) and Snyder (2000), whose
+        bibliographic data were checked in Crossref; the statement and docstring of Polynomial.abc in
+        Mathlib, read at the pinned commit (its proof was not checked);
+        and the abstract of Baek and Lee (arXiv:2408.15180), which reports a Lean 4 formalization of
+        Snyder's proof and compares it with earlier formalizations in Isabelle and Lean 3.
+      checked_by: Claude (Opus 5.5), Navigator records session
+      evidence:
+        - source/stothers-1981
+        - source/mason-1984
+        - source/snyder-2000
+        - formalization/mathlib-polynomial-abc
+        - source/arxiv-2408.15180
+      limits: >-
+        The original papers were not opened, and the statement above is the Mathlib form; the
+        classical statements were not compared with it word by word. The Mathlib proof was not built
+        or audited here (formalization/mathlib-polynomial-abc).
+notes: >-
+  The derivative alternative is needed in positive characteristic: over the field with p elements,
+  a = t^p, b = 1 and c = −(t + 1)^p satisfy a + b + c = 0 and have vanishing derivatives, while
+  deg a = p and deg rad(abc) = 2. Related to abc by analogy (dependency/mason-stothers-analogue-abc).

@@ -9,6 +9,21 @@ summary:
     Vojta's conjectures, height theory, Nevanlinna theory, weak forms of abc, and arithmetic geometry.
   ja: >-
     Vojta 予想、高さの理論、ネヴァンリンナ理論、弱い ABC、数論幾何学。
-data_status: stub
+people:
+  - Paul Vojta
+key_claims:
+  - claim/vojta-truncated-conjecture
+open_tasks:
+  - task/vojta-p1
+data_status: seeded
 provenance: >-
-  ABC_PROOF_NAVIGATOR_MASTER_PLAN.md section 3 (2026-12-06). Names and scope only; not yet checked against primary sources.
+  Records added on 2026-12-08 from the arXiv API, the arXiv HTML of Pasten 2205.07841v3 and Crossref,
+  cross-checked with the research notes of 2026-12-08 in the owner's IUT project. The scope comes from
+  ABC_PROOF_NAVIGATOR_MASTER_PLAN.md section 3 (2026-12-06).
+notes: >-
+  State as of 2026-12-08. Vojta's conjecture with truncated counting functions is recorded with its
+  implication to abc for P^1 and three points. Of the items dated 2026-11-01 or later, Soulé's
+  arXiv:2611.05217 (v1 2026-11-03) claimed a conjecture of Vojta for curves of genus two and a weak form
+  of abc, and the comment of its v2 (2026-11-25) says the paper is false; it is kept as a source only.
+  A claim of Vojta's height inequality for curves over number fields from the Joshi track (track B) is
+  proposed in a separate pull request. Vojta's book and the IMRN paper were not opened.
