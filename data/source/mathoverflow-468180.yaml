@@ -1,0 +1,38 @@
+id: source/mathoverflow-468180
+kind: website
+title: "Answer 468180 to the MathOverflow question 'Global character of ABC/Szpiro inequalities' (467696)"
+authors:
+  - Kirti Joshi
+locator:
+  url: https://mathoverflow.net/a/468180
+dates:
+  published: "2024-04-01"
+  revised: "2024-05-01"
+tracks:
+  - track/joshi-ats
+origin: Review of the Joshi records on 2026-12-08 (balance check); checked on 2026-12-08.
+retrieval:
+  status: verified
+  checked_on: "2026-12-08"
+  checked_by: Claude (Opus 5.5), Navigator records session
+  note: >-
+    Read through the StackExchange API (answers/468180 with body, its revisions and its comments):
+    posted 2024-04-01 22:29 UTC by the user shown as Kirti Joshi on question 467696; links added on
+    2024-04-02; a passage marked "Added 30th April 2024" was moved into the answer from another
+    answer by an editor on 2024-05-01 00:23 UTC; comment 1221347 by the same user on 2024-05-02 16:39
+    UTC. The linked PDF documents were not opened (no file downloads in this session).
+publication:
+  - value: unpublished
+    as_of: "2026-12-08"
+    method: A post on MathOverflow, not a paper.
+    checked_by: Claude (Opus 5.5), Navigator records session
+    evidence:
+      - https://mathoverflow.net/a/468180
+notes: >-
+  The answer quotes the author's e-mail reply to Scholze: he is working on answers to the questions
+  he has received and will post a response. The passage dated 30 April 2024 says that his responses
+  to Mochizuki's and Scholze's comments are linked; the answer links four PDF documents on the
+  author's web page (joshi-teich-quest.pdf, qa.pdf, response-to-Mochizuki.pdf and
+  local-global-issue.pdf). In comment 1221347 the author thanks Scholze and Will Sawin, says that his
+  discussion of Mochizuki's example was incorrect, and that both linked files had been updated. These
+  replies concern the 2024 versions; the documents themselves were not read here.

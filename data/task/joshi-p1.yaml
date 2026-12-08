@@ -13,6 +13,8 @@ sources:
   - source: source/mathoverflow-467995
   - source: source/mathoverflow-468079
     locator: comments 1215483 and 1215485
+  - source: source/mathoverflow-468180
+    locator: the author's 2024 answer, its passage of 2024-04-30 and comment 1221347
   - source: source/arxiv-2401.13508
     locator: v4, section 9.11 and the proof of Theorem 9.11.1
   - source: source/arxiv-2403.10430
@@ -35,5 +37,7 @@ verify: >-
 state: open
 notes: >-
   Joshi says the 2025 versions fix the issues of the earlier ones (IV v2 comment) and adds a
-  Frobenius-shifting step in IV v2 (section 1.5, Remark 6.10.3). No published expert response to the
+  Frobenius-shifting step in IV v2 (section 1.5, Remark 6.10.3); section 1.5 also states that local
+  term-by-term comparisons at each prime cannot be made without violating the concurrent global choice
+  of normalizations. The author's 2024 replies are in source/mathoverflow-468180. No published expert response to the
   2025 versions was found as of 2026-12-08.

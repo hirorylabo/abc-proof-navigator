@@ -32,15 +32,15 @@ status:
       as_of: "2026-12-08"
       target_version: arXiv:2403.10430v2 (2025-02-24)
       method: >-
-        Read the statement and its lead-in in the arXiv HTML of v2. The lead-in attributes the
-        theorem to the author's series, or to IUT I–III together with the corrections and changes
-        suggested in the "Rosetta Stone" of ATS III. Recorded as the author's claim; the proof was
+        Read the statement and its lead-in in the arXiv HTML of v2. The lead-in says that an
+        assertion of IUT IV, together with the author's series, or with IUT I–III and the corrections
+        and changes suggested in the "Rosetta Stone" of ATS III, establishes the theorem. Recorded as the author's claim; the proof was
         not checked.
       checked_by: Claude (Sonnet 5.5 / Opus 5.5), Navigator records session
       evidence:
         - source/arxiv-2403.10430
       limits: >-
-        The PDF header of v2 reads "Preliminary version for comments" and section 1.1 says the work
+        The title block of the arXiv HTML of v2 reads "Preliminary version for comments" and section 1.1 says the work
         is still in progress. A preprint with no journal publication found. The published 2024
         objections (claim/joshi-ats4-abc-szpiro) concern the chain through Theorems 6.10.1 and 7.1.1
         in the 2024 version; whether they bear on this theorem as stated in v2 was not assessed, so

@@ -54,9 +54,12 @@ status:
         - source/mochizuki-report-joshi-2024-03
         - dependency/mochizuki-2024-03-criticizes-joshi-ats3
       limits: >-
-        Addresses a 2024 version and is not carried over to v4 (RESEARCH_POLICY.md section 1). The
-        label Theorem 9.11.1 is still present in v4; whether the 2025 text changes the step objected
-        to is task/joshi-p1. The objection itself was not evaluated here.
+        The report was not opened in this session: the version it names and its argument are taken
+        from the research note's summary and stay unverified until a reader confirms them in the
+        report (source/mochizuki-report-joshi-2024-03). Addresses a 2024 version and is not carried over to v4
+        (RESEARCH_POLICY.md section 1). The label Theorem 9.11.1 is still present in v4; whether the
+        2025 text changes the step objected to is task/joshi-p1. The objection itself was not
+        evaluated here.
     - value: disputed
       as_of: "2026-12-08"
       target_version: >-
@@ -67,7 +70,9 @@ status:
         2024-03-31 UTC on question 468079 through the StackExchange API. They state that the proof
         of Theorem 9.11.1 consists of local inequalities summed over the primes, that it therefore
         cannot have the same content as IUT III Corollary 3.12, and that it conflicts with
-        Proposition 6.10.7 of ATS IV v1.
+        Proposition 6.10.7 of ATS IV v1. Comment 1215483 adds that Theorem 9.11.1 "may be correct on
+        its own", the mistake then being a mismatch between what Proposition 6.10.7 of ATS IV v1 needs
+        and what IUT IV computes.
       checked_by: Claude (Sonnet 5.5 / Opus 5.5), Navigator records session
       evidence:
         - source/mathoverflow-467995
@@ -80,6 +85,12 @@ status:
         research note); that is a gap in the record, not a resolution. Not evaluated here.
 notes: >-
   The document in Ember-Institute/KirtiJoshi-abc (revised 2026-12-02) argues that the inequality
-  printed in Corollary 9.11.1.1 of v4 cannot hold when there is an odd bad place. It is recorded as
+  printed in Corollary 9.11.1.1 of v4 cannot hold for data with a chosen place of odd residue
+  characteristic and split multiplicative reduction. It is recorded as
   a criticizes edge (dependency/ember-kirtijoshi-abc-criticizes-joshi-ats3), not as a status,
   because no review of it outside its project was found; checking it is task/joshi-p2.
+  The author answered the 2024 objections on MathOverflow (answer 468180 of 2024-04-01 UTC, a
+  passage of 2024-04-30 linking his responses to Mochizuki's and Scholze's comments, and comment
+  1221347 of 2024-05-02 UTC saying that his discussion of Mochizuki's example was incorrect and
+  that the linked files had been updated; source/mathoverflow-468180). The linked documents were
+  not opened.

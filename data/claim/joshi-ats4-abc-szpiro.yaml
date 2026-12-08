@@ -35,8 +35,8 @@ status:
         - source/arxiv-2403.10430
         - source/arxiv-2505.10568
       limits: >-
-        Preprints with no journal publication found. The PDF header of IV v2 reads "Preliminary
-        version for comments". Not an independent confirmation.
+        Preprints with no journal publication found. The title block of the arXiv HTML of IV v2
+        reads "Preliminary version for comments". Not an independent confirmation.
     - value: disputed
       as_of: "2026-12-08"
       target_version: >-
@@ -53,8 +53,10 @@ status:
         - source/mochizuki-report-joshi-2024-03
         - dependency/mochizuki-2024-03-criticizes-joshi-ats4
       limits: >-
-        Addresses a 2024 version and is not carried over to v2 (RESEARCH_POLICY.md section 1). Not
-        evaluated here.
+        The report was not opened in this session: the version it names and its argument are taken
+        from the research note's summary and stay unverified until a reader confirms them in the
+        report (source/mochizuki-report-joshi-2024-03). Addresses a 2024 version and is not carried over to v2
+        (RESEARCH_POLICY.md section 1). Not evaluated here.
     - value: disputed
       as_of: "2026-12-08"
       target_version: >-
@@ -77,8 +79,15 @@ status:
         Addresses v1 and is not carried over to v2. In the arXiv HTML of v2, Theorem 6.10.1 is still
         present, while 6.10.7 occurs only as an equation number and no Proposition 6.10.7 was found;
         v2 adds a Frobenius-shifting step that the previous release had omitted (author's note in
-        section 1.5). Whether this answers the objection is task/joshi-p1. No published expert
+        section 1.5), and section 1.5 states that local term-by-term comparisons at each prime cannot
+        be made without violating the concurrent global choice of normalizations. Whether this answers
+        the objection is task/joshi-p1. No published expert
         response to v2 was found as of 2026-12-08; that is a gap in the record, not a resolution.
 notes: >-
   A footnote in section 1.1 of the Final Report says that this version of ATS IV was sent to
   Mochizuki and Scholze in November 2024. No published reply from either to that version was found.
+  The author answered the 2024 objections on MathOverflow (answer 468180 of 2024-04-01 UTC, a
+  passage of 2024-04-30 linking his responses to Mochizuki's and Scholze's comments, and comment
+  1221347 of 2024-05-02 UTC saying that his discussion of Mochizuki's example was incorrect and
+  that the linked files had been updated; source/mathoverflow-468180). The linked documents were
+  not opened.
