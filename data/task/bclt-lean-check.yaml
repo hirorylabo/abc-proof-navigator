@@ -1,0 +1,23 @@
+id: task/bclt-lean-check
+title:
+  en: Find and pin the Lean check of an earlier version of the exceptional-set paper
+  ja: 例外集合の論文の旧版に対する Lean の検証を探し、commit を固定して記録する
+tracks:
+  - track/analytic
+  - track/ai-formalization
+targets:
+  - claim/bclt-exceptional-set
+sources:
+  - source: source/arxiv-2410.12234
+    locator: v2, acknowledgements (Lean verification of parts of an earlier version)
+barriers:
+  - The acknowledgements name no repository, commit or declaration, and the check concerned an earlier version of the paper.
+done_when: >-
+  Either a source record pins the public repository and commit of that Lean work and a formalization
+  record names its declarations and the version of the paper they follow, or a record states where it
+  was searched for and that no public code was found.
+verify: A second reader repeats the search and the reading of the declarations.
+state: open
+notes: >-
+  The source record's prior-art note mentions b-mehta/ABC-Exceptions, screened in the IUT project's
+  PRIOR_ART.md; whether it is this work was not checked.

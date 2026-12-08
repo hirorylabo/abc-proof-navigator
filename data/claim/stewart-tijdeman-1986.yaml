@@ -1,0 +1,41 @@
+id: claim/stewart-tijdeman-1986
+kind: theorem
+title:
+  en: "Stewart–Tijdeman (1986): an effective bound for c, exponential in a power of rad(abc)"
+  ja: "Stewart–Tijdeman（1986）: rad(abc) のべきの指数関数による、c の有効な上界"
+statement:
+  text: >-
+    For coprime positive integers a, b, c with a + b = c, c is at most the exponential of an
+    effectively computable constant times a fixed power of R = rad(abc). Pasten (arXiv:2612.02284v1)
+    describes the bounds of Stewart–Tijdeman and Stewart–Yu as being of the form log log c ≪ log R.
+    The exact exponent and constant of the original were not checked here.
+  hypotheses:
+    - a, b and c are coprime positive integers with a + b = c.
+  quantifiers: "∃ κ, α > 0 (effective), ∀ (a, b, c) as above: log c < κ · R^α"
+  constants: The values of κ and α in the original were not checked.
+stated_in:
+  - source: source/stewart-tijdeman-1986
+    locator: Monatsh. Math. 102 (1986) 251–257 (not opened)
+  - source: source/arxiv-2612.02284
+    locator: v1, introduction
+tracks:
+  - track/transcendence
+status:
+  mathematical:
+    - value: partial-result
+      as_of: "2026-12-08"
+      target_version: Monatsh. Math. 102 (1986) 251–257
+      method: >-
+        Bibliographic data checked in Crossref; the form of the result read in the introduction of
+        Pasten, arXiv:2612.02284v1. Recorded as a published result; neither the paper nor the proof
+        was read.
+      checked_by: Claude (Opus 5.5), Navigator records session
+      evidence:
+        - source/stewart-tijdeman-1986
+        - source/arxiv-2612.02284
+      limits: >-
+        Only the form is recorded. The research note of 2026-12-08 gives the exponent as 15, from the
+        restatements in Stewart–Yu (1991, 2001); that was not checked in this session.
+notes: >-
+  Pasten (arXiv:2612.02284v1) names the bound of Stewart–Yu (2001) the strongest of these exponential
+  bounds (claim/stewart-yu-2001).

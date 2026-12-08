@@ -1,0 +1,38 @@
+id: source/arxiv-2611.05217
+kind: paper
+title: "On the abc conjecture"
+authors:
+  - Christophe Soulé
+locator:
+  url: https://arxiv.org/abs/2611.05217v2
+  arxiv: "2611.05217"
+  version: v2
+dates:
+  published: "2026-11-03"
+  revised: "2026-11-25"
+tracks:
+  - track/vojta
+origin: Research note of 2026-12-08 (ai_formal_news.md, sections 2 and 3); checked on 2026-12-08.
+retrieval:
+  status: verified
+  checked_on: "2026-12-08"
+  checked_by: Claude (Opus 5.5), Navigator records session
+  note: >-
+    arXiv API metadata (v1 2026-11-03 17:03 UTC, v2 2026-11-25 20:09 UTC, math.AG and math.NT, the
+    comment of v2 and the abstract) and the abstract page, whose submission history names Christophe
+    Soulé as the submitter. The full text was not read.
+publication:
+  - value: preprint
+    as_of: "2026-12-08"
+    target_version: v1 and v2
+    method: The arXiv API lists no journal reference and no DOI; the paper is not marked as withdrawn.
+    checked_by: Claude (Opus 5.5), Navigator records session
+    evidence:
+      - https://export.arxiv.org/api/query?id_list=2611.05217
+    limits: >-
+      The comment of v2, part of the metadata entered at submission, says that Proposition 9 uses a
+      wrong assertion and that the paper is therefore false.
+notes: >-
+  The abstract says that, using adelic intersection theory and following the method envisioned by
+  Parshin and Moret-Bailly, the paper proves "a conjecture of Vojta for curves of genus two" and a
+  weak form of the abc conjecture. Because of the comment of v2, no claim record is made for it.

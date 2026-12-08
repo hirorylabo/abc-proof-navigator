@@ -1,0 +1,25 @@
+id: source/vojta-lnm-1239
+kind: book
+title: "Diophantine Approximations and Value Distribution Theory"
+authors:
+  - Paul Vojta
+locator:
+  url: https://doi.org/10.1007/BFb0072989
+  doi: 10.1007/bfb0072989
+  version: Lecture Notes in Mathematics (Springer, 1987)
+tracks:
+  - track/vojta
+origin: Research note of 2026-12-08 (unconditional_bounds.md, section 5); bibliographic data checked on 2026-12-08.
+retrieval:
+  status: unverified
+  checked_on: "2026-12-08"
+  checked_by: Claude (Opus 5.5), Navigator records session
+  note: >-
+    Only the Crossref record of the DOI was read (a book by Paul Vojta in Lecture Notes in Mathematics,
+    Springer, 1987). The volume number, 1239 in the research note, is not in that record, and the book
+    was not opened.
+publication:
+  - value: unknown
+    as_of: "2026-12-08"
+    method: Crossref lists a published book; whether it was refereed was not checked.
+    checked_by: Claude (Opus 5.5), Navigator records session

@@ -1,0 +1,42 @@
+id: claim/zhang-subexp-log-c
+kind: claim
+title:
+  en: "Zhang (Zenodo, 2026-11-20), Theorem 1.1: log c ≤ C_ε rad(abc)^ε, as claimed by the author"
+  ja: "Zhang（Zenodo、2026-11-20）の Theorem 1.1（log c ≤ C_ε rad(abc)^ε、著者の主張）"
+statement:
+  text: >-
+    Let ε > 0. There is a constant C_ε > 0 such that log c ≤ C_ε · rad(abc)^ε for all coprime
+    positive integers a, b and c = a + b. This record reports the author's statement; it does not
+    assert it.
+  hypotheses:
+    - a and b are coprime positive integers and c = a + b.
+  quantifiers: "∀ ε > 0, ∃ C_ε > 0, ∀ (a, b, c) as above"
+  constants: C_ε depends only on ε; the statement does not say whether it is effective.
+  latex: \log c\le C_\varepsilon\,\mathrm{rad}(abc)^{\varepsilon}
+stated_in:
+  - source: source/zenodo-24407807
+    locator: Theorem 1.1, read in source/sections/introduction.tex of the GitHub repository at 7cec356e; Zenodo description
+tracks:
+  - track/transcendence
+  - track/ai-formalization
+status:
+  mathematical:
+    - value: proof-claimed
+      as_of: "2026-12-08"
+      target_version: Zenodo record 24407807 (2026-11-20)
+      method: >-
+        Read Theorem 1.1 in the LaTeX source at the release commit and the Zenodo description.
+        Recorded as the author's claim; the proof was not checked.
+      checked_by: Claude (Opus 5.5), Navigator records session
+      evidence:
+        - source/zenodo-24407807
+        - source/ryzfsu-abc-log-bound-subexponential
+      limits: >-
+        An unrefereed preprint; no journal publication or independent check was found as of
+        2026-12-08. Pasten (arXiv:2612.02284v1) describes it as a proposed proof and does not say that
+        it has been checked. A Lean statement exists (formalization/zhang-subexp-lean), but its build
+        and axioms were not checked here.
+notes: >-
+  Not ranked against bounds of other forms (claim/stewart-yu-2001, claim/pasten-2612-02284-loglog).
+  The introduction cites the author's earlier bound log c ≪_ε R^(2/9+ε); the author's earlier
+  preprints are not recorded here.

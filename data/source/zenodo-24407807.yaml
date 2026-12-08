@@ -1,0 +1,36 @@
+id: source/zenodo-24407807
+kind: paper
+title: "A subexponential upper bound for log c in the abc conjecture"
+authors:
+  - Ruiyi Zhang
+locator:
+  url: https://zenodo.org/records/24407807
+  doi: 10.5281/zenodo.24407807
+  version: Zenodo record 24407807 (concept DOI 10.5281/zenodo.24407806)
+dates:
+  published: "2026-11-20"
+license: CC BY 4.0 (as listed in the Zenodo record)
+tracks:
+  - track/transcendence
+origin: Research note of 2026-12-08 (unconditional_bounds.md, section 2); checked on 2026-12-08.
+retrieval:
+  status: verified
+  checked_on: "2026-12-08"
+  checked_by: Claude (Opus 5.5), Navigator records session
+  note: >-
+    Zenodo API metadata of record 24407807: title, creator (Zhang, Ruiyi), publication date
+    2026-11-20, resource type preprint, licence CC BY 4.0, concept DOI 10.5281/zenodo.24407806, the
+    description, and two related identifiers (the GitHub release v1 and a Palomar registry entry). The
+    PDF was not opened; Theorem 1.1 was read in the LaTeX source of the GitHub repository at the
+    release commit (source/sections/introduction.tex at 7cec356e).
+publication:
+  - value: preprint
+    as_of: "2026-12-08"
+    method: Zenodo lists the record as a preprint; the record lists no journal publication or arXiv version.
+    checked_by: Claude (Opus 5.5), Navigator records session
+    evidence:
+      - https://zenodo.org/records/24407807
+notes: >-
+  The description says that the record contains the paper, its LaTeX source and a Lean 4
+  formalization of the main theorem. Pasten (arXiv:2612.02284v1) cites a preprint of this title by R.
+  Zhang (2026).

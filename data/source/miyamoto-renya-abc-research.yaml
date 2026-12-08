@@ -1,18 +1,40 @@
 id: source/miyamoto-renya-abc-research
 kind: repository
-label: "ABC-RESEARCH (candidate)"
+label: "Miyamoto-Renya/ABC-RESEARCH (Lean 4 repository with a self-reported unconditional abc-type bound)"
 locator:
   url: https://github.com/Miyamoto-Renya/ABC-RESEARCH
   repo: Miyamoto-Renya/ABC-RESEARCH
+  commit: 03dcf73fd5936451454d073fc4ab91b88cb5f590
+  version: main head on 2026-12-08
+dates:
+  published: "2026-12-04"
 prior_art_note: Not in hirorylabo/iut-proof-explorer prior-art/registry.tsv or PRIOR_ART.md (checked 2026-12-06).
 tracks:
   - track/ai-formalization
 origin: >-
-  ABC_PROOF_NAVIGATOR_MASTER_PLAN.md section 3.1, candidate list (to be verified).
+  ABC_PROOF_NAVIGATOR_MASTER_PLAN.md section 3.1, candidate list; checked on 2026-12-08 with the
+  research note of that day (ai_formal_news.md, section 2).
 retrieval:
-  status: unverified
+  status: verified
+  checked_on: "2026-12-08"
+  checked_by: Claude (Opus 5.5), Navigator records session
+  note: >-
+    GitHub API: created 2026-12-04 12:08 UTC; four commits, the initial release
+    fde878991b5a46e87909f5141041f53267bad7f8 (2026-12-04) and three changes to continuous integration,
+    the last 03dcf73fd5936451454d073fc4ab91b88cb5f590 (2026-12-05 16:35 UTC), whose messages concern
+    out-of-memory failures of the build; GitHub's license field shows NOASSERTION. The README was read;
+    the Lean files were not read and nothing was built.
 publication:
-  - value: unknown
-    as_of: "2026-12-06"
-    method: Not checked in Phase 1.
-    checked_by: Claude, Phase 1 session
+  - value: unpublished
+    as_of: "2026-12-08"
+    method: A code repository, not a paper.
+    checked_by: Claude (Opus 5.5), Navigator records session
+    evidence:
+      - https://github.com/Miyamoto-Renya/ABC-RESEARCH
+notes: >-
+  The README states, as the author's own account, an unconditional bound
+  log c ≤ exp(C · log R · log_3 R / log_2 R) with R = rad(abc), formalized in Lean 4 on Mathlib with no
+  sorry, no admit and no custom axiom (toolchain leanprover/lean4:v4.37.0-rc1), and says that it is far
+  from the abc conjecture. These are self-reports (RESEARCH_POLICY.md section 2); no claim or
+  formalization record is made until the code is read at a pinned commit. The README's comparison with
+  other bounds is its own.

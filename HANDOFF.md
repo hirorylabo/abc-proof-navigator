@@ -8,6 +8,9 @@ repository with SHA-256 object ids and the same history up to
 were made in the earlier private repository), and moved its publication as `v0.1.0-beta`
 forward to that day, ahead of `iut-proof-explorer` (planned for 2026-12-11). What remains is
 listed under [Release preparation](#release-preparation-for-v010-beta-branch-clauderelease-v010-beta).
+The repository was made public and `v0.1.0-beta` was released on 2026-12-08 at 13:45 JST. Records
+for tracks C to H were then added on a branch; see
+[Records for tracks C to H](#records-for-tracks-c-to-h-branch-claudetracks-cdg-recent).
 The rest of this section describes Phase 2 as of 2026-12-06.
 
 Phase 2 as of 2026-12-06 JST: repository `hirorylabo/abc-proof-navigator` (private then), branch
@@ -78,9 +81,12 @@ the owner moved this repository's publication forward to that day. TODO:
   PROJECT_CONTEXT.md, AGENTS.md, ROADMAP.md, HANDOFF.md, INVENTORY.md) and the Related
   repositories entry; set the publication date in the release notes and `date-released` in
   `CITATION.cff` (early-release pull request, 2026-12-08).
-- [ ] Change the repository visibility to public (the owner confirms it first).
-- [ ] Create the `v0.1.0-beta` tag and the GitHub release (pre-release) from `RELEASE_NOTES.md`
-  (the owner confirms it first).
+- [x] Change the repository visibility to public (the owner confirmed it; done 2026-12-08 13:45 JST
+  after the merge of the early-release pull request #1, merge commit
+  `4ba80049bfa350a91df90ee4e20f23dd3ad24182fb89df6a4e8e8587217cf549`).
+- [x] Create the `v0.1.0-beta` tag and the GitHub release (pre-release) from `RELEASE_NOTES.md`
+  (the owner confirmed it; annotated tag on that merge commit, release published 2026-12-08
+  04:45 UTC).
 - [ ] After `iut-proof-explorer` is published (planned 2026-12-11): replace the research pin
   `879a7365af262adb3b18d03a5b3dfe1528625d17` and the private repository coordinate in `data/`
   (IUT track, formalizations, the research-repository source, AGENTS.md section 7) with
@@ -90,7 +96,42 @@ the owner moved this repository's publication forward to that day. TODO:
   README.md, README.ja.md and RELEASE_NOTES.md.
 - [ ] Add records with sources to four tracks (function field analogues, transcendence theory,
   Pasten / Shimura curves, Joshi / Arithmetic Teichmüller Spaces) by pull request. The owner
-  reads the Joshi track before it is merged.
+  reads the Joshi track before it is merged. In progress on 2026-12-08: the Joshi track in pull
+  request #2; the other three, with the recent items of tracks E, F and H, on the branch below.
+
+## Records for tracks C to H (branch `claude/tracks-cdg-recent`)
+
+Prepared 2026-12-08 on top of `main` (the merge commit above). It seeds tracks C (Pasten /
+Shimura curves), D (transcendence theory), E (analytic number theory), F (Vojta), G (function
+field analogues) and H (AI-assisted formal mathematics) with sourced records and sets their
+`data_status` to `seeded`. Track B (Joshi) is in the separate pull request #2, which the owner
+reads before it is merged; this branch does not depend on it.
+
+| Track | Claims | Other records |
+|---|---|---|
+| C | `pasten-shimura-valuation-product` and `pasten-invent-subexp-abc` (published, `partial-result`); `pasten-2612-02284-loglog` (preprint of 2026-12-01, `proof-claimed`) | 2 new and 1 updated sources; dependencies `uses` and `related` (to Zhang); task `pasten-p1` |
+| D | `stewart-tijdeman-1986` and `stewart-yu-2001` (`partial-result`); `zhang-subexp-log-c` (Zenodo preprint of 2026-11-20, `proof-claimed`) | 3 new and 1 updated sources; formalization `zhang-subexp-lean` (`statement-formalized`); task `zhang-subexp-audit` |
+| E | `bclt-exceptional-set` (`partial-result`; journal version of 2026-12-07) | 1 updated source; task `bclt-lean-check` |
+| F | `vojta-truncated-conjecture` (`conjecture`) | 4 new sources, among them Soulé's arXiv:2611.05217, whose v2 comment says the paper is false; dependency `implies` to abc; task `vojta-p1` |
+| G | `mason-stothers` (`established-theorem`) | 5 new sources; formalization `mathlib-polynomial-abc` (`statement-formalized`); dependency `analogue` to abc; task `mathlib-polynomial-abc-audit` |
+| H | none new; its key claims point to the formal statements above | 3 new sources for Levent Alpöge's announcement on X of 2026-12-07 (the post and two news reports; no claim record); 1 updated source (`miyamoto-renya-abc-research`) |
+
+Verification: `./scripts/check.sh` printed `OK: records: 8 track, 30 claim, 93 source, 5
+dependency, 16 formalization, 0 audit, 13 task, 5 attempt`, and the 35 tests passed (Python
+3.13.1, jsonschema 4.26.0, PyYAML 6.0.4); `git diff --check` was clean. Sources were read through
+the arXiv API and arXiv HTML, Crossref, the Zenodo API, the GitHub API and the pages named in each
+record. No file was downloaded.
+
+Not verified: the original papers behind publishers (Stewart–Tijdeman, Stewart–Yu, Stothers,
+Mason, Snyder, Vojta's book), whose source records stay `unverified` and whose statements come from
+restatements in later papers or from Mathlib; the journal texts of the Pasten and
+Bernert–Browning–Lichtman–Teräväinen papers, read only through arXiv; the build and the axioms of
+every formalization, all `statement-formalized`; the statements-only Lean archive linked to the
+Alpöge announcement, which was neither downloaded nor used; the X post beyond its opening.
+
+Next bounded tasks: the five open tasks of these tracks; reading the Lean code of
+`Miyamoto-Renya/ABC-RESEARCH` at a pinned commit; the eight-track comparison of Phase 4, after the
+track pull requests are merged.
 
 ## Next execution
 

@@ -1,0 +1,40 @@
+id: formalization/zhang-subexp-lean
+claim: claim/zhang-subexp-log-c
+repo: source/ryzfsu-abc-log-bound-subexponential
+commit: 7cec356e3dba70397bfbf81a74313a89ab370693
+language: lean4
+toolchain: leanprover/lean4:v4.35.0-rc4
+library_pins:
+  mathlib: 25e572b8074098af3f09d4cb2a4231cbdc584534
+files:
+  - lean/Subexp.lean
+  - lean/Challenge.lean
+  - lean/Solution.lean
+declarations:
+  - AbcSubexp.subexp
+hypotheses:
+  - "AbcTwoNinths.TwoNinthsTriple a b c := 0 < a ∧ 0 < b ∧ a + b = c ∧ Nat.Coprime a b"
+  - "AbcTwoNinths.radNat n := ∏ p ∈ n.primeFactors, p"
+correspondence: faithful
+status:
+  formalization:
+    - value: statement-formalized
+      as_of: "2026-12-08"
+      method: >-
+        Read lean/Subexp.lean, lean/Challenge.lean and lean/Solution.lean at the pinned commit through
+        the GitHub API. The type of AbcSubexp.subexp, ∀ ε : ℝ, 0 < ε → ∃ C : ℝ, 0 < C ∧ ∀ a b c : ℕ,
+        TwoNinthsTriple a b c → Real.log c ≤ C * (radNat (a * b * c) : ℝ) ^ ε, was compared with
+        Theorem 1.1 of the paper (source/sections/introduction.tex at the same commit): the same
+        quantifiers, hypotheses and conclusion.
+      checked_by: Claude (Opus 5.5), Navigator records session
+      evidence:
+        - https://github.com/ryzfsu/abc-log-bound-subexponential/blob/7cec356e3dba70397bfbf81a74313a89ab370693/lean/Subexp.lean
+      limits: >-
+        The README and lean/formalization.yaml state that the proof is complete and depends only on
+        propext, Classical.choice and Quot.sound; these are self-reports. This session did not build
+        the project or run #print axioms, so no status beyond statement-formalized is recorded
+        (task/zhang-subexp-audit).
+notes: >-
+  lean/Challenge.lean states the same theorem, under the same name, with sorry as the target of a
+  comparator; lean/Subexp.lean exports the declaration, defined from assembledSubexp, and
+  lean/Solution.lean restates it as AbcSubexp.Solution.subexp. The two files are separate build targets.

@@ -1,0 +1,26 @@
+id: task/mathlib-polynomial-abc-audit
+title:
+  en: Audit Polynomial.abc at the pinned Mathlib commit
+  ja: 固定した Mathlib の commit で Polynomial.abc を監査する
+tracks:
+  - track/function-field
+  - track/ai-formalization
+targets:
+  - claim/mason-stothers
+sources:
+  - source: source/mathlib4
+    locator: commit 9f5e3ee2890d150b4b0cd169c90365256c03287b, Mathlib/NumberTheory/FLT/MasonStothers.lean
+prerequisites:
+  - The Lean toolchain pinned by that Mathlib commit (leanprover/lean4:v4.37.0-rc2).
+code:
+  - https://github.com/leanprover-community/mathlib4/blob/9f5e3ee2890d150b4b0cd169c90365256c03287b/Mathlib/NumberTheory/FLT/MasonStothers.lean
+barriers:
+  - Building Mathlib from source is large; restoring cached build outputs is not a kernel re-check and has to be reported as such (RESEARCH_POLICY.md section 4).
+done_when: >-
+  An audit record at the pinned commit stores the build output of the module, the output of
+  #print axioms Polynomial.abc and a comparison of the statement with claim/mason-stothers; the
+  formalization record is then updated only as validator rule 8 allows.
+verify: >-
+  A second machine repeats the check from a clean checkout of the pinned commit and obtains the same
+  output.
+state: open

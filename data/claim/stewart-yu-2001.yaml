@@ -1,0 +1,46 @@
+id: claim/stewart-yu-2001
+kind: theorem
+title:
+  en: "Stewart–Yu (2001), Theorem 1: c < exp(κ R^(1/3) (log R)^3)"
+  ja: "Stewart–Yu（2001）の Theorem 1（c < exp(κ R^(1/3) (log R)^3)）"
+statement:
+  text: >-
+    There is an effectively computable constant κ > 0 such that c < exp(κ · R^(1/3) · (log R)^3) for
+    all coprime positive integers a, b, c with a + b = c, where R = rad(abc). Read in the restatement
+    of Pasten, arXiv:2205.07841v3, equation (1.1), which attributes it to Stewart and Yu (Duke Math. J.
+    108, 2001); not read in the original.
+  hypotheses:
+    - a, b and c are coprime positive integers with a + b = c.
+  quantifiers: "∃ κ > 0 (effective), ∀ (a, b, c) as above"
+  constants: κ is effectively computable; the restatement gives no numerical value.
+  latex: c<\exp\bigl(\kappa R^{1/3}(\log R)^3\bigr)
+stated_in:
+  - source: source/stewart-yu-2001
+    locator: Theorem 1 (as cited; the original was not opened)
+  - source: source/arxiv-2205.07841
+    locator: v3, introduction, equation (1.1)
+  - source: source/arxiv-2612.02284
+    locator: v1, introduction (as log c ≪_ε R^(1/3+ε))
+tracks:
+  - track/transcendence
+status:
+  mathematical:
+    - value: partial-result
+      as_of: "2026-12-08"
+      target_version: Duke Math. J. 108 (2001) 169–181
+      method: >-
+        Read the restatements in the arXiv HTML of Pasten 2205.07841v3 and 2612.02284v1; publication
+        checked in Crossref. Recorded as a published result; the proof was not checked.
+      checked_by: Claude (Opus 5.5), Navigator records session
+      evidence:
+        - source/stewart-yu-2001
+        - source/arxiv-2205.07841
+        - source/arxiv-2612.02284
+      limits: >-
+        The original paper was not opened, so the statement rests on the restatements. It is an
+        exponential bound in a power of R, not a bound of the form in claim/abc-conjecture.
+notes: >-
+  Pasten (arXiv:2205.07841v3; arXiv:2612.02284v1) and Bernert, Browning, Lichtman and Teräväinen
+  (arXiv:2410.12234v2) call it the best unconditional bound for general triples. Its Theorem 2, which
+  involves the smallest of the largest prime factors of a, b and c, is the result that item (2) of
+  claim/pasten-invent-subexp-abc improves according to Pasten.

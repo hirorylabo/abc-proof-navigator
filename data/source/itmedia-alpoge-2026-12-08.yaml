@@ -1,0 +1,29 @@
+id: source/itmedia-alpoge-2026-12-08
+kind: website
+label: ITmedia NEWS article on Levent Alpöge's post about the abc conjecture, 2026-12-08 (Japanese; read as distributed by Yahoo! News Japan)
+locator:
+  url: https://news.yahoo.co.jp/articles/8c3496ce0c927aa25530b2602153d4e4f2544e7c
+dates:
+  published: "2026-12-08"
+tracks:
+  - track/ai-formalization
+origin: Research note of 2026-12-08 (ai_formal_news.md, section 3); checked on 2026-12-08.
+retrieval:
+  status: verified
+  checked_on: "2026-12-08"
+  checked_by: Claude (Opus 5.5), Navigator records session
+  note: >-
+    Read the page: an ITmedia NEWS article distributed on 2026-12-08 at 11:51 JST. The copy on
+    ITmedia's own site was not opened.
+publication:
+  - value: unpublished
+    as_of: "2026-12-08"
+    method: A news article (secondary report), not a paper.
+    checked_by: Claude (Opus 5.5), Navigator records session
+    evidence:
+      - https://news.yahoo.co.jp/articles/8c3496ce0c927aa25530b2602153d4e4f2544e7c
+notes: >-
+  The article reports that the author posted on X on 2026-12-07 (local time) a claim concerning the abc
+  conjecture, obtained with a colleague using Claude; that details are to be published later; that he
+  names finding "the right definition" as the key; and it recalls his claim of 2026-11-20 on the Riemann
+  hypothesis. Its headline is phrased as a question. Stage: a secondary report of an announcement.

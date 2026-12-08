@@ -1,0 +1,29 @@
+id: source/snyder-2000
+kind: paper
+title: "An Alternate Proof of Mason's Theorem"
+authors:
+  - Noah Snyder
+locator:
+  url: https://doi.org/10.1007/s000170050074
+  doi: 10.1007/s000170050074
+  version: Elem. Math. 55 (2000), no. 3, 93–94
+dates:
+  published: "2000-09-30"
+tracks:
+  - track/function-field
+origin: Research note of 2026-12-08 (unconditional_bounds.md, section 4); bibliographic data checked on 2026-12-08.
+retrieval:
+  status: unverified
+  checked_on: "2026-12-08"
+  checked_by: Claude (Opus 5.5), Navigator records session
+  note: >-
+    Only the Crossref record of the DOI was read (title, author, Elemente der Mathematik 55, issue 3,
+    pages 93–94, 2000-09-30). The paper itself was not opened. The docstring of the Mathlib file cites
+    it as "An Alternative Proof of Mason's Theorem"; Crossref has "Alternate".
+publication:
+  - value: peer-reviewed
+    as_of: "2026-12-08"
+    method: Crossref lists a journal article in Elemente der Mathematik (EMS Press).
+    checked_by: Claude (Opus 5.5), Navigator records session
+    evidence:
+      - https://api.crossref.org/works/10.1007/s000170050074

@@ -1,0 +1,29 @@
+id: task/zhang-subexp-audit
+title:
+  en: Build Zhang's Lean formalization at its pinned commit and audit AbcSubexp.subexp
+  ja: Zhang の Lean 形式化を固定した commit でビルドし、AbcSubexp.subexp を監査する
+tracks:
+  - track/transcendence
+  - track/ai-formalization
+targets:
+  - claim/zhang-subexp-log-c
+sources:
+  - source: source/ryzfsu-abc-log-bound-subexponential
+    locator: commit 7cec356e3dba70397bfbf81a74313a89ab370693 (release v1), lean/
+  - source: source/zenodo-24407807
+    locator: Theorem 1.1
+prerequisites:
+  - Lean toolchain leanprover/lean4:v4.35.0-rc4 and the Mathlib revision 25e572b8074098af3f09d4cb2a4231cbdc584534 pinned in lean/lake-manifest.json.
+code:
+  - https://github.com/ryzfsu/abc-log-bound-subexponential/tree/7cec356e3dba70397bfbf81a74313a89ab370693/lean
+barriers:
+  - The development has several hundred Lean files on a release-candidate toolchain, so a cold build may take long.
+  - Restoring build outputs from a cache is not a kernel re-check (RESEARCH_POLICY.md section 4).
+done_when: >-
+  An audit record at the pinned commit stores the build output, the output of
+  #print axioms AbcSubexp.subexp, and a comparison of the statement with Theorem 1.1 (kind axioms or
+  full); the formalization record is then updated only as validator rule 8 allows.
+verify: >-
+  A second machine repeats the build and the axiom check from a clean clone of the pinned commit and
+  obtains the same output.
+state: open

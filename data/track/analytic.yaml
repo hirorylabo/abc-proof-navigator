@@ -6,9 +6,25 @@ name:
 kind: approach
 summary:
   en: >-
-    Exceptional sets, sieve methods, Fourier analysis and the geometry of numbers, including work of Bernert, Browning and others.
+    Exceptional sets, sieve methods, Fourier analysis and the geometry of numbers, including work of
+    Bernert, Browning and others.
   ja: >-
     例外集合、篩法、フーリエ解析、数の幾何学。Bernert、Browning らの仕事を含む。
-data_status: stub
+people:
+  - Christian Bernert
+  - Tim Browning
+  - Jared Duker Lichtman
+  - Joni Teräväinen
+key_claims:
+  - claim/bclt-exceptional-set
+open_tasks:
+  - task/bclt-lean-check
+data_status: seeded
 provenance: >-
-  ABC_PROOF_NAVIGATOR_MASTER_PLAN.md section 3 (2026-12-06). Names and scope only; not yet checked against primary sources.
+  Records added on 2026-12-08 from the arXiv API, the arXiv HTML of 2410.12234v2 and Crossref,
+  cross-checked with the research notes of 2026-12-08 in the owner's IUT project. The scope comes from
+  ABC_PROOF_NAVIGATOR_MASTER_PLAN.md section 3 (2026-12-06).
+notes: >-
+  State as of 2026-12-08. One published counting result is recorded; its journal version appeared on
+  2026-12-07. Other work on counting abc triples that the paper cites, for example the article of
+  Bernert that version 2 merges, is not recorded yet.

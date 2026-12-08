@@ -1,0 +1,11 @@
+id: dependency/pasten-2612-02284-related-zhang-subexp
+from: claim/pasten-2612-02284-loglog
+to: claim/zhang-subexp-log-c
+kind: related
+evidence:
+  - source/arxiv-2612.02284
+notes: >-
+  arXiv:2612.02284v1 says that Zhang has proposed a proof of log c ≪_ε R^ε, that its own argument was
+  inspired by Zhang's ideas but departs from them at a technical level in several crucial points, and
+  that AI was used to study Zhang's paper. It does not say that Zhang's proof has been checked. The two
+  are kept as separate claims, and no logical edge is recorded.

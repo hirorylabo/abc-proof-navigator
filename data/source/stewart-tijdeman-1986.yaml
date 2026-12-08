@@ -1,0 +1,27 @@
+id: source/stewart-tijdeman-1986
+kind: paper
+title: "On the Oesterlé–Masser conjecture"
+authors:
+  - C. L. Stewart
+  - R. Tijdeman
+locator:
+  url: https://doi.org/10.1007/BF01294603
+  doi: 10.1007/bf01294603
+  version: Monatsh. Math. 102 (1986), no. 3, 251–257 (September 1986)
+tracks:
+  - track/transcendence
+origin: Research note of 2026-12-08 (unconditional_bounds.md, section 1); bibliographic data checked on 2026-12-08.
+retrieval:
+  status: unverified
+  checked_on: "2026-12-08"
+  checked_by: Claude (Opus 5.5), Navigator records session
+  note: >-
+    Only the Crossref record of the DOI was read (title, authors, Monatshefte für Mathematik 102,
+    issue 3, pages 251–257, September 1986). The paper itself was not opened.
+publication:
+  - value: peer-reviewed
+    as_of: "2026-12-08"
+    method: Crossref lists a journal article in Monatshefte für Mathematik (Springer).
+    checked_by: Claude (Opus 5.5), Navigator records session
+    evidence:
+      - https://api.crossref.org/works/10.1007/bf01294603

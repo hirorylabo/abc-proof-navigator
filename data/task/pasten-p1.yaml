@@ -1,0 +1,22 @@
+id: task/pasten-p1
+title:
+  en: Decide whether the constant in Theorem 1.1 of arXiv:2612.02284v1 is effective
+  ja: arXiv:2612.02284v1 の Theorem 1.1 の定数が有効（計算可能）かを確かめる
+tracks:
+  - track/pasten
+targets:
+  - claim/pasten-2612-02284-loglog
+sources:
+  - source: source/arxiv-2612.02284
+    locator: v1, section 5 (the argument by contradiction along a sequence of triples) and the lemmas it uses
+barriers:
+  - The paper makes no statement on effectivity, so the answer has to come from the proof itself.
+  - The paper builds on the author's Shimura-curve work; constants taken from there have to be traced as well.
+done_when: >-
+  A written note goes through section 5 of v1 (or of a later version, named) and states for each
+  constant, and for the finite set of exceptions, whether it can be computed, naming the step where
+  effectivity is lost if it is.
+verify: >-
+  A second reader checks the note against the arXiv source of the version it names; the result is
+  stored as an attempt record with that version.
+state: open

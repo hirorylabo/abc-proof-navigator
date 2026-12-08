@@ -1,0 +1,26 @@
+id: source/stothers-1981
+kind: paper
+title: "Polynomial identities and Hauptmoduln"
+authors:
+  - W. W. Stothers
+locator:
+  url: https://doi.org/10.1093/qmath/32.3.349
+  doi: 10.1093/qmath/32.3.349
+  version: Quart. J. Math. 32 (1981), no. 3, 349–370
+tracks:
+  - track/function-field
+origin: Research note of 2026-12-08 (unconditional_bounds.md, section 4); bibliographic data checked on 2026-12-08.
+retrieval:
+  status: unverified
+  checked_on: "2026-12-08"
+  checked_by: Claude (Opus 5.5), Navigator records session
+  note: >-
+    Only the Crossref record of the DOI was read (title, author, The Quarterly Journal of Mathematics
+    32, issue 3, pages 349–370, 1981). The paper itself was not opened.
+publication:
+  - value: peer-reviewed
+    as_of: "2026-12-08"
+    method: Crossref lists a journal article in The Quarterly Journal of Mathematics (Oxford University Press).
+    checked_by: Claude (Opus 5.5), Navigator records session
+    evidence:
+      - https://api.crossref.org/works/10.1093/qmath/32.3.349
