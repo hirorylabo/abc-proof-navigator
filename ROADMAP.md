@@ -22,7 +22,7 @@ every phase.
 
 On 2026-12-07 the owner decided to publish this repository and `iut-proof-explorer` as open
 source, announced as `v0.1.0-beta`. On 2026-12-08 the owner moved the publication of this
-repository forward to that day, ahead of `iut-proof-explorer` (planned for 2026-12-11), and it was
+repository forward to that day, ahead of `iut-proof-explorer` (then planned for 2026-12-11), and it was
 published at 13:45 JST (tag `v0.1.0-beta`, pre-release). It is an
 early public beta of what exists after Phase 2: one IUT track with content, seven stub tracks,
 no web portal, no Navigator audit records. It is separate from Phase 9 (the formal v0.1.0), whose completion
@@ -81,7 +81,7 @@ the records are on branches that the owner has not merged.
 
 Decided on 2026-12-07: the license (Apache-2.0 for code, CC BY 4.0 for data and documents),
 the publication of both repositories as `v0.1.0-beta` (this repository on 2026-12-08,
-`iut-proof-explorer` planned for 2026-12-11), the form of the
+`iut-proof-explorer` then planned for 2026-12-11), the form of the
 `iut-proof-explorer` publication (a new independent repository with noreply commit metadata),
 and no formal LANA fork. Still open: upstream contributions and the web hosting
 ([INVENTORY.md](INVENTORY.md), section 6). Neither blocks the beta.

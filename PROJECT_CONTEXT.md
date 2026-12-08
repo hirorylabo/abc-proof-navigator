@@ -77,7 +77,7 @@ How the layers refer to each other:
 
 ```mermaid
 flowchart LR
-    U["lana-agents/iut (public, third party)"] -->|pinned commit| R["iut-proof-explorer (private until 2026-12-11, planned)"]
+    U["lana-agents/iut (public, third party)"] -->|pinned commit| R["iut-proof-explorer (new independent repository, not a fork)"]
     R -->|"repo + commit + declaration"| N["abc-proof-navigator (public)"]
     X["other routes: papers and repositories"] -->|source records| N
 ```

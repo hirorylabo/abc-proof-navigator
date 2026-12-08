@@ -29,6 +29,11 @@ v0.1.0 release of Phase 9 of the [roadmap](ROADMAP.md), whose completion criteri
 It is not a proof, an assessment of researchers, or a copy of other projects' code: external
 works are linked at pinned revisions.
 
+A source record stays `unverified` until someone opens the source and records who checked it,
+when and how (`retrieval`). Most source records are still `unverified`, including nearly all of
+those imported from the IUT prior-art registry, which keep that registry's own review notes.
+Check the source itself before relying on a record.
+
 ## Layout
 
 | Path | Contents |
