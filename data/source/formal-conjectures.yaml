@@ -12,7 +12,7 @@ prior_art_note: >-
 tracks:
   - track/ai-formalization
 origin: >-
-  hirorylabo/iut-proof-explorer@879a7365 Comparator/Challenge.lean, which copies ABC.abc and ABC.radical verbatim from this commit with their Apache-2.0 notice.
+  hirorylabo/iut-proof-explorer@0677c951 Comparator/Challenge.lean, which copies ABC.abc and ABC.radical verbatim from this commit with their Apache-2.0 notice.
 retrieval:
   status: unverified
 publication:

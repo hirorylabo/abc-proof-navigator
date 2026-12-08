@@ -29,7 +29,7 @@ formulations:
       Not compared here. The quantifiers differ in form (a finite exceptional set and a strict
       inequality, against a constant C_ε). The relation between the two forms is recorded with
       evidence in Phase 7. The text above was read from the verbatim copy in
-      hirorylabo/iut-proof-explorer@879a7365 Comparator/Challenge.lean, not from formal-conjectures
+      hirorylabo/iut-proof-explorer@0677c951 Comparator/Challenge.lean, not from formal-conjectures
       itself.
 status:
   mathematical:

@@ -1,7 +1,7 @@
 id: formalization/iut-ism-to-reconstruction
 claim: claim/iut-ism-to-reconstruction
 repo: source/hirorylabo-iut-proof-explorer
-commit: 879a7365af262adb3b18d03a5b3dfe1528625d17
+commit: 0677c951eeef9676a2c024e008b3bb264bf5451b
 language: lean4
 toolchain: leanprover/lean4:v4.32.0
 library_pins:

@@ -18,8 +18,8 @@ Read this before changing anything. Humans are welcome to follow it too.
   Do not start the next phase.
 - No push, pull request or issue to `lana-agents/*` or any other third-party repository. No
   fork, no change of repository visibility, no deployment, no external posting, no paid
-  service: these need the owner's explicit decision. This repository has been public since
-  2026-12-08; the IUT research repository stays private until its own publication.
+  service: these need the owner's explicit decision. This repository and the IUT research
+  repository have been public since 2026-12-08.
 - Changes go through a pull request to `main` of this repository. The owner decides the merge.
   Never force-push.
 - Never print or commit tokens, credentials, private URLs or raw chat logs.
@@ -73,20 +73,20 @@ their results, what you did not verify, and the next bounded task. Do not write 
 ## 7. Updating the IUT index
 
 Open a Navigator PR against `main`. Changes to IUT declarations and the canonical prior-art
-registry belong in a research PR against `cursor/iut-unexplored-paths-1a7c` of
+registry belong in a research PR against `main` of
 `hirorylabo/iut-proof-explorer`. Its `ROADMAP.md` §3 calls for preserving the WallEquiv
 modules and running `.orchestra/validation.sh` after an upstream merge.
 
 For a Navigator update, inspect the research working tree with `git status`, select the full
 research commit, and review the delta from the previous pin. Use a separate clone for reading
-a different revision. The research source, private until its publication, uses `locator.repo`
+a different revision. The research source uses `locator.url`, `locator.repo`
 and `locator.commit`. Each formalization pins its own commit, file and declaration. Before
 changing a status, read the type and apply [the research policy](RESEARCH_POLICY.md).
 
 From the Navigator root, with the two repositories checked out side by side:
 
 ```sh
-revision=879a7365af262adb3b18d03a5b3dfe1528625d17
+revision=0677c951eeef9676a2c024e008b3bb264bf5451b
 python3 scripts/import_iut_registry.py ../iut-proof-explorer "$revision"
 python3 scripts/import_iut_registry.py ../iut-proof-explorer "$revision" --check
 ./scripts/check.sh

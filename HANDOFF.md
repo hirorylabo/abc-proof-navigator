@@ -6,7 +6,7 @@ Updated 2026-12-08 JST. On 2026-12-08 the owner had this repository recreated as
 repository with SHA-256 object ids and the same history up to
 `66aef951e6b2b2a4a8d6feb54cbdc713fb71cf28dbd9cc808df40f69a80eea1b` (pull requests #1 to #3
 were made in the earlier private repository), and moved its publication as `v0.1.0-beta`
-forward to that day, ahead of `iut-proof-explorer` (planned for 2026-12-11). What remains is
+forward to that day; `iut-proof-explorer` was published on the same day. What remains is
 listed under [Release preparation](#release-preparation-for-v010-beta-branch-clauderelease-v010-beta).
 The repository was made public and `v0.1.0-beta` was released on 2026-12-08 at 13:45 JST. Records
 for tracks C to H were then added on a branch; see
@@ -87,7 +87,8 @@ the owner moved this repository's publication forward to that day. TODO:
 - [x] Create the `v0.1.0-beta` tag and the GitHub release (pre-release) from `RELEASE_NOTES.md`
   (the owner confirmed it; annotated tag on that merge commit, release published 2026-12-08
   04:45 UTC).
-- [ ] After `iut-proof-explorer` is published (planned 2026-12-11): replace the research pin
+- [x] After `iut-proof-explorer` is published (2026-12-08; see
+  [Pin switch](#pin-switch-to-the-public-iut-repository-branch-claudeproject-thread-7i138z)): replace the research pin
   `879a7365af262adb3b18d03a5b3dfe1528625d17` and the private repository coordinate in `data/`
   (IUT track, formalizations, the research-repository source, AGENTS.md section 7) with
   `https://github.com/hirorylabo/iut-proof-explorer` and the new SHA of the same tree; rerun
@@ -132,6 +133,27 @@ Alpöge announcement, which was neither downloaded nor used; the X post beyond i
 Next bounded tasks: the five open tasks of these tracks; reading the Lean code of
 `Miyamoto-Renya/ABC-RESEARCH` at a pinned commit; the eight-track comparison of Phase 4, after the
 track pull requests are merged.
+
+## Pin switch to the public IUT repository (branch `claude/project-thread-7i138z`)
+
+Prepared 2026-12-08 for the publication of `hirorylabo/iut-proof-explorer` on the same day, as a
+new independent public repository whose history rewrites only the commit metadata of the private
+development history (author and committer addresses replaced by the GitHub noreply address;
+every commit keeps its tree; the map is `docs/history-map.tsv` in that repository).
+
+- The research pin `879a7365af262adb3b18d03a5b3dfe1528625d17` becomes
+  `0677c951eeef9676a2c024e008b3bb264bf5451b`, the same tree, in all 90 records of `data/` that
+  carry it and in AGENTS.md section 7. The source record of the research repository gets
+  `locator.url`, and its retrieval note says why the 2026-12-06 inspection still applies.
+- README.md, README.ja.md, RELEASE_NOTES.md, PROJECT_CONTEXT.md and AGENTS.md no longer say that
+  the research repository is private. README.md and README.ja.md also describe tracks C to H as
+  seeded (pull request #3) instead of stubs. INVENTORY.md stays a record of 2026-12-06.
+
+Verification: `python3 scripts/import_iut_registry.py <clone of the rewritten history>
+0677c951eeef9676a2c024e008b3bb264bf5451b --check` reported 67 registry rows and 0 differing
+source records; `./scripts/check.sh` printed `OK: records: 8 track, 30 claim, 93 source, 6
+dependency, 16 formalization, 0 audit, 13 task, 5 attempt` and the 35 tests passed; `git diff
+--check` was clean. Merge only after the public repository serves that commit.
 
 ## Next execution
 
