@@ -32,5 +32,5 @@ notes: >-
   obtained heavily using Claude; what was read is the opening of the post and two secondary reports, and
   no manuscript, proof or independent check was found, so it is recorded as an announcement and its
   sources only. It is neither an announcement by a company nor a result recorded here. The repository
-  Miyamoto-Renya/ABC-RESEARCH (2026-12-04) self-reports a Lean formalization of a weak unconditional
-  bound and is kept as a source until its code is read.
+  Miyamoto-Renya/ABC-RESEARCH (2026-12-04) self-reports a Lean formalization of an unconditional bound
+  and is kept as a source until its code is read.

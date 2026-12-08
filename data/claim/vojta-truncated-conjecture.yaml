@@ -19,10 +19,8 @@ statement:
 stated_in:
   - source: source/arxiv-2205.07841
     locator: v3, section 1.6, Conjecture 1.4
-  - source: source/vojta-lnm-1239
-    locator: the original formulation (not opened)
   - source: source/arxiv-math-9806171
-    locator: v1, abstract (a more general conjecture and its relation to truncated counting functions)
+    locator: the original formulation, cited by Pasten as [16] (Internat. Math. Res. Notices 1998); full text not read
 tracks:
   - track/vojta
 status:

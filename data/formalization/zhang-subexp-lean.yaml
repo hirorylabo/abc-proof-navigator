@@ -38,3 +38,7 @@ notes: >-
   lean/Challenge.lean states the same theorem, under the same name, with sorry as the target of a
   comparator; lean/Subexp.lean exports the declaration, defined from assembledSubexp, and
   lean/Solution.lean restates it as AbcSubexp.Solution.subexp. The two files are separate build targets.
+  The Zenodo record links a Palomar registry entry for commit 7629a771c6f35598f1c56d32a5f13fb521e2ede0
+  on the branch palomar, which shares no history with v1 (compare API); its 474 .lean files and its
+  lean-toolchain have the same blobs as lean/ at the pinned commit (git trees API). The registry entry
+  itself was not read.

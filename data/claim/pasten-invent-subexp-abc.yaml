@@ -40,8 +40,8 @@ status:
       limits: >-
         Read in arXiv v1; the journal text was not compared. Each bound needs its side condition (the
         size of a in (1), the factor q in (2)), so neither bounds all triples in terms of R alone. The
-        paper calls item (2) an improvement on Theorem 2 of Stewart–Yu (2001), the first in more than
-        two decades by its account; it is not ranked here against bounds of other forms.
+        paper presents item (2) as an improvement on Theorem 2 of Stewart–Yu (2001) after more than two
+        decades; it is not ranked here against bounds of other forms.
 notes: >-
   The same paper also states P(n^2+1) ≥ κ (log_2 n)^2 / log_3 n (Theorem 1.1). Its inputs include the
   Shimura-curve bounds of the author's Journal of Number Theory paper (section 2).

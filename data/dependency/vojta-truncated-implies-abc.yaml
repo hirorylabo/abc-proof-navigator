@@ -9,6 +9,8 @@ evidence:
 notes: >-
   The case X = P^1, D = [0] + [1] + [∞]. Pasten (arXiv:2205.07841v3, after Conjecture 1.4) writes that
   this case recovers abc in his formulation (1.3), h(O(1), x) < (1 + ε) N^(1)([0] + [1] + [∞], x) +
-  O_ε(1) for x ∈ P^1(ℚ) ∖ {0, 1, ∞}; Vojta (arXiv:math/9806171, abstract) says that the Masser–Oesterlé
-  abc conjecture corresponds to the truncated Second Main Theorem on P^1 for that divisor. The step from
-  formulation (1.3) to the form in claim/abc-conjecture was not re-derived here (task/vojta-p1).
+  O_ε(1) for x ∈ P^1(ℚ) ∖ {0, 1, ∞}, and calls Vojta's conjecture a far-reaching generalization of abc;
+  Vojta's abstract (arXiv:math/9806171) says that the conjecture generalizes the Masser–Oesterlé abc
+  conjecture. The abstract's sentence on the truncated Second Main Theorem describes the analogy with
+  Nevanlinna theory and is not used as evidence of the implication. The step from formulation (1.3) to
+  the form in claim/abc-conjecture was not re-derived here (task/vojta-p1).

@@ -109,14 +109,14 @@ reads before it is merged; this branch does not depend on it.
 
 | Track | Claims | Other records |
 |---|---|---|
-| C | `pasten-shimura-valuation-product` and `pasten-invent-subexp-abc` (published, `partial-result`); `pasten-2612-02284-loglog` (preprint of 2026-12-01, `proof-claimed`) | 2 new and 1 updated sources; dependencies `uses` and `related` (to Zhang); task `pasten-p1` |
+| C | `pasten-shimura-valuation-product` and `pasten-invent-subexp-abc` (published, `partial-result`); `pasten-2612-02284-loglog` (preprint of 2026-12-01, `proof-claimed`) | 2 new and 1 updated sources; dependencies `uses` (two) and `related` (to Zhang); task `pasten-p1` |
 | D | `stewart-tijdeman-1986` and `stewart-yu-2001` (`partial-result`); `zhang-subexp-log-c` (Zenodo preprint of 2026-11-20, `proof-claimed`) | 3 new and 1 updated sources; formalization `zhang-subexp-lean` (`statement-formalized`); task `zhang-subexp-audit` |
 | E | `bclt-exceptional-set` (`partial-result`; journal version of 2026-12-07) | 1 updated source; task `bclt-lean-check` |
 | F | `vojta-truncated-conjecture` (`conjecture`) | 4 new sources, among them Soulé's arXiv:2611.05217, whose v2 comment says the paper is false; dependency `implies` to abc; task `vojta-p1` |
 | G | `mason-stothers` (`established-theorem`) | 5 new sources; formalization `mathlib-polynomial-abc` (`statement-formalized`); dependency `analogue` to abc; task `mathlib-polynomial-abc-audit` |
 | H | none new; its key claims point to the formal statements above | 3 new sources for Levent Alpöge's announcement on X of 2026-12-07 (the post and two news reports; no claim record); 1 updated source (`miyamoto-renya-abc-research`) |
 
-Verification: `./scripts/check.sh` printed `OK: records: 8 track, 30 claim, 93 source, 5
+Verification: `./scripts/check.sh` printed `OK: records: 8 track, 30 claim, 93 source, 6
 dependency, 16 formalization, 0 audit, 13 task, 5 attempt`, and the 35 tests passed (Python
 3.13.1, jsonschema 4.26.0, PyYAML 6.0.4); `git diff --check` was clean. Sources were read through
 the arXiv API and arXiv HTML, Crossref, the Zenodo API, the GitHub API and the pages named in each

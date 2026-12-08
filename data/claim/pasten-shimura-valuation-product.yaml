@@ -40,5 +40,6 @@ status:
         product of valuations, not c in terms of rad(abc).
 notes: >-
   Section 2 of arXiv:2312.03566v1 lists it among the results that paper needs
-  (dependency/pasten-invent-uses-shimura-valuation-product), and arXiv:2612.02284v1 says that it
-  builds on the Shimura-curve paper.
+  (dependency/pasten-invent-uses-shimura-valuation-product), and section 5.1 of arXiv:2612.02284v1
+  uses it in the form ∏_{p|R} v_p(abc) ≪ R^3, which follows with ε = 1/3
+  (dependency/pasten-2612-02284-uses-shimura-valuation-product).

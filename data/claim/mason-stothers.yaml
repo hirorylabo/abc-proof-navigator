@@ -35,7 +35,8 @@ status:
       as_of: "2026-12-08"
       method: >-
         Classified from the published proofs of Stothers (1981), Mason (1984) and Snyder (2000), whose
-        bibliographic data were checked in Crossref; the proof in Mathlib, read at the pinned commit;
+        bibliographic data were checked in Crossref; the statement and docstring of Polynomial.abc in
+        Mathlib, read at the pinned commit (its proof was not checked);
         and the abstract of Baek and Lee (arXiv:2408.15180), which reports a Lean 4 formalization of
         Snyder's proof and compares it with earlier formalizations in Isabelle and Lean 3.
       checked_by: Claude (Opus 5.5), Navigator records session

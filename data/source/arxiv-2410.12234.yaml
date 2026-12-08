@@ -50,5 +50,5 @@ publication:
     limits: The journal text was not compared with arXiv v2.
 notes: >-
   Version 2 says that it merges an earlier article of the last three authors with a later improvement
-  and simplification by the first author. The acknowledgements thank Bhavik Mehta for using Lean to
-  verify parts of an earlier version (task/bclt-lean-check).
+  and simplification by the first author. The acknowledgements thank Bhavik Mehta for his assistance with
+  using Lean to verify parts of an earlier version (task/bclt-lean-check).

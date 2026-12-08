@@ -39,4 +39,6 @@ status:
 notes: >-
   The paper presents the result as motivated by Zhang's proposed subexponential bound
   (dependency/pasten-2612-02284-related-zhang-subexp) and says that its argument departs from Zhang's
-  at a technical level in several crucial points. Whether the constant is effective is task/pasten-p1.
+  at a technical level in several crucial points. Section 5.1 uses the valuation-product bound of the
+  author's Shimura-curve paper (dependency/pasten-2612-02284-uses-shimura-valuation-product). Whether
+  the constant is effective is task/pasten-p1.
