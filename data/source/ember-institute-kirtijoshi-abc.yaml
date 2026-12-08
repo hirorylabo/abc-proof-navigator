@@ -4,14 +4,49 @@ label: Ember-Institute/KirtiJoshi-abc
 locator:
   url: https://github.com/Ember-Institute/KirtiJoshi-abc
   repo: Ember-Institute/KirtiJoshi-abc
+  commit: 110a33d878c4c83cbde4c34b1d22c11c2041e7a4
+dates:
+  published: "2026-11-22"
+  revised: "2026-12-02"
+license: none
+tracks:
+  - track/joshi-ats
+  - track/ai-formalization
 origin: IUT Proof Explorer prior-art registry (see registry for the original row).
 retrieval:
-  status: unverified
+  status: verified
+  checked_on: "2026-12-08"
+  checked_by: Claude (Sonnet 5.5 / Opus 5.5), Navigator records session
+  note: >-
+    GitHub API: repository metadata (created 2026-11-22, default branch
+    migration/lean-4.33.1-mathlib-0df444a, last push 2026-12-02, no license detected), the latest
+    commits (head 110a33d of 2026-12-02), the README, and thesis/Joshi-3.12-is-fail.tex at 110a33d
+    (abstract, the section on Corollary 9.11.1.1, the bibliography entry for ATS III v4 and the
+    statement on AI use). The Lean files were not read or built.
 publication:
-- value: unknown
-  as_of: '2026-12-02'
-  method: The registry row makes no publication assessment.
-  checked_by: IUT registry importer
+  - value: unknown
+    as_of: '2026-12-02'
+    until: "2026-12-07"
+    method: The registry row makes no publication assessment.
+    checked_by: IUT registry importer
+  - value: unpublished
+    as_of: "2026-12-08"
+    method: A GitHub repository with a document in it; no publication or outside review found.
+    checked_by: Claude (Sonnet 5.5 / Opus 5.5), Navigator records session
+    evidence:
+      - https://github.com/Ember-Institute/KirtiJoshi-abc
+notes: >-
+  The README says the project tried to formalize, through the author's ATS theory, the volume upper
+  bound needed by the LANA project, and is suspended indefinitely. The document
+  thesis/Joshi-3.12-is-fail.tex (in Chinese and English; first draft 2026-11-22, revised
+  2026-12-02) cites arXiv:2401.13508v4 and argues that Corollary 9.11.1.1 as printed cannot hold
+  for data with an odd bad place, the left side being nonpositive and the right side strictly
+  positive, and that the weighted volume of the preceding theorem gives two values to the same
+  tensor lattice even after a sign correction. It also criticises steps of IUT III, which is
+  outside this track. It states that OpenAI ChatGPT assisted with reading, the counterexamples and
+  drafting, and refers to results checked on its own collaboration platform. Its text licence is
+  stated in the file (CC BY-NC-SA 4.0); GitHub detects no licence file. Self-reported and not
+  reviewed outside its project as far as was found (dependency/ember-kirtijoshi-abc-criticizes-joshi-ats3).
 registry:
   source: source/hirorylabo-iut-proof-explorer
   commit: 879a7365af262adb3b18d03a5b3dfe1528625d17

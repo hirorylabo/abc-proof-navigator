@@ -1,0 +1,30 @@
+id: source/mochizuki-report-joshi-2024-03
+kind: other
+label: >-
+  Shinichi Mochizuki, report on a series of preprints by K. Joshi, March 2024 (file name
+  "Report on a certain series of preprints (2024-03).pdf")
+authors:
+  - Shinichi Mochizuki
+locator:
+  url: https://www.kurims.kyoto-u.ac.jp/~motizuki/Report%20on%20a%20certain%20series%20of%20preprints%20(2024-03).pdf
+tracks:
+  - track/joshi-ats
+  - track/iut
+origin: Research note of 2026-12-08 (joshi_ats.md, Q3, R1), whose session read the PDF.
+retrieval:
+  status: unverified
+  note: >-
+    On 2026-12-08 an HTTP HEAD request returned 200, but a text-extracting fetch could not read the
+    body (compressed PDF streams), and no PDF tool was available, so the title, date and content were
+    not checked in this session. Statements about its content in other records come from the
+    research note of 2026-12-08: it names the January 25, 2024 version of ATS III and the March 10,
+    2024 version of ATS IV, and objects that the inequalities of III Theorem 9.11.1 and of the chain
+    leading to IV Theorem 7.2.1 are obtained by summing local inequalities.
+publication:
+  - value: unknown
+    as_of: "2026-12-08"
+    method: A document on the author's web page; not checked for any other publication.
+    checked_by: Claude (Sonnet 5.5 / Opus 5.5), Navigator records session
+notes: >-
+  A reader should open the PDF and confirm the title, date, the versions named and the objections
+  before relying on the disputed statuses that cite it (task/joshi-p1).

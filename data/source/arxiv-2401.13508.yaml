@@ -1,17 +1,46 @@
 id: source/arxiv-2401.13508
 kind: paper
-label: "ATS III (candidate)"
+title: "Construction of Arithmetic Teichmuller Spaces III: A 'Rosetta Stone' and a proof of Mochizuki's Corollary 3.12"
+authors:
+  - Kirti Joshi
 locator:
-  url: https://arxiv.org/abs/2401.13508
+  url: https://arxiv.org/abs/2401.13508v4
   arxiv: "2401.13508"
+  version: v4
+dates:
+  published: "2024-01-24"
+  revised: "2025-02-24"
 tracks:
   - track/joshi-ats
 origin: >-
-  ABC_PROOF_NAVIGATOR_MASTER_PLAN.md section 3.1, candidate list (to be verified).
+  ABC_PROOF_NAVIGATOR_MASTER_PLAN.md section 3.1, candidate list; checked on 2026-12-08.
 retrieval:
-  status: unverified
+  status: verified
+  checked_on: "2026-12-08"
+  checked_by: Claude (Sonnet 5.5 / Opus 5.5), Navigator records session
+  note: >-
+    arXiv API metadata of v4 (title, author, dates, comment, no journal reference), the submission
+    history on the abstract page (v1 2024-01-24, v2 2024-03-15, v3 2024-06-27, v4 2025-02-24 UTC),
+    and the arXiv HTML of v4, where Theorem 9.11.1, Corollary 9.11.1.1 and the abstract were read.
+    The texts of v1 to v3 were not opened.
 publication:
   - value: unknown
     as_of: "2026-12-06"
+    until: "2026-12-07"
     method: Not checked in Phase 1.
     checked_by: Claude, Phase 1 session
+  - value: preprint
+    as_of: "2026-12-08"
+    target_version: v1 to v4
+    method: >-
+      The arXiv API lists no journal reference and no DOI for the paper; zbMATH and journal
+      databases were not searched in this session.
+    checked_by: Claude (Sonnet 5.5 / Opus 5.5), Navigator records session
+    evidence:
+      - https://export.arxiv.org/api/query?id_list=2401.13508
+    limits: A submission under review would not show in this check.
+notes: >-
+  v4 comment (arXiv): 163 pages, substantially expanded, with a new section 12 on the geometric case
+  of Mochizuki's Corollary 3.12. The abstract lists (1) a proof of Mochizuki's Corollary 3.12, (2) a
+  "Rosetta Stone" between IUT and the author's theory and (3) the gluing of Hodge theaters along
+  prime-strips; these are the author's statements (claim/joshi-ats3-cor312).

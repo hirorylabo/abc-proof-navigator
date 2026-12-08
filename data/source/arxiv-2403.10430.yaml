@@ -1,17 +1,48 @@
 id: source/arxiv-2403.10430
 kind: paper
-label: "ATS IV (candidate)"
+title: "Construction of Arithmetic Teichmuller Spaces IV: Proof of the abc-conjecture"
+authors:
+  - Kirti Joshi
 locator:
-  url: https://arxiv.org/abs/2403.10430
+  url: https://arxiv.org/abs/2403.10430v2
   arxiv: "2403.10430"
+  version: v2
+dates:
+  published: "2024-03-15"
+  revised: "2025-02-24"
 tracks:
   - track/joshi-ats
 origin: >-
-  ABC_PROOF_NAVIGATOR_MASTER_PLAN.md section 3.1, candidate list (to be verified).
+  ABC_PROOF_NAVIGATOR_MASTER_PLAN.md section 3.1, candidate list; checked on 2026-12-08.
 retrieval:
-  status: unverified
+  status: verified
+  checked_on: "2026-12-08"
+  checked_by: Claude (Sonnet 5.5 / Opus 5.5), Navigator records session
+  note: >-
+    arXiv API metadata of v2 and the submission history (v1 2024-03-15, v2 2025-02-24 UTC); the
+    arXiv HTML of v2, where the abstract, section 1.1, the outline in section 1.5 and Theorems 2.10.1,
+    6.10.1 and 7.2.1 were located and read by text search. The paper was not read in full, and v1
+    was not opened.
 publication:
   - value: unknown
     as_of: "2026-12-06"
+    until: "2026-12-07"
     method: Not checked in Phase 1.
     checked_by: Claude, Phase 1 session
+  - value: preprint
+    as_of: "2026-12-08"
+    target_version: v1 and v2
+    method: >-
+      The arXiv API lists no journal reference and no DOI; the PDF header of v2 reads "Preliminary
+      version for comments".
+    checked_by: Claude (Sonnet 5.5 / Opus 5.5), Navigator records session
+    evidence:
+      - https://export.arxiv.org/api/query?id_list=2403.10430
+      - https://arxiv.org/html/2403.10430v2
+    limits: A submission under review would not show in this check.
+notes: >-
+  The title is the author's. The v2 comment calls it an expanded and revised edition of the March
+  2024 submission that fixes the issues with the previous version. Section 1.1 opens with a
+  bracketed note that the work is still in progress. Section 1.5 adds a bracketed note that the
+  previous release had omitted the Frobenius-shifting step. Claims recorded:
+  claim/joshi-ats4-vojta-inequality and claim/joshi-ats4-abc-szpiro.

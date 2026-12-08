@@ -1,0 +1,25 @@
+id: task/joshi-p2
+title:
+  en: Check the sign objection to Corollary 9.11.1.1 of ATS III v4
+  ja: ATS III v4 の Corollary 9.11.1.1 への符号の指摘を確かめる
+tracks:
+  - track/joshi-ats
+targets:
+  - claim/joshi-ats3-cor312
+sources:
+  - source: source/ember-institute-kirtijoshi-abc
+    locator: thesis/Joshi-3.12-is-fail.tex at 110a33d878c4c83cbde4c34b1d22c11c2041e7a4, section on Corollary 9.11.1.1
+  - source: source/arxiv-2401.13508
+    locator: v4, section 9.11 (Theorem 9.11.1, Corollary 9.11.1.1) and the definitions of Vol and LogVol it uses
+barriers:
+  - The sign conventions for LogVol and for log of local absolute values in III v4 have to be fixed before the two sides can be compared.
+  - The critique is AI-assisted and refers to results on its own platform that have not been reviewed outside it.
+done_when: >-
+  A short written check states, with the conventions of III v4, the sign of each side of
+  Corollary 9.11.1.1 for data with a chosen place of odd residue characteristic and split
+  multiplicative reduction, and whether the issue, if any, is in the restatement of Theorem 9.11.1
+  or in the theorem itself.
+verify: >-
+  An independent reader reproduces the check from the arXiv source of v4; the result is stored as an
+  attempt or audit record that names the version and the conventions used.
+state: open

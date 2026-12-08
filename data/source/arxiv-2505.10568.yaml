@@ -1,0 +1,36 @@
+id: source/arxiv-2505.10568
+kind: paper
+title: "Final Report on the Mochizuki-Scholze-Stix Controversy"
+authors:
+  - Kirti Joshi
+locator:
+  url: https://arxiv.org/abs/2505.10568v1
+  arxiv: "2505.10568"
+  version: v1
+dates:
+  published: "2025-04-29"
+tracks:
+  - track/joshi-ats
+  - track/iut
+origin: Research note of 2026-12-08 (joshi_ats.md, Q1); checked on 2026-12-08.
+retrieval:
+  status: verified
+  checked_on: "2026-12-08"
+  checked_by: Claude (Sonnet 5.5 / Opus 5.5), Navigator records session
+  note: >-
+    arXiv API metadata (v1 only, 8 pages, submitted 2025-04-29) and the arXiv HTML of v1, where the
+    date printed under the title (March 12, 2025), the footnote in section 1.1 and the conclusion in
+    section 1.4 were read.
+publication:
+  - value: preprint
+    as_of: "2026-12-08"
+    target_version: v1
+    method: The arXiv API lists no journal reference and no DOI.
+    checked_by: Claude (Sonnet 5.5 / Opus 5.5), Navigator records session
+    evidence:
+      - https://export.arxiv.org/api/query?id_list=2505.10568
+notes: >-
+  The author's own assessment of the controversy, not an independent verdict. Section 1.4 states
+  that abc stands established by the combination of his ATS papers and IUT I–IV; section 1.1 says
+  that every assertion of Scholze–Stix (2018) and of Scholze (2021) is mathematically false and that
+  Mochizuki's proof is incomplete, and refers to the February 2025 revisions of the series.

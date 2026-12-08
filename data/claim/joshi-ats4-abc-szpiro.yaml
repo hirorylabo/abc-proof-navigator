@@ -1,0 +1,84 @@
+id: claim/joshi-ats4-abc-szpiro
+kind: claim
+title:
+  en: "ATS IV v2, Theorem 7.2.1: the author's claim of abc and of arithmetic Szpiro over ℚ"
+  ja: "ATS IV v2 の Theorem 7.2.1（ℚ 上の abc と arithmetic Szpiro についての著者の主張）"
+statement:
+  text: >-
+    Theorem 7.2.1 of ATS IV v2 states that the abc conjecture (Conjecture 2.1.1 of that paper) and
+    the arithmetic Szpiro conjecture over ℚ are true. Section 7.2 obtains it from Theorem 7.1.1
+    (Vojta's inequality on U_X(Q̄)^{≤d}) by way of Theorem 2.10.1. This record reports the author's
+    statement; it does not assert it.
+  hypotheses:
+    - None beyond the formulations of Conjecture 2.1.1 and of the arithmetic Szpiro conjecture in ATS IV v2, which were not compared here with claim/abc-conjecture.
+  quantifiers: As in Conjecture 2.1.1 of ATS IV v2.
+stated_in:
+  - source: source/arxiv-2403.10430
+    locator: v2 (2025-02-24), section 7.2, Theorem 7.2.1; abstract; section 1.1
+  - source: source/arxiv-2505.10568
+    locator: >-
+      v1 (2025-04-29), section 1.4 (Final Conclusion): the author's statement that abc stands
+      established by his ATS papers combined with IUT I–IV
+abc_formulation: claim/abc-conjecture
+tracks:
+  - track/joshi-ats
+status:
+  mathematical:
+    - value: proof-claimed
+      as_of: "2026-12-08"
+      target_version: arXiv:2403.10430v2 (2025-02-24); arXiv:2505.10568v1 (2025-04-29)
+      method: >-
+        Read Theorem 7.2.1, the abstract and section 1.1 in the arXiv HTML of ATS IV v2, and section
+        1.4 of the Final Report. Recorded as the author's claim; the proof was not checked.
+      checked_by: Claude (Sonnet 5.5 / Opus 5.5), Navigator records session
+      evidence:
+        - source/arxiv-2403.10430
+        - source/arxiv-2505.10568
+      limits: >-
+        Preprints with no journal publication found. The PDF header of IV v2 reads "Preliminary
+        version for comments". Not an independent confirmation.
+    - value: disputed
+      as_of: "2026-12-08"
+      target_version: >-
+        The version of ATS IV that Mochizuki's report names as of March 10, 2024; arXiv v1 was posted
+        on 2024-03-15, so the report may refer to a copy that preceded it (not resolved).
+      method: >-
+        Recorded the objection of Mochizuki's report of March 2024 as summarised in the research
+        note of 2026-12-08 (joshi_ats.md, R1): the report traces Theorem 7.2.1 through Theorems
+        7.1.1, 6.1.1 and 6.10.1 to Corollary 9.11.1.1 and Theorem 9.11.1 of ATS III, and objects to
+        the reduction of a global inequality to local ones summed over the primes. The text of the
+        report could not be extracted in this session.
+      checked_by: Claude (Sonnet 5.5 / Opus 5.5), Navigator records session
+      evidence:
+        - source/mochizuki-report-joshi-2024-03
+        - dependency/mochizuki-2024-03-criticizes-joshi-ats4
+      limits: >-
+        Addresses a 2024 version and is not carried over to v2 (RESEARCH_POLICY.md section 1). Not
+        evaluated here.
+    - value: disputed
+      as_of: "2026-12-08"
+      target_version: >-
+        ATS IV v1 (2024-03-15), inferred from the date of the posts and the labels they cite
+        (Theorem 6.10.1, Proposition 6.10.7).
+      method: >-
+        Read Scholze's MathOverflow answer 467995 (posted 2024-03-29 UTC, last edited 2024-04-01 UTC)
+        and his comments of 2024-03-31 UTC on question 468079 through the StackExchange API. They
+        state that both volume bounds of Theorem 6.10.1 are obtained by summing local inequalities,
+        that an abc-type inequality cannot be obtained in that way, that Proposition 6.10.7 conflicts
+        with the local inequality proved for Theorem 9.11.1 of ATS III, and that the proof strategy
+        cannot be repaired.
+      checked_by: Claude (Sonnet 5.5 / Opus 5.5), Navigator records session
+      evidence:
+        - source/mathoverflow-467995
+        - source/mathoverflow-468079
+        - dependency/scholze-mo-467995-criticizes-joshi-ats4
+        - dependency/scholze-mo-468079-criticizes-joshi-ats4
+      limits: >-
+        Addresses v1 and is not carried over to v2. In the arXiv HTML of v2, Theorem 6.10.1 is still
+        present, while 6.10.7 occurs only as an equation number and no Proposition 6.10.7 was found;
+        v2 adds a Frobenius-shifting step that the previous release had omitted (author's note in
+        section 1.5). Whether this answers the objection is task/joshi-p1. No published expert
+        response to v2 was found as of 2026-12-08; that is a gap in the record, not a resolution.
+notes: >-
+  A footnote in section 1.1 of the Final Report says that this version of ATS IV was sent to
+  Mochizuki and Scholze in November 2024. No published reply from either to that version was found.

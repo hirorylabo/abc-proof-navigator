@@ -6,9 +6,39 @@ name:
 kind: approach
 summary:
   en: >-
-    Perfectoid fields, tilts and untilts, the Fargues–Fontaine curve, tempered fundamental groups, Frobenius-shifting and global theta-volume estimates, together with the author's claims about abc and Szpiro; their status is recorded in Phase 3 with sources.
+    Perfectoid fields, tilts and untilts, the Fargues–Fontaine curve, tempered fundamental groups,
+    Frobenius-shifting and global theta-volume estimates, together with the author's claims about
+    abc and Szpiro. Each claim is recorded with the version that states it, and each published
+    objection with the version it addresses.
   ja: >-
-    Perfectoid 体、tilt と untilt、Fargues–Fontaine 曲線、tempered 基本群、Frobenius-shifting、大域的な Theta 体積の評価。著者による ABC・Szpiro に関する主張の状態は Phase 3 で出典とともに記録する。
-data_status: stub
+    Perfectoid 体、tilt と untilt、Fargues–Fontaine 曲線、tempered 基本群、Frobenius-shifting、
+    大域的な Theta 体積の評価。著者による ABC・Szpiro に関する主張を、それを述べる版とともに記録し、
+    公表された反論を、それが対象とする版とともに記録する。
+people:
+  - Kirti Joshi
+key_claims:
+  - claim/joshi-ats3-cor312
+  - claim/joshi-ats4-vojta-inequality
+  - claim/joshi-ats4-abc-szpiro
+open_tasks:
+  - task/joshi-p1
+  - task/joshi-p2
+data_status: seeded
 provenance: >-
-  ABC_PROOF_NAVIGATOR_MASTER_PLAN.md section 3 (2026-12-06). Names and scope only; not yet checked against primary sources.
+  Records added on 2026-12-08 from the arXiv API and the arXiv HTML full text of ATS III v4 and
+  ATS IV v2, the StackExchange API (MathOverflow) and the GitHub API, cross-checked with the
+  research notes of 2026-12-08 in the owner's IUT project. The scope comes from
+  ABC_PROOF_NAVIGATOR_MASTER_PLAN.md section 3 (2026-12-06).
+notes: >-
+  State as of 2026-12-08. The author states abc and arithmetic Szpiro over ℚ in ATS IV v2 and an
+  estimate he identifies with IUT III Corollary 3.12 in ATS III v4 (both 2025-02-24); the IV v2
+  comment says it fixes the issues of the previous version. The Final Report (arXiv:2505.10568,
+  2025-04-29) gives his overall conclusion. ATS I (v5) and ATS I½ (v13, renumbered from II½) were
+  revised on 2026-11-27; their abstracts and comments make no abc claim. The published objections
+  recorded here (Mochizuki's report of March 2024; Scholze on MathOverflow, 2024-03-29 to
+  2024-03-31 UTC) address the 2024 versions and are not carried over to the 2025 versions
+  (RESEARCH_POLICY.md section 1). No published expert response to the 2025 versions was found,
+  which is a limit of the search, not a resolution. No journal publication of any ATS paper was
+  found. The Ember-Institute document (2026-11-22, revised 2026-12-02) is an AI-assisted critique
+  of III v4; no review of it outside its project was found. The author's comments on the LANA
+  project report (2026-07-30) are listed as a source and were not opened in this session.

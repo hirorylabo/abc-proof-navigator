@@ -1,0 +1,11 @@
+id: dependency/ember-kirtijoshi-abc-criticizes-joshi-ats3
+from: source/ember-institute-kirtijoshi-abc
+to: claim/joshi-ats3-cor312
+kind: criticizes
+evidence:
+  - source/ember-institute-kirtijoshi-abc
+notes: >-
+  Unverified. An AI-assisted document (thesis/Joshi-3.12-is-fail.tex at 110a33d, revised
+  2026-12-02) that addresses ATS III v4 and argues that Corollary 9.11.1.1 as printed has a sign
+  problem when a chosen place of odd residue characteristic has split multiplicative reduction. No
+  review of it outside its project was found; it is not counted as a disputed status (task/joshi-p2).

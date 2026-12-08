@@ -1,0 +1,85 @@
+id: claim/joshi-ats3-cor312
+kind: claim
+title:
+  en: "ATS III v4, Theorem 9.11.1 and Corollary 9.11.1.1: the author's counterpart of IUT III Corollary 3.12"
+  ja: "ATS III v4 の Theorem 9.11.1 と Corollary 9.11.1.1（著者が IUT III Corollary 3.12 に当たるとする評価）"
+statement:
+  text: >-
+    Theorem 9.11.1 (ATS III v4): for X, C, L, L′ satisfying sections 2.4, 3.1 and 3.3 of the paper
+    and an odd prime ℓ ≫ 0, Vol(Θ̃_Mochizuki^I) ≥ ∏_{w ∈ V^{odd,ss}} |q_w^{1/2ℓ}|^{ℓ*}, and the same
+    lower bound holds for Vol(Θ̃_Joshi^I). Corollary 9.11.1.1 restates this in Mochizuki's
+    notational conventions (IUT III, pages 420 and 608) as
+    −(1/ℓ*)·|LogVol(Θ̃_Mochizuki^I)| ≥ −Σ_{p, V_p^{odd,ss} ≠ ∅} log |q_w^{1/2ℓ}|_{L′_w}. The author
+    calls this the assertion known as IUT III Corollary 3.12, and the abstract lists a proof of
+    that corollary among the paper's results. This record reports the author's statement; it does
+    not assert it.
+  hypotheses:
+    - X, C, L and L′ satisfy the conditions of sections 2.4, 3.1 and 3.3 of ATS III v4 (not restated here).
+    - ℓ is an odd prime, sufficiently large in the sense of the source.
+  quantifiers: "For all data as in sections 2.4, 3.1 and 3.3 of the source, and every odd prime ℓ ≫ 0."
+  constants: The meaning of ℓ ≫ 0, of ℓ* and of the volumes Vol and LogVol is that of the source.
+stated_in:
+  - source: source/arxiv-2401.13508
+    locator: v4 (2025-02-24), section 9.11, Theorem 9.11.1 and Corollary 9.11.1.1 (arXiv HTML); abstract, item (1)
+tracks:
+  - track/joshi-ats
+  - track/iut
+status:
+  mathematical:
+    - value: proof-claimed
+      as_of: "2026-12-08"
+      target_version: arXiv:2401.13508v4 (2025-02-24)
+      method: >-
+        Read the statements of Theorem 9.11.1 and Corollary 9.11.1.1 and the abstract in the arXiv
+        HTML of v4. Recorded as the author's claim; the proof was not checked.
+      checked_by: Claude (Sonnet 5.5 / Opus 5.5), Navigator records session
+      evidence:
+        - source/arxiv-2401.13508
+      limits: >-
+        A preprint with no journal publication found. Not an independent confirmation. Whether the
+        corollary has the content of IUT III Corollary 3.12 is not assessed here.
+    - value: disputed
+      as_of: "2026-12-08"
+      target_version: >-
+        The version of ATS III that Mochizuki's report names as of January 25, 2024: probably arXiv
+        v1, posted 2024-01-24 15:05 UTC (2024-01-25 in Japan); not confirmed.
+      method: >-
+        Recorded the objection of Mochizuki's report of March 2024 as summarised in the research
+        note of 2026-12-08 (joshi_ats.md, R1): the proof of Theorem 9.11.1 reduces a global
+        inequality to local inequalities summed over the primes, which according to the report
+        cannot give an essentially global inequality such as Corollary 3.12. The text of the report
+        could not be extracted in this session (see the source record).
+      checked_by: Claude (Sonnet 5.5 / Opus 5.5), Navigator records session
+      evidence:
+        - source/mochizuki-report-joshi-2024-03
+        - dependency/mochizuki-2024-03-criticizes-joshi-ats3
+      limits: >-
+        Addresses a 2024 version and is not carried over to v4 (RESEARCH_POLICY.md section 1). The
+        label Theorem 9.11.1 is still present in v4; whether the 2025 text changes the step objected
+        to is task/joshi-p1. The objection itself was not evaluated here.
+    - value: disputed
+      as_of: "2026-12-08"
+      target_version: >-
+        ATS III as it stood in late March 2024 (v1 of 2024-01-24 or v2 of 2024-03-15); the posts
+        give no version number, so the version is inferred from their dates.
+      method: >-
+        Read Scholze's MathOverflow answer 467995 (posted 2024-03-29 UTC) and his comments of
+        2024-03-31 UTC on question 468079 through the StackExchange API. They state that the proof
+        of Theorem 9.11.1 consists of local inequalities summed over the primes, that it therefore
+        cannot have the same content as IUT III Corollary 3.12, and that it conflicts with
+        Proposition 6.10.7 of ATS IV v1.
+      checked_by: Claude (Sonnet 5.5 / Opus 5.5), Navigator records session
+      evidence:
+        - source/mathoverflow-467995
+        - source/mathoverflow-468079
+        - dependency/scholze-mo-467995-criticizes-joshi-ats3
+        - dependency/scholze-mo-468079-criticizes-joshi-ats3
+      limits: >-
+        Addresses the 2024 versions and is not carried over to v4. No published expert response to
+        v4 was found as of 2026-12-08 (MathOverflow, the authors' pages, and the searches of the
+        research note); that is a gap in the record, not a resolution. Not evaluated here.
+notes: >-
+  The document in Ember-Institute/KirtiJoshi-abc (revised 2026-12-02) argues that the inequality
+  printed in Corollary 9.11.1.1 of v4 cannot hold when there is an odd bad place. It is recorded as
+  a criticizes edge (dependency/ember-kirtijoshi-abc-criticizes-joshi-ats3), not as a status,
+  because no review of it outside its project was found; checking it is task/joshi-p2.

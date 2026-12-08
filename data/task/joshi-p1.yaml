@@ -1,0 +1,39 @@
+id: task/joshi-p1
+title:
+  en: Match the 2024 objections to the 2025 versions of ATS III and ATS IV
+  ja: 2024 年の反論を、ATS III・IV の 2025 年版の箇所に対応づける
+tracks:
+  - track/joshi-ats
+targets:
+  - claim/joshi-ats3-cor312
+  - claim/joshi-ats4-abc-szpiro
+sources:
+  - source: source/mochizuki-report-joshi-2024-03
+    locator: the sections on the local-to-global reduction (LcGlIq and EssGl in the research note's summary)
+  - source: source/mathoverflow-467995
+  - source: source/mathoverflow-468079
+    locator: comments 1215483 and 1215485
+  - source: source/arxiv-2401.13508
+    locator: v4, section 9.11 and the proof of Theorem 9.11.1
+  - source: source/arxiv-2403.10430
+    locator: v2, section 1.5, section 6.10 (Theorem 6.10.1, Remark 6.10.3, equation (6.10.7)), section 7
+prerequisites:
+  - Read access to the arXiv sources of ATS III v1, v2 and v4 and ATS IV v1 and v2.
+  - A readable copy of Mochizuki's report, to confirm its title, date and the versions it names.
+barriers:
+  - The report names ATS IV as of March 10, 2024, earlier than arXiv v1 (2024-03-15); that copy may not be public.
+  - In IV v2, Proposition 6.10.7 no longer exists as a proposition; the corresponding step has to be found by content, not by label.
+  - The objections give no version numbers; the targets are inferred from dates.
+done_when: >-
+  For each objection (Mochizuki's report, MathOverflow answer 467995, the comments on question
+  468079), a table gives the version it addresses, the statement or proof step it names, and the
+  corresponding place in III v4 or IV v2 (label and page, or 'not found'), marked unchanged,
+  rewritten or removed. No judgement on whether an objection is right is required.
+verify: >-
+  A second reader repeats the look-up from the arXiv sources of the stated versions and obtains the
+  same table; the table is stored as an attempt or audit record with the versions it used.
+state: open
+notes: >-
+  Joshi says the 2025 versions fix the issues of the earlier ones (IV v2 comment) and adds a
+  Frobenius-shifting step in IV v2 (section 1.5, Remark 6.10.3). No published expert response to the
+  2025 versions was found as of 2026-12-08.

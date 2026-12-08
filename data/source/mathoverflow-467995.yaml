@@ -1,0 +1,35 @@
+id: source/mathoverflow-467995
+kind: website
+title: "Answer 467995 to the MathOverflow question 'Global character of ABC/Szpiro inequalities' (467696)"
+authors:
+  - Peter Scholze
+locator:
+  url: https://mathoverflow.net/a/467995
+dates:
+  published: "2024-03-29"
+  revised: "2024-04-01"
+tracks:
+  - track/joshi-ats
+origin: Research note of 2026-12-08 (joshi_ats.md, Q3, R3); checked on 2026-12-08.
+retrieval:
+  status: verified
+  checked_on: "2026-12-08"
+  checked_by: Claude (Sonnet 5.5 / Opus 5.5), Navigator records session
+  note: >-
+    Read through the StackExchange API (answers/467995 with body): posted 2024-03-29 18:59 UTC
+    (2024-03-30 in Japan), last edited 2024-04-01 22:33 UTC, author shown as Peter Scholze, question
+    467696 asked on 2024-03-25. The passages on Theorems 6.10.1 and 9.11.1 and Proposition 6.10.7
+    were read.
+publication:
+  - value: unpublished
+    as_of: "2026-12-08"
+    method: A post on MathOverflow, not a paper.
+    checked_by: Claude (Sonnet 5.5 / Opus 5.5), Navigator records session
+    evidence:
+      - https://mathoverflow.net/a/467995
+notes: >-
+  The answer agrees that an abc-type inequality cannot be proved one prime at a time, says that both
+  volume bounds of Theorem 6.10.1 of ATS IV and the proof of Theorem 9.11.1 of ATS III are obtained
+  by summing local inequalities, names Proposition 6.10.7 as the likely mistake, and concludes that
+  the proof strategy cannot be repaired. It names no version number; the dates point to ATS IV v1
+  and ATS III v1 or v2.

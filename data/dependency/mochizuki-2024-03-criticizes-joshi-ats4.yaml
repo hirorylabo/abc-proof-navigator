@@ -1,0 +1,8 @@
+id: dependency/mochizuki-2024-03-criticizes-joshi-ats4
+from: source/mochizuki-report-joshi-2024-03
+to: claim/joshi-ats4-abc-szpiro
+kind: criticizes
+notes: >-
+  Addresses the version of ATS IV named as of March 10, 2024, which precedes arXiv v1 (2024-03-15),
+  not v2. Content as summarised in the research note of 2026-12-08; the report itself was not
+  readable in this session.

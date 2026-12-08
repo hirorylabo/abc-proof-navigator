@@ -1,0 +1,28 @@
+id: source/joshi-comments-lana-report-2026-07
+kind: other
+label: >-
+  Kirti Joshi, comments on the LANA project report of Kato et al. (dated 2026-07-30 according to
+  the research note of 2026-12-08)
+authors:
+  - Kirti Joshi
+locator:
+  url: https://sites.arizona.edu/kirti-joshi/files/2026/07/Comments-on-the-LANA-Project-Report-of-Kato-et-al.pdf
+tracks:
+  - track/joshi-ats
+  - track/iut
+origin: Research note of 2026-12-08 (joshi_ats.md, Q4), whose session read the PDF.
+retrieval:
+  status: unverified
+  note: >-
+    Not opened in this session; an HTTP HEAD request on 2026-12-08 returned a redirect (302). The
+    research note reports a 6-page response to the LANA preliminary report, in which the author
+    disputes the reading of distinct labels as the same object and states that his theory supplies
+    intrinsic labels.
+publication:
+  - value: unknown
+    as_of: "2026-12-08"
+    method: A document on the author's web page; not checked.
+    checked_by: Claude (Sonnet 5.5 / Opus 5.5), Navigator records session
+notes: >-
+  A response by an interested party to the LANA project report (track/iut). Its title, date and
+  content should be confirmed before it is cited for anything beyond its existence.

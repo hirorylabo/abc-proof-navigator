@@ -1,0 +1,12 @@
+id: dependency/joshi-ats4-uses-ats3-cor312
+from: claim/joshi-ats4-vojta-inequality
+to: claim/joshi-ats3-cor312
+kind: uses
+basis: claimed
+evidence:
+  - source/arxiv-2403.10430
+notes: >-
+  Section 1.5 of ATS IV v2 says the lower bound in Theorem 6.10.1 is given by a corollary of ATS III
+  (cited as [Joshi, 2024c]; the corollary's number is not rendered in the arXiv HTML), and section
+  7.2 derives Theorem 2.10.1 from Theorem 7.1.1, which rests on Theorem 6.10.1 in the author's
+  outline. The author's account of the chain, not checked.

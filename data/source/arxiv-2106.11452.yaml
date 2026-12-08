@@ -1,0 +1,32 @@
+id: source/arxiv-2106.11452
+kind: paper
+title: "Construction of Arithmetic Teichmuller Spaces I"
+authors:
+  - Kirti Joshi
+locator:
+  url: https://arxiv.org/abs/2106.11452v5
+  arxiv: "2106.11452"
+  version: v5
+dates:
+  published: "2021-06-21"
+  revised: "2026-11-27"
+tracks:
+  - track/joshi-ats
+origin: Research note of 2026-12-08 (joshi_ats.md, Q1); checked on 2026-12-08.
+retrieval:
+  status: verified
+  checked_on: "2026-12-08"
+  checked_by: Claude (Sonnet 5.5 / Opus 5.5), Navigator records session
+  note: arXiv API metadata of v5 (title, author, dates, comment, abstract). The full text was not opened.
+publication:
+  - value: preprint
+    as_of: "2026-12-08"
+    target_version: v5
+    method: The arXiv API lists no journal reference and no DOI.
+    checked_by: Claude (Sonnet 5.5 / Opus 5.5), Navigator records session
+    evidence:
+      - https://export.arxiv.org/api/query?id_list=2106.11452
+notes: >-
+  Foundations of the series. The v5 comment (2026-11-27) describes a 70-page revision with a
+  rewritten introduction, new tables and a new appendix (section 11) on the principle of
+  inter-universality. The abstract and comment make no abc claim.
