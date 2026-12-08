@@ -18,7 +18,8 @@ Read this before changing anything. Humans are welcome to follow it too.
   Do not start the next phase.
 - No push, pull request or issue to `lana-agents/*` or any other third-party repository. No
   fork, no change of repository visibility, no deployment, no external posting, no paid
-  service. Repositories stay private. These need the owner's explicit decision.
+  service: these need the owner's explicit decision. This repository has been public since
+  2026-12-08; the IUT research repository stays private until its own publication.
 - Changes go through a pull request to `main` of this repository. The owner decides the merge.
   Never force-push.
 - Never print or commit tokens, credentials, private URLs or raw chat logs.
@@ -56,10 +57,10 @@ python3 -m pip install -r requirements.txt   # jsonschema and PyYAML
 ./scripts/check.sh                            # validator, link check and its tests
 ```
 
-This repository uses SHA-256 object ids, so it needs Git 2.29 or later, and a SHA-1
-repository cannot be added to it as a submodule; refer to external code by commit id in a record
-instead. `scripts/validate.py` prints `OK` and exits 0 when every record and link is valid. The tests
-in `tests/` cover each rule of [RESEARCH_POLICY.md](RESEARCH_POLICY.md), section 5. There is no
+This repository uses SHA-256 object ids, so it needs Git 2.30 or later (GitHub's requirement
+for SHA-256 repositories), and a SHA-1 repository cannot be added to it as a submodule; refer
+to external code by commit id in a record instead. `scripts/validate.py` prints `OK` and exits 0
+when every record and link is valid. The tests in `tests/` cover each rule of [RESEARCH_POLICY.md](RESEARCH_POLICY.md), section 5. There is no
 Lean build in this repository yet; Lean audits start in Phase 7 and are stored as audit records.
 
 ## 6. Hand off
@@ -78,9 +79,9 @@ modules and running `.orchestra/validation.sh` after an upstream merge.
 
 For a Navigator update, inspect the research working tree with `git status`, select the full
 research commit, and review the delta from the previous pin. Use a separate clone for reading
-a different revision. The private research source uses `locator.repo` and `locator.commit`.
-Each formalization pins its own commit, file and declaration. Before changing a status,
-read the type and apply [the research policy](RESEARCH_POLICY.md).
+a different revision. The research source, private until its publication, uses `locator.repo`
+and `locator.commit`. Each formalization pins its own commit, file and declaration. Before
+changing a status, read the type and apply [the research policy](RESEARCH_POLICY.md).
 
 From the Navigator root, with the two repositories checked out side by side:
 
