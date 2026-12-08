@@ -2,6 +2,12 @@
 
 Read this before changing anything. Humans are welcome to follow it too.
 
+Working on one task in a short session? Read [RESEARCH_POLICY.md](RESEARCH_POLICY.md), sections 2
+to 5 below and the task record; the full reading list of section 1 and the hand-off of
+section 6 are for phase work. A task contribution changes the task and its records, not
+`HANDOFF.md` or `ROADMAP.md`. The steps and a starter prompt are in
+[the README](README.md#contribute-with-your-own-ai-agent).
+
 ## 1. Read first, in this order
 
 1. [HANDOFF.md](HANDOFF.md): the current state, the last verification and the next task.

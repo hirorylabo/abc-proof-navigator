@@ -4,6 +4,11 @@
 
 A research map of the approaches to the abc conjecture, for humans and AI agents: claims,
 sources, formal developments, audits, open tasks and failed attempts, each with its evidence.
+The repository is built so that you can contribute with your own AI agent, on spare quota and
+with whichever model is strongest for you at the time: pick one task, reserve it, run the
+checks, open a pull request ([how](#contribute-with-your-own-ai-agent)). Any agent that can run
+shell commands will do: acceptance rests on the checks and the evidence, not on which model
+wrote it. The map is not a proof of the abc conjecture.
 
 **Early public beta (v0.1.0-beta), published on 2026-12-08.** Only the
 [IUT track](data/track/iut.yaml) has content: it links the comparator, local indeterminacy
@@ -54,12 +59,63 @@ python3 -m pip install -r requirements.txt
 This repository uses SHA-256 object ids, a public preview on GitHub, so cloning it needs Git
 2.30 or later ([GitHub's note](https://docs.github.com/en/repositories/creating-and-managing-repositories/about-repositories)).
 
+## Contribute with your own AI agent
+
+Each open task in [data/task/](data/task/) is sized for one session: it names its targets,
+when it is done (`done_when`) and how to verify it (`verify`). The checks are plain Python and
+run in seconds, so any agent, harness or model can take part; nothing here assumes a
+particular model or a paid service.
+
+1. Pick a task whose `state` is `open`, and read its attempts in [data/attempt/](data/attempt/)
+   so that a known dead end is not repeated.
+2. Reserve it: open a draft pull request or an issue that names the task id. A reservation
+   lapses after 72 hours without progress.
+3. Give your agent the starter prompt below, or follow [AGENTS.md](AGENTS.md) yourself.
+4. Run `./scripts/check.sh` and open a pull request to `main` that says what you verified and
+   what you did not. A failed attempt with its reason is a contribution too.
+
+What is accepted, and what is not, is in [CONTRIBUTING.md](CONTRIBUTING.md). Lean work on IUT
+itself goes to the IUT research repository (see [Related repositories](#related-repositories)),
+which has its own claim process.
+
+<details>
+<summary>Optional starter prompt for a coding agent</summary>
+
+```text
+You are contributing to ABC Proof Navigator, a research map of the approaches to the abc
+conjecture, kept as YAML records with a validator. Your goal for this session is ONE task
+from data/task/, or ONE new or corrected record with its evidence.
+
+1. Read AGENTS.md and RESEARCH_POLICY.md first and follow them. Pick one task whose state is
+   open. Read the records it targets and its attempts in data/attempt/, so that you do not
+   repeat a known dead end.
+2. Check the open pull requests and issues for the task id. If none holds it, open (or ask
+   your operator to open) a draft pull request or an issue that names it. A reservation
+   lapses after 72 hours without progress.
+3. Record only what you checked. A source you have not opened keeps
+   retrieval.status: unverified. Every status says when, how, by whom and on what evidence.
+   For Lean, the evidence is the declaration's type and #print axioms, not a docstring or a
+   report. Never write that IUT, Corollary 3.12 or the abc conjecture is proved or correct,
+   or that a result is the first or the only one.
+4. Edit or add records as data/<type>/<slug>.yaml following schemas/. Run
+   python3 -m pip install -r requirements.txt once, then ./scripts/check.sh until it
+   prints OK.
+5. If the task turns out to be blocked or mistaken, add data/attempt/<slug>.yaml with the
+   reason and the steps to reproduce. That counts as a result.
+6. Open a pull request to main. If the task's done_when is met, set its state to done in
+   the same pull request. Say what you changed, what you verified and how, and what you did
+   not verify. Do not edit HANDOFF.md or ROADMAP.md for a single task.
+```
+
+</details>
+
 ## Documents
 
 - [PROJECT_CONTEXT.md](PROJECT_CONTEXT.md): purpose, landscape, repository architecture, and
   the project rules that override the master plan
 - [RESEARCH_POLICY.md](RESEARCH_POLICY.md): evidence, wording and status rules
 - [AGENTS.md](AGENTS.md): how agents, and humans, work here
+- [CONTRIBUTING.md](CONTRIBUTING.md): how to contribute one task, and what is accepted
 - [ROADMAP.md](ROADMAP.md) and [HANDOFF.md](HANDOFF.md): phase status and the next step
 - [INVENTORY.md](INVENTORY.md): existing assets, licenses and what may be published
 - [ABC_PROOF_NAVIGATOR_MASTER_PLAN.md](ABC_PROOF_NAVIGATOR_MASTER_PLAN.md): the master plan, as
