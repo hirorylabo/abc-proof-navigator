@@ -10,12 +10,13 @@ checks, open a pull request ([how](#contribute-with-your-own-ai-agent)). Any age
 shell commands will do: acceptance rests on the checks and the evidence, not on which model
 wrote it. The map is not a proof of the abc conjecture.
 
-**Early public beta (v0.1.0-beta), published on 2026-12-08.** Only the
-[IUT track](data/track/iut.yaml) has content: it links the comparator, local indeterminacy
-results and eight open problems to a pinned research revision. That revision belongs to the IUT
-research repository, which is not public yet (its publication is planned for 2026-12-11), so
-outside readers cannot open those references until then. The other seven tracks are stubs.
-There is no web portal yet; the data are YAML records and a validator. This beta is not the
+**Early public beta (v0.1.0-beta), published on 2026-12-08.** The
+[IUT track](data/track/iut.yaml) links the comparator, local indeterminacy results and eight open
+problems to a pinned revision of the IUT research repository
+[`hirorylabo/iut-proof-explorer`](https://github.com/hirorylabo/iut-proof-explorer), public since
+the same day. Six more tracks (Pasten / Shimura curves, transcendence theory, analytic number
+theory, Vojta, function field analogues, AI-assisted formal mathematics) have sourced seed records
+added on 2026-12-08; the Joshi track is still a stub. There is no web portal yet; the data are YAML records and a validator. This beta is not the
 v0.1.0 release of Phase 9 of the [roadmap](ROADMAP.md), whose completion criteria are not met.
 [Release notes](RELEASE_NOTES.md) · [Inheritance and verification](INVENTORY.md#7-phase-2-inheritance) ·
 [Roadmap](ROADMAP.md) · [Handoff](HANDOFF.md) · [日本語](README.ja.md)
@@ -124,10 +125,8 @@ from data/task/, or ONE new or corrected record with its evidence.
 ## Related repositories
 
 - [`hirorylabo/iut-proof-explorer`](https://github.com/hirorylabo/iut-proof-explorer): Lean
-  research on IUT, on top of `lana-agents/iut`. Not public yet: it is to be published as a new
-  independent repository, not a GitHub fork, on 2026-12-11 (planned). The research pin recorded
-  here is then replaced by the corresponding revision of that repository
-  ([HANDOFF.md](HANDOFF.md)).
+  research on IUT, on top of `lana-agents/iut`, public since 2026-12-08 as a new independent
+  repository, not a GitHub fork. Its records here pin `0677c951eeef9676a2c024e008b3bb264bf5451b`.
 - [`lana-agents/iut`](https://github.com/lana-agents/iut) (public, Apache-2.0 at the pinned
   base commit): referenced at pinned commits only.
 

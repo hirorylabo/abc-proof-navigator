@@ -9,7 +9,7 @@ summary:
     and Corollary 3.12, and the compatibility conditions between them.
   ja: 遠アーベル幾何学、Hodge theater、Θ-link、log-link、multiradiality、IUT III の Theorem 3.11 と Corollary 3.12、両者の間の互換性条件。
 data_status: seeded
-provenance: IUT Proof Explorer at 879a7365af262adb3b18d03a5b3dfe1528625d17, RESEARCH.md, OPEN_PROBLEMS.md
+provenance: IUT Proof Explorer at 0677c951eeef9676a2c024e008b3bb264bf5451b, RESEARCH.md, OPEN_PROBLEMS.md
   and the cited Lean files. See INVENTORY.md for upstream and licenses.
 key_claims:
 - claim/iut-cor312-variant

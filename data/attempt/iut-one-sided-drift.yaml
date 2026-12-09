@@ -10,7 +10,7 @@ failure_reason: The explicit numerical packages violate the proposed implication
 verification:
 - source/hirorylabo-iut-proof-explorer
 - formalization/iut-bounded-package
-reproduce: At 879a7365af262adb3b18d03a5b3dfe1528625d17, open Iut/WallEquiv/Unexplored.lean and inspect
+reproduce: At 0677c951eeef9676a2c024e008b3bb264bf5451b, open Iut/WallEquiv/Unexplored.lean and inspect
   NonDerivable.exists_package_rowWall_not_var; also ContainerAndWall.lean, NonDerivable.bounded_nonDerivability.
   Compare RESEARCH.md §5 item 4.
 notes: The date is the research checkpoint documenting the rejection. Navigator inspected the cited code;
