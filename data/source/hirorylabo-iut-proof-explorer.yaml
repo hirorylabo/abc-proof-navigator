@@ -17,8 +17,8 @@ retrieval:
     Cloned the private research branch at this commit. Inspected LICENSE, the Lake manifest,
     the declarations cited in the IUT index, OPEN_PROBLEMS.md, RESEARCH.md and prior-art/registry.tsv.
     The GitHub API reports fork=false. The upstream commit is an ancestor and LICENSE is byte-identical.
-    That inspection used commit 879a7365af262adb3b18d03a5b3dfe1528625d17 of the private history. On
-    2026-12-08 the repository was published as a new public repository whose history rewrites only the
+    That inspection used commit 879a7365af262adb3b18d03a5b3dfe1528625d17 of the private history. The
+    repository was then published as a new repository whose history rewrites only the
     commit metadata; the pinned commit has the same tree as 879a7365 (docs/history-map.tsv there).
 publication:
   - value: unknown

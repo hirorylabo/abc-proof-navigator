@@ -1,6 +1,6 @@
 # Release notes: v0.1.0-beta
 
-An early public beta of ABC Proof Navigator, published on 2026-12-08, the same day as the IUT
+An early public beta of ABC Proof Navigator, published on 2026-12-08, ahead of the IUT
 research repository. It is not the v0.1.0 release of Phase 9 of the
 [roadmap](ROADMAP.md); the completion criteria of that phase are not met.
 
@@ -35,7 +35,7 @@ python3 -m pip install -r requirements.txt
   records of its own, and has not run Lean or reproduced an axiom audit.
 - The IUT track's references pin `0677c951eeef9676a2c024e008b3bb264bf5451b` of the IUT research
   repository, [`hirorylabo/iut-proof-explorer`](https://github.com/hirorylabo/iut-proof-explorer),
-  public since 2026-12-08. At the release they pinned `879a7365af262adb3b18d03a5b3dfe1528625d17`
+  which is now public. At the release they pinned `879a7365af262adb3b18d03a5b3dfe1528625d17`
   of its private development history; the two commits have the same tree.
 - This repository uses SHA-256 object ids, a public preview on GitHub. Cloning it needs Git
   2.30 or later.

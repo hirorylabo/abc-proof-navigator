@@ -25,7 +25,7 @@ section 6 are for phase work. A task contribution changes the task and its recor
 - No push, pull request or issue to `lana-agents/*` or any other third-party repository. No
   fork, no change of repository visibility, no deployment, no external posting, no paid
   service: these need the owner's explicit decision. This repository and the IUT research
-  repository have been public since 2026-12-08.
+  repository are public.
 - Changes go through a pull request to `main` of this repository. The owner decides the merge.
   Never force-push.
 - Never print or commit tokens, credentials, private URLs or raw chat logs.

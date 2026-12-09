@@ -29,8 +29,8 @@ says otherwise. Phase 1 adopted these adjustments.
 
 | Master plan | Adopted |
 |---|---|
-| Section 2.1: a LANA research fork with upstream pull requests | No push, pull request or issue to `lana-agents` or any other third-party repository. No fork is created, because a fork of a public repository is public ([INVENTORY.md](INVENTORY.md), section 4); on 2026-12-07 the owner decided that no formal fork is made. IUT research is in `hirorylabo/iut-proof-explorer` (public since 2026-12-08), cross-referenced from here. Any change is the owner's decision. |
-| Section 0.4: repository creation, pushes, visibility changes, deployment and posting within the permissions available | On 2026-12-07 the owner decided to publish this repository and `iut-proof-explorer` as open source; both were published on 2026-12-08. Any other visibility change, deployment, external posting or paid service is the owner's decision. |
+| Section 2.1: a LANA research fork with upstream pull requests | No push, pull request or issue to `lana-agents` or any other third-party repository. No fork is created, because a fork of a public repository is public ([INVENTORY.md](INVENTORY.md), section 4); on 2026-12-07 the owner decided that no formal fork is made. IUT research is in `hirorylabo/iut-proof-explorer` (public), cross-referenced from here. Any change is the owner's decision. |
+| Section 0.4: repository creation, pushes, visibility changes, deployment and posting within the permissions available | On 2026-12-07 the owner decided to publish this repository and `iut-proof-explorer` as open source; this repository was published on 2026-12-08 and `iut-proof-explorer` after it. Any other visibility change, deployment, external posting or paid service is the owner's decision. |
 | Section 5.2: suggested layout `routes/<route>/`, `sources/`, `audits/`, `research-tasks/` | One record per file at `data/<type>/<slug>.yaml`. Tracks are tags, so a record that concerns several routes has a single home, and phases that run in parallel do not edit the same file. Directories are created when they get content. |
 | `.github/workflows/` | No workflow. `scripts/check.sh` runs the checks in a cloud session, as the owner decided for the research repository on 2026-12-02. |
 | Research priorities | Unchanged. The order of the IUT research in `iut-proof-explorer` (its `OPEN_PROBLEMS.md`; the owner deferred work on Problem 8(c) step 3 during OSS preparation) is not set by this repository. |
@@ -62,7 +62,7 @@ form) are listed beside it and are not assumed equivalent until compared.
 | Layer | Repository | Visibility | Role |
 |---|---|---|---|
 | Navigator | `hirorylabo/abc-proof-navigator` (this repository) | public since 2026-12-08 | Cross-route records, schemas, validation; later the web portal |
-| IUT research | `hirorylabo/iut-proof-explorer`, branch `main` | public since 2026-12-08, a new independent repository (not a GitHub fork) with the commit metadata of the private history rewritten | Lean research on top of `lana-agents/iut`; the source of the IUT track's formalization records |
+| IUT research | `hirorylabo/iut-proof-explorer`, branch `main` | public, a new independent repository (not a GitHub fork) with the commit metadata of the private history rewritten | Lean research on top of `lana-agents/iut`; the source of the IUT track's formalization records |
 | Upstream | `lana-agents/iut` | public, third party | Referenced at pinned commits only |
 | LANA fork (master plan section 2.1) | not created | would be public | Not made (the owner's decision, 2026-12-07) |
 

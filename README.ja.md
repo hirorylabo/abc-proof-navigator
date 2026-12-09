@@ -11,7 +11,7 @@ ABC 予想へのアプローチを、人間と AI エージェントのために
 
 **早い段階の公開ベータ（v0.1.0-beta、2026-12-08 公開）。** [IUT の索引](data/track/iut.yaml)では、
 比較器の条件付き含意、局所不定性の結果、8 件の未解決課題を、IUT の研究リポジトリ
-[`hirorylabo/iut-proof-explorer`](https://github.com/hirorylabo/iut-proof-explorer)（同じ日に公開）の
+[`hirorylabo/iut-proof-explorer`](https://github.com/hirorylabo/iut-proof-explorer)（公開済み）の
 固定コミットの宣言と出典にたどれます。ほかに 6 トラック（Pasten・志村曲線、超越数論、解析的数論、Vojta、
 関数体の類似、AI による形式数学）に、2026-12-08 に出典つきの初期レコードを足しました。Joshi のトラックは
 まだ雛形です。Web ポータルはまだありません（YAML レコードと検証スクリプトのみ）。
@@ -77,7 +77,7 @@ clone には Git 2.30 以上が必要です（[GitHub の説明](https://docs.gi
 ## 関連リポジトリ
 
 - [`hirorylabo/iut-proof-explorer`](https://github.com/hirorylabo/iut-proof-explorer): IUT の
-  Lean 研究。GitHub の fork ではない新しい独立のリポジトリとして 2026-12-08 に公開しました。
+  Lean 研究。GitHub の fork ではない新しい独立のリポジトリとして公開しています。
   ここに記録した研究の固定版は `0677c951eeef9676a2c024e008b3bb264bf5451b` です。
 
 ## ライセンス

@@ -6,7 +6,7 @@ Updated 2026-12-08 JST. On 2026-12-08 the owner had this repository recreated as
 repository with SHA-256 object ids and the same history up to
 `66aef951e6b2b2a4a8d6feb54cbdc713fb71cf28dbd9cc808df40f69a80eea1b` (pull requests #1 to #3
 were made in the earlier private repository), and moved its publication as `v0.1.0-beta`
-forward to that day; `iut-proof-explorer` was published on the same day. What remains is
+forward to that day; `iut-proof-explorer` was published after it. What remains is
 listed under [Release preparation](#release-preparation-for-v010-beta-branch-clauderelease-v010-beta).
 The repository was made public and `v0.1.0-beta` was released on 2026-12-08 at 13:45 JST. Records
 for tracks C to H were then added on a branch; see
@@ -136,10 +136,11 @@ track pull requests are merged.
 
 ## Pin switch to the public IUT repository (branch `claude/project-thread-7i138z`)
 
-Prepared 2026-12-08 for the publication of `hirorylabo/iut-proof-explorer` on the same day, as a
-new independent public repository whose history rewrites only the commit metadata of the private
-development history (author and committer addresses replaced by the GitHub noreply address;
-every commit keeps its tree; the map is `docs/history-map.tsv` in that repository).
+Prepared 2026-12-08 for the publication of `hirorylabo/iut-proof-explorer`, which the owner
+then moved to a later date, as a new independent public repository whose history rewrites only
+the commit metadata of the private development history (author and committer addresses replaced
+by the GitHub noreply address; every commit keeps its tree; the map is `docs/history-map.tsv` in
+that repository).
 
 - The research pin `879a7365af262adb3b18d03a5b3dfe1528625d17` becomes
   `0677c951eeef9676a2c024e008b3bb264bf5451b`, the same tree, in all 90 records of `data/` that
@@ -154,6 +155,11 @@ Verification: `python3 scripts/import_iut_registry.py <clone of the rewritten hi
 source records; `./scripts/check.sh` printed `OK: records: 8 track, 30 claim, 93 source, 6
 dependency, 16 formalization, 0 audit, 13 task, 5 attempt` and the 35 tests passed; `git diff
 --check` was clean. Merge only after the public repository serves that commit.
+
+Rechecked 2026-12-09 against the research repository's `main` at `80ab56c`: the pinned commit is
+still an ancestor of `main` with the same tree, `docs/history-map.tsv` still maps
+`879a7365` to it, and the changes since `0ed4b10` touch documents only. The statements that the
+research repository was published on 2026-12-08 were changed so that they hold for a later date.
 
 ## Next execution
 
