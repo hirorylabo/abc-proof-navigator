@@ -1,0 +1,51 @@
+id: claim/joshi-ats4-vojta-inequality
+kind: claim
+title:
+  en: "ATS IV v2, Theorem 2.10.1: Vojta's height inequality for curves over number fields, as claimed by the author"
+  ja: "ATS IV v2 の Theorem 2.10.1（数体上の曲線についての Vojta の高さ不等式、著者の主張）"
+statement:
+  text: >-
+    Theorem 2.10.1 (ATS IV v2): let (X, D)/L be a geometrically connected, smooth, projective curve
+    over a number field L with a reduced divisor D over L, and let d ≥ 1 be an integer. Then for
+    every ε > 0, Vojta's height inequality ht_{ω_X(D)} ≲ (1+ε)(log-diff_X + log-con_D) holds on
+    U(Q̄)^{≤d} = (X − D)(Q̄)^{≤d}. The theorem lists as consequences the strong abc conjecture (and
+    abc), the arithmetic Szpiro inequality for elliptic curves over number fields, and an effective
+    form of Mordell's conjecture for X/L. This record reports the author's statement; it does not
+    assert it.
+  hypotheses:
+    - X is a geometrically connected, smooth, projective curve over a number field L, and D ⊂ X is a reduced divisor over L.
+    - d ≥ 1 is an integer bounding the degree of the algebraic points considered.
+  quantifiers: "For every such (X, D)/L, every d ≥ 1 and every ε > 0, on U(Q̄)^{≤d}."
+  constants: >-
+    The symbol ≲ and the functions ht, log-diff and log-con are those of the source; the
+    dependence of the implied constant is not restated here.
+stated_in:
+  - source: source/arxiv-2403.10430
+    locator: v2 (2025-02-24), section 2.10, Theorem 2.10.1; derived in section 7.2 from Theorem 7.1.1
+abc_formulation: claim/abc-conjecture
+tracks:
+  - track/joshi-ats
+  - track/vojta
+status:
+  mathematical:
+    - value: proof-claimed
+      as_of: "2026-12-08"
+      target_version: arXiv:2403.10430v2 (2025-02-24)
+      method: >-
+        Read the statement and its lead-in in the arXiv HTML of v2. The lead-in says that an
+        assertion of IUT IV, together with the author's series, or with IUT I–III and the corrections
+        and changes suggested in the "Rosetta Stone" of ATS III, establishes the theorem. Recorded as the author's claim; the proof was
+        not checked.
+      checked_by: Claude (Sonnet 5.5 / Opus 5.5), Navigator records session
+      evidence:
+        - source/arxiv-2403.10430
+      limits: >-
+        The title block of the arXiv HTML of v2 reads "Preliminary version for comments" and section 1.1 says the work
+        is still in progress. A preprint with no journal publication found. The published 2024
+        objections (claim/joshi-ats4-abc-szpiro) concern the chain through Theorems 6.10.1 and 7.1.1
+        in the 2024 version; whether they bear on this theorem as stated in v2 was not assessed, so
+        no disputed status is entered here.
+notes: >-
+  Section 7.2 of v2 derives this theorem from Theorem 7.1.1. The outline in section 1.5 places
+  Theorem 6.10.1 before it and takes the lower bound of Theorem 6.10.1 from ATS III
+  (dependency/joshi-ats4-uses-ats3-cor312).

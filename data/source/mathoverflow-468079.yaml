@@ -1,0 +1,34 @@
+id: source/mathoverflow-468079
+kind: website
+title: "Comments on the MathOverflow question 'Is there a mistake in Mochizuki's proof of Theorem 1.10 in IUTT IV?' (468079)"
+authors:
+  - Peter Scholze
+locator:
+  url: https://mathoverflow.net/questions/468079
+dates:
+  published: "2024-03-31"
+tracks:
+  - track/joshi-ats
+  - track/iut
+origin: Research note of 2026-12-08 (joshi_ats.md, Q3, R4); checked on 2026-12-08.
+retrieval:
+  status: verified
+  checked_on: "2026-12-08"
+  checked_by: Claude (Sonnet 5.5 / Opus 5.5), Navigator records session
+  note: >-
+    Read through the StackExchange API (questions/468079/comments with body): comments 1215483 and
+    1215485 by the user shown as Peter Scholze, posted 2024-03-31 20:11 and 20:23 UTC (2024-04-01 in
+    Japan). The question was asked on 2024-03-31.
+publication:
+  - value: unpublished
+    as_of: "2026-12-08"
+    method: Comments on MathOverflow, not a paper.
+    checked_by: Claude (Sonnet 5.5 / Opus 5.5), Navigator records session
+    evidence:
+      - https://mathoverflow.net/questions/468079
+notes: >-
+  The comments say that Proposition 6.10.7 of ATS IV conflicts with the local inequality proved for
+  Theorem 9.11.1 of ATS III, that the error could lie in either, that Theorem 9.11.1 has a purely
+  local proof and so cannot have the same content as IUT III Corollary 3.12, and that the commenter
+  does not see a real error inside IUT IV itself. The comment ids identify the passages; the URL is
+  the question page.

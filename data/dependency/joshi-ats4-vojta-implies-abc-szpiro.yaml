@@ -1,0 +1,10 @@
+id: dependency/joshi-ats4-vojta-implies-abc-szpiro
+from: claim/joshi-ats4-vojta-inequality
+to: claim/joshi-ats4-abc-szpiro
+kind: implies
+basis: claimed
+evidence:
+  - source/arxiv-2403.10430
+notes: >-
+  Section 7.2 of ATS IV v2: from Theorem 7.1.1 the author obtains Theorem 2.10.1 and, in
+  particular, Theorem 7.2.1. The deduction is stated by the author; it was not checked here.

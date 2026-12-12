@@ -1,0 +1,9 @@
+id: dependency/scholze-mo-468079-criticizes-joshi-ats3
+from: source/mathoverflow-468079
+to: claim/joshi-ats3-cor312
+kind: criticizes
+evidence:
+  - source/mathoverflow-468079
+notes: >-
+  Comments of 2024-03-31 UTC: Theorem 9.11.1 has a purely local proof and so cannot have the same
+  content as IUT III Corollary 3.12. Addresses ATS III as of March 2024, not v4.

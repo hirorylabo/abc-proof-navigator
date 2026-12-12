@@ -1,0 +1,9 @@
+id: dependency/scholze-mo-467995-criticizes-joshi-ats3
+from: source/mathoverflow-467995
+to: claim/joshi-ats3-cor312
+kind: criticizes
+evidence:
+  - source/mathoverflow-467995
+notes: >-
+  Posted 2024-03-29 UTC. Says the proof of Theorem 9.11.1 is obtained by summing local
+  inequalities. Addresses ATS III as of March 2024 (v1 or v2), not v4.

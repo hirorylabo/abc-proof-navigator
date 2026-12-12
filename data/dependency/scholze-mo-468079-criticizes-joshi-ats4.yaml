@@ -1,0 +1,9 @@
+id: dependency/scholze-mo-468079-criticizes-joshi-ats4
+from: source/mathoverflow-468079
+to: claim/joshi-ats4-abc-szpiro
+kind: criticizes
+evidence:
+  - source/mathoverflow-468079
+notes: >-
+  Comments of 2024-03-31 UTC: Proposition 6.10.7 of ATS IV conflicts with the local inequality
+  proved for Theorem 9.11.1 of ATS III. Addresses ATS IV v1, not v2.

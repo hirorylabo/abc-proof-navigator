@@ -4,22 +4,49 @@ label: "Joshi formalization (candidate)"
 locator:
   url: https://github.com/sfingali/joshi-abc-formalization
   repo: sfingali/joshi-abc-formalization
+  commit: 645d91d561c8fd572af68d8e2be316e7cd5f4e4d
+dates:
+  published: "2026-07-31"
+  revised: "2026-08-21"
+license: none
 prior_art_note: >-
   Already a row of hirorylabo/iut-proof-explorer prior-art/registry.tsv (reuse: watch, topic OTHER,
   checked_sha 645d91d561c8fd572af68d8e2be316e7cd5f4e4d on 2026-12-04, license recorded as none,
-  toolchain v4.28.0). Recorded by an earlier session; not re-checked here.
+  toolchain v4.28.0). On 2026-12-08 the head of main was still that commit.
 tracks:
   - track/joshi-ats
   - track/ai-formalization
 origin: >-
-  ABC_PROOF_NAVIGATOR_MASTER_PLAN.md section 3.1, candidate list (to be verified).
+  ABC_PROOF_NAVIGATOR_MASTER_PLAN.md section 3.1, candidate list; checked on 2026-12-08.
 retrieval:
-  status: unverified
+  status: verified
+  checked_on: "2026-12-08"
+  checked_by: Claude (Sonnet 5.5 / Opus 5.5), Navigator records session
+  note: >-
+    GitHub API: repository metadata (created 2026-07-31, last push 2026-08-21, no license detected),
+    the two commits on main (f311891 of 2026-07-31 and 645d91d of 2026-08-21) and the README at
+    645d91d. The Lean files were not read or built.
 publication:
   - value: unknown
     as_of: "2026-12-06"
+    until: "2026-12-07"
     method: Not checked in Phase 1.
     checked_by: Claude, Phase 1 session
+  - value: unpublished
+    as_of: "2026-12-08"
+    method: A GitHub repository with an accompanying note in the repository; no publication found.
+    checked_by: Claude (Sonnet 5.5 / Opus 5.5), Navigator records session
+    evidence:
+      - https://github.com/sfingali/joshi-abc-formalization
+notes: >-
+  Self-report (README, status of 2026-07-31): three Lean files on ATS II, II(1/2) and III/IV; the
+  file on the ATS III/IV bounds extracts statements and keeps one intentional sorry for the main
+  bound, so the main bound is not proved there. The README lists the local-summing objection and the
+  analytic proofs of the main statements as open, and records the retraction of an earlier reading
+  of the LANA report. Its statement that the labels Scholze criticised (Proposition 6.10.7, Theorem
+  6.10.1, Theorem 9.11.1) are absent from the current versions does not match the arXiv HTML read
+  on 2026-12-08, where Theorem 9.11.1 and Corollary 9.11.1.1 are present in III v4 and Theorem
+  6.10.1 in IV v2, and only Proposition 6.10.7 was not found. Not built, not audited.
 registry:
   source: source/hirorylabo-iut-proof-explorer
   commit: e6f465051011b4cd93c0094abeaf7fa24314cc9c

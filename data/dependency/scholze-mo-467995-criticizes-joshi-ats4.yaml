@@ -1,0 +1,9 @@
+id: dependency/scholze-mo-467995-criticizes-joshi-ats4
+from: source/mathoverflow-467995
+to: claim/joshi-ats4-abc-szpiro
+kind: criticizes
+evidence:
+  - source/mathoverflow-467995
+notes: >-
+  Posted 2024-03-29 UTC, edited 2024-04-01 UTC. Objects to Theorem 6.10.1 and Proposition 6.10.7
+  of ATS IV v1 and to the strategy of summing local inequalities. Not carried over to v2.

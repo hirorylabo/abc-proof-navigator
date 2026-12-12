@@ -1,0 +1,10 @@
+id: dependency/mochizuki-2024-03-criticizes-joshi-ats3
+from: source/mochizuki-report-joshi-2024-03
+to: claim/joshi-ats3-cor312
+kind: criticizes
+evidence:
+  - source/mochizuki-report-joshi-2024-03
+notes: >-
+  Addresses the version of ATS III named as of January 25, 2024 (probably arXiv v1), not v4. Content
+  as summarised in the research note of 2026-12-08; the report itself was not readable in this
+  session (see the source record).

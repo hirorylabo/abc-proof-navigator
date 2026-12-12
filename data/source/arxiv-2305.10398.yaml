@@ -1,0 +1,35 @@
+id: source/arxiv-2305.10398
+kind: paper
+title: "Construction of Arithmetic Teichmuller Spaces I½: Deformations of Number Fields"
+authors:
+  - Kirti Joshi
+locator:
+  url: https://arxiv.org/abs/2305.10398v13
+  arxiv: "2305.10398"
+  version: v13
+dates:
+  published: "2023-05-17"
+  revised: "2026-11-27"
+tracks:
+  - track/joshi-ats
+origin: Research note of 2026-12-08 (joshi_ats.md, Q1); checked on 2026-12-08.
+retrieval:
+  status: verified
+  checked_on: "2026-12-08"
+  checked_by: Claude (Sonnet 5.5 / Opus 5.5), Navigator records session
+  note: >-
+    arXiv API metadata of v13 (title written as I$\frac{1}{2}$, author, dates, comment, abstract).
+    The full text was not opened.
+publication:
+  - value: preprint
+    as_of: "2026-12-08"
+    target_version: v13
+    method: The arXiv API lists no journal reference and no DOI.
+    checked_by: Claude (Sonnet 5.5 / Opus 5.5), Navigator records session
+    evidence:
+      - https://export.arxiv.org/api/query?id_list=2305.10398
+notes: >-
+  The v13 comment (2026-11-27) says the paper is now numbered I(1/2) in the series; earlier
+  documents, including ATS III v4, ATS IV v2 and the 2024 objections, cite it as II(1/2). The same
+  comment says that Appendix 10, on the geometric Szpiro inequality, was removed and will be
+  released as a separate publication.
