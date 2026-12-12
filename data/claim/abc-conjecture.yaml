@@ -27,9 +27,8 @@ formulations:
       locator: FormalConjectures/Wikipedia/ABC.lean, theorem ABC.abc
     comparison: >-
       Not compared here. The quantifiers differ in form (a finite exceptional set and a strict
-      inequality, against a constant C_ε). The relation between the two forms is recorded with
-      evidence in Phase 7. The text above was read from the verbatim copy in
-      hirorylabo/iut-proof-explorer@879a7365 Comparator/Challenge.lean, not from formal-conjectures
+      inequality, against a constant C_ε). A comparison of the two forms is planned for Phase 7. The text above was read from the verbatim copy in
+      hirorylabo/iut-proof-explorer@e6f46505 Comparator/Challenge.lean, not from formal-conjectures
       itself.
 status:
   mathematical:

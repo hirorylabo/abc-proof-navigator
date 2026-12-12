@@ -16,11 +16,13 @@ nothing here assumes a particular model, harness or paid service. The quick rout
 
 ## How
 
-1. Find what exists first ([AGENTS.md](AGENTS.md), section 3).
+1. [Prepare the Python environment](README.md#check-the-data). Find what exists first ([AGENTS.md](AGENTS.md), section 3).
 2. Reserve a task: open a draft pull request or an issue that names the task id. A reservation
    lapses after 72 hours without progress.
 3. Follow [AGENTS.md](AGENTS.md), sections 2 to 5, and the [research policy](RESEARCH_POLICY.md).
 4. Run `./scripts/check.sh` until the validator prints `OK` and the tests pass.
+   If you update the IUT snapshot, run the [offline source check](IUT.md#compare-two-checkouts)
+   and explain the status of any newly indexed declaration.
 5. Open a pull request to `main`: what changed, what you verified and how, and what you did not
    verify. If you used an AI agent, say so; it does not change the review.
 

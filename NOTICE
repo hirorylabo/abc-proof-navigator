@@ -1,0 +1,15 @@
+ABC Proof Navigator
+Copyright 2026 ABC Proof Navigator contributors
+
+Code, schemas and tests are distributed under Apache-2.0 (LICENSE).
+The research records and documents are distributed under CC BY 4.0 (LICENSE-DATA).
+When reusing those records, credit ABC Proof Navigator contributors, identify the
+version, link to https://github.com/hirorylabo/abc-proof-navigator and the license,
+and indicate changes.
+
+IUT source metadata is adapted from IUT Proof Explorer (Apache-2.0),
+https://github.com/hirorylabo/iut-proof-explorer at e6f465051011b4cd93c0094abeaf7fa24314cc9c.
+Navigator maps the prior-art registry into YAML records and adds separate retrieval
+and evidence fields. The upstream LANA Project and the authors of indexed works
+retain their respective rights. No third-party Lean implementation or full-text
+paper is distributed as part of the index. See INVENTORY.md for provenance.

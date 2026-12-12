@@ -22,4 +22,4 @@ status:
     evidence:
     - source/hirorylabo-iut-proof-explorer
     limits: The declaration uses the upstream quotient and log-shell models. It is a membership statement.
-      ℚ_p-linearity and transport to Factor remain separate steps.
+      Linearity requires a further argument. Factor transport remains open.

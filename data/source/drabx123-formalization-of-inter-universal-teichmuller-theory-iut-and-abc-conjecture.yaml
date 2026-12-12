@@ -14,7 +14,7 @@ publication:
   checked_by: IUT registry importer
 registry:
   source: source/hirorylabo-iut-proof-explorer
-  commit: 879a7365af262adb3b18d03a5b3dfe1528625d17
+  commit: e6f465051011b4cd93c0094abeaf7fa24314cc9c
   path: prior-art/registry.tsv
   line: 19
   branch: master

@@ -1,0 +1,24 @@
+id: formalization/iut-ism-gap
+claim: claim/iut-ism-gap
+repo: source/hirorylabo-iut-proof-explorer
+commit: e6f465051011b4cd93c0094abeaf7fa24314cc9c
+language: lean4
+toolchain: leanprover/lean4:v4.32.0
+library_pins:
+  mathlib: 81a5d257c8e410db227a6665ed08f64fea08e997
+files:
+- Iut/WallEquiv/IsmStatements.lean
+declarations:
+- Iut.WallEquiv.IsmStatements.GapIsmStatement
+correspondence: model-choice
+status:
+  formalization:
+  - value: statement-formalized
+    as_of: '2026-12-12'
+    method: Read the declaration in the pinned Lean source. No Navigator audit or independent reproduction
+      is asserted.
+    checked_by: Codex, Navigator release preparation
+    evidence:
+    - source/hirorylabo-iut-proof-explorer
+notes: This Prop definition uses tensor products of factor automorphisms induced by Ism. It states an
+  open target. The record for the open-stable family concerns a different gap.

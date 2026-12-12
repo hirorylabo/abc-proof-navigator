@@ -1,63 +1,42 @@
 # ABC Proof Navigator
 
-> **One conjecture. Many paths.**
+[日本語](README.ja.md) · [Research records](data/) · [Open tasks](data/task/) · [Contribute with an AI agent](#contribute-with-your-own-ai-agent) · [Release notes](RELEASE_NOTES.md)
 
-A research map of the approaches to the abc conjecture, for humans and AI agents: claims,
-sources, formal developments, audits, open tasks and failed attempts, each with its evidence.
-The repository is built so that you can contribute with your own AI agent, on spare quota and
-with whichever model is strongest for you at the time: pick one task, reserve it, run the
-checks, open a pull request ([how](#contribute-with-your-own-ai-agent)). Any agent that can run
-shell commands will do: acceptance rests on the checks and the evidence, not on which model
-wrote it. The map is not a proof of the abc conjecture.
+**One conjecture. Many paths.** Follow a claim about the abc conjecture to its source, the hypotheses it uses, the Lean statement if one exists, and the work still open. Each record links to the evidence behind its status.
 
-**Early public beta (v0.1.0-beta), published on 2026-12-08.** Only the
-[IUT track](data/track/iut.yaml) has content: it links the comparator, local indeterminacy
-results and eight open problems to a pinned research revision. That revision belongs to the IUT
-research repository, which is not public yet (its publication is planned for 2026-12-11), so
-outside readers cannot open those references until then. The other seven tracks are stubs.
-There is no web portal yet; the data are YAML records and a validator. This beta is not the
-v0.1.0 release of Phase 9 of the [roadmap](ROADMAP.md), whose completion criteria are not met.
-[Release notes](RELEASE_NOTES.md) · [Inheritance and verification](INVENTORY.md#7-phase-2-inheritance) ·
-[Roadmap](ROADMAP.md) · [Handoff](HANDOFF.md) · [日本語](README.ja.md)
+Start with the [constant-bound formulation](data/claim/abc-conjecture.yaml) and the [finite-exceptional-set formulation](data/claim/abc-finiteness.yaml). The index keeps them separate. In the IUT track, [the conditional implication](data/dependency/iut-variant-implies-abc-finiteness.yaml) assumes a variant of Corollary 3.12 and leads to the finiteness formulation. The premise remains open. This project makes no claim to have settled abc or verified IUT.
 
-## What it is
+## Explore the eight tracks
 
-- A machine-readable index of the abc landscape: YAML records in [data/](data/), one per file,
-  with JSON Schemas in [schemas/](schemas/) and a validator that also enforces the evidence
-  rules of the [research policy](RESEARCH_POLICY.md). Documents, a web portal and task lists
-  for agents are to be generated from these records (Phases 5 and 6).
-- Neutral between routes. It does not assume that IUT, or any other route, is correct or
-  incorrect, and it records claims, disputes, failures and corrections alike.
-- Independent. It is inspired by the open formalization work of the LANA project, and is not
-  affiliated with or endorsed by LANA or by any author whose work it records.
+**December 12 beta snapshot.** Seven tracks contain research records. Track B has a scope description pending review. H covers tools and verification across the mathematical tracks.
 
-It is not a proof, an assessment of researchers, or a copy of other projects' code: external
-works are linked at pinned revisions.
+| Track | Read a record | Investigate |
+|---|---|---|
+| [A · IUT / LANA](data/track/iut.yaml) | [Two log-volume gaps](IUT.md) | [Transport the local action to each factor](data/task/iut-p8.yaml) |
+| [B · Joshi / Arithmetic Teichmüller Spaces](data/track/joshi-ats.yaml) | Scope only | [Review in progress](https://github.com/hirorylabo/abc-proof-navigator/pull/2) |
+| [C · Pasten / Shimura curves](data/track/pasten.yaml) | [Bounds under extra conditions](data/claim/pasten-invent-subexp-abc.yaml) | [Check effectivity in the preprint](data/task/pasten-p1.yaml) |
+| [D · Transcendence theory](data/track/transcendence.yaml) | [Stewart–Yu bound](data/claim/stewart-yu-2001.yaml) | [Inspect Zhang's Lean formalization](data/task/zhang-subexp-audit.yaml) |
+| [E · Analytic number theory](data/track/analytic.yaml) | [Counting exceptional triples](data/claim/bclt-exceptional-set.yaml) | [Locate the version checked in Lean](data/task/bclt-lean-check.yaml) |
+| [F · Diophantine geometry](data/track/vojta.yaml) | [Vojta's conjecture](data/claim/vojta-truncated-conjecture.yaml) | [Trace the deduction on the projective line](data/task/vojta-p1.yaml) |
+| [G · Function field analogues](data/track/function-field.yaml) | [Mason–Stothers for polynomials](data/claim/mason-stothers.yaml) | [Inspect Mathlib's Polynomial.abc](data/task/mathlib-polynomial-abc-audit.yaml) |
+| [H · AI-assisted formal mathematics](data/track/ai-formalization.yaml) | [Formal statements](data/formalization/) | [Review a past attempt before starting](data/attempt/) |
 
-A source record stays `unverified` until someone opens the source and records who checked it,
-when and how (`retrieval`). Most source records are still `unverified`, including nearly all of
-those imported from the IUT prior-art registry, which keep that registry's own review notes.
-Check the source itself before relying on a record.
+There are **32 claims, 94 sources, 6 dependencies, 19 formalization records, 13 open tasks and 5 recorded attempts**. Of the sources, 77 await direct verification. A registry entry preserves another project's review history. Navigator records its own retrieval separately.
 
-## Layout
+All formalizations are indexed at `statement-formalized`. That label covers both theorem statements and open propositions. Navigator has **zero independent audit records**. Read the [evidence policy](RESEARCH_POLICY.md) before interpreting a status. This independent project has no affiliation with LANA or the authors it indexes.
 
-| Path | Contents |
-|---|---|
-| `data/<type>/<slug>.yaml` | Records: `track`, `claim`, `source`, `dependency`, `formalization`, `audit`, `task`, `attempt` |
-| `schemas/` | JSON Schema (draft 2020-12) for each record type, with shared definitions |
-| `scripts/validate.py` | Layout, YAML, schema, references, policy rules and Markdown links |
-| `scripts/check.sh` | The validator and its tests |
-| `tests/` | Tests of each rule, on an invented fixture |
+## Check the data
 
-## Quick start
+The [YAML records](data/) and [schemas](schemas/) work locally. No Lean installation or hosted portal is required. From the source directory, run the following with Python 3.13 and a POSIX shell.
 
 ```sh
+python3 -m venv .venv
+. .venv/bin/activate
 python3 -m pip install -r requirements.txt
 ./scripts/check.sh
 ```
 
-This repository uses SHA-256 object ids, a public preview on GitHub, so cloning it needs Git
-2.30 or later ([GitHub's note](https://docs.github.com/en/repositories/creating-and-managing-repositories/about-repositories)).
+This checks the records, evidence rules, local links and tests. External sources require separate review. For the optional offline comparison with the pinned [IUT Proof Explorer snapshot](https://github.com/hirorylabo/iut-proof-explorer/tree/e6f465051011b4cd93c0094abeaf7fa24314cc9c), see [the IUT guide](IUT.md#compare-two-checkouts). Navigator uses SHA-256 Git objects. Use Git 2.30 or later to clone it, or unpack the source archive.
 
 ## Contribute with your own AI agent
 
@@ -123,13 +102,7 @@ from data/task/, or ONE new or corrected record with its evidence.
 
 ## Related repositories
 
-- [`hirorylabo/iut-proof-explorer`](https://github.com/hirorylabo/iut-proof-explorer): Lean
-  research on IUT, on top of `lana-agents/iut`. Not public yet: it is to be published as a new
-  independent repository, not a GitHub fork, on 2026-12-11 (planned). The research pin recorded
-  here is then replaced by the corresponding revision of that repository
-  ([HANDOFF.md](HANDOFF.md)).
-- [`lana-agents/iut`](https://github.com/lana-agents/iut) (public, Apache-2.0 at the pinned
-  base commit): referenced at pinned commits only.
+[The IUT guide](IUT.md) links to the companion Lean repository and its [LANA baseline](https://github.com/lana-agents/iut/tree/b4a9966ffe09b5019b57e05b2497972b22799e4a). The [Navigator inventory](INVENTORY.md) records provenance.
 
 ## License
 
@@ -138,6 +111,5 @@ from data/task/, or ONE new or corrected record with its evidence.
 | Code: `scripts/`, `schemas/`, `tests/`, `requirements.txt` and similar | [Apache-2.0](LICENSE) |
 | Data: `data/`, and documents: `*.md` | [CC BY 4.0](LICENSE-DATA) |
 
-Third-party works (papers, repositories, Lean code) are linked at pinned revisions and are not
-copied; they stay under their own licenses. To cite this project, see
+Third-party works retain their own licenses. See [attribution](NOTICE). To cite this project, see
 [CITATION.cff](CITATION.cff).

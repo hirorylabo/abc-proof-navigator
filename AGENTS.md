@@ -25,7 +25,7 @@ section 6 are for phase work. A task contribution changes the task and its recor
 - No push, pull request or issue to `lana-agents/*` or any other third-party repository. No
   fork, no change of repository visibility, no deployment, no external posting, no paid
   service: these need the owner's explicit decision. This repository has been public since
-  2026-12-08; the IUT research repository stays private until its own publication.
+  2026-12-08; the IUT snapshot has its own publication and access checks.
 - Changes go through a pull request to `main` of this repository. The owner decides the merge.
   Never force-push.
 - Never print or commit tokens, credentials, private URLs or raw chat logs.
@@ -59,6 +59,8 @@ section 6 are for phase work. A task contribution changes the task and its recor
 ## 5. Verify
 
 ```sh
+python3 -m venv .venv
+. .venv/bin/activate
 python3 -m pip install -r requirements.txt   # jsonschema and PyYAML
 ./scripts/check.sh                            # validator, link check and its tests
 ```
@@ -78,25 +80,30 @@ their results, what you did not verify, and the next bounded task. Do not write 
 
 ## 7. Updating the IUT index
 
-Open a Navigator PR against `main`. Changes to IUT declarations and the canonical prior-art
-registry belong in a research PR against `cursor/iut-unexplored-paths-1a7c` of
-`hirorylabo/iut-proof-explorer`. Its `ROADMAP.md` §3 calls for preserving the WallEquiv
-modules and running `.orchestra/validation.sh` after an upstream merge.
+Propose Navigator changes against `main`. Follow the contribution guide of IUT Proof
+Explorer for changes to the Lean sources and canonical registry. Use a local Git checkout,
+including one cloned from a source bundle. GitHub release tags are separate from the full
+commit IDs stored in the data.
 
-For a Navigator update, inspect the research working tree with `git status`, select the full
-research commit, and review the delta from the previous pin. Use a separate clone for reading
-a different revision. The research source, private until its publication, uses `locator.repo`
-and `locator.commit`. Each formalization pins its own commit, file and declaration. Before
-changing a status, read the type and apply [the research policy](RESEARCH_POLICY.md).
+Check the source revision, working tree and changes from the last indexed version. The
+December 12 distribution has two commits. Its tree differs from the December 6 source.
+Inspect new declarations and their hypotheses, keep the open targets separate, and review
+the [research policy](RESEARCH_POLICY.md) before changing a status. Set the snapshot in
+the source locator, formalizations, track, attempt instructions and guide links together.
 
-From the Navigator root, with the two repositories checked out side by side:
+After the [Python setup](README.md#check-the-data), run from the Navigator root with the
+repositories checked out side by side.
 
 ```sh
-revision=879a7365af262adb3b18d03a5b3dfe1528625d17
+revision=e6f465051011b4cd93c0094abeaf7fa24314cc9c
 python3 scripts/import_iut_registry.py ../iut-proof-explorer "$revision"
 python3 scripts/import_iut_registry.py ../iut-proof-explorer "$revision" --check
+python3 scripts/check_iut_snapshot.py ../iut-proof-explorer
 ./scripts/check.sh
 ```
+
+The [source check](IUT.md#compare-two-checkouts) reads the revision in the source record.
+It checks declaration spellings. For full names and types use Lean in the companion checkout.
 
 The importer reads the committed TSV and matches existing sources by GitHub repository
 coordinate. The `registry` field contains the recorded external revision, license, reuse

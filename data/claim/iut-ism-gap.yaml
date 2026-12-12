@@ -1,0 +1,26 @@
+id: claim/iut-ism-gap
+kind: conjecture
+title:
+  en: The gap for the image of Ism vanishes
+  ja: Ism の像で計算した差がゼロになるという未解決の命題
+statement:
+  text: gapWith D (ismAutFamily D.Kt) = 0.
+  hypotheses: []
+  quantifiers: 'For every D : Iut.InitialThetaData.{0}.'
+stated_in:
+- source: source/hirorylabo-iut-proof-explorer
+  locator: Iut/WallEquiv/IsmStatements.lean — Iut.WallEquiv.IsmStatements.GapIsmStatement.
+- source: source/hirorylabo-iut-proof-explorer
+  locator: OPEN_PROBLEMS.md, Problem 8(c).
+tracks:
+- track/iut
+status:
+  mathematical:
+  - value: conjecture
+    as_of: '2026-12-12'
+    checked_by: Codex, Navigator release preparation
+    method: Read the exact Lean declaration and its parameters in the pinned distribution.
+    evidence:
+    - source/hirorylabo-iut-proof-explorer
+    limits: Open target for the induced family. The zero-gap theorem for the open-stable family uses
+      a different family.

@@ -9,26 +9,24 @@ every phase.
 | Phase | Goal | Depends on | Status | Basis |
 |---|---|---|---|---|
 | 1 | Foundation | none | done | PR #1 (earlier private repository) merged at `4ded0031` |
-| 2 | LANA integration and asset migration | 1 | partial | Index, importer, source checks and handoff complete. No formal LANA fork will be made (owner, 2026-12-07); the master-plan criterion is settled that way, and the phase stays `partial` until the owner confirms it as met. |
-| 3 | Core research tracks A to D | 1, 2 | in-progress | A was indexed in Phase 2. C and D were seeded on 2026-12-08 (branch `claude/tracks-cdg-recent`); B is in a separate pull request that the owner reads before it is merged. Not `done`: the records await review and merge, and the criteria have not been checked as a whole. |
-| 4 | Expand the landscape, E to H | 1 | in-progress | E to H were seeded on 2026-12-08 (branch `claude/tracks-cdg-recent`). Not `done`: the eight-track comparison is still to do, and the records await review and merge. |
-| 5 | Interactive web MVP | 3, 4 | pending | Hosting is not decided. Once the repository is public, free GitHub Pages is available ([INVENTORY.md](INVENTORY.md), section 6) |
+| 2 | LANA integration and asset migration | 1 | partial | Index refreshed for IUT `e6f4650` on 2026-12-12. [Cross-check](IUT.md#compare-two-checkouts) added. No formal LANA fork will be made (owner, 2026-12-07); the master-plan criterion is settled that way, and the phase stays `partial` until the owner confirms it as met. |
+| 3 | Core research tracks A to D | 1, 2 | in-progress | A is indexed. C and D merged in #3. B awaits owner review in [#2](https://github.com/hirorylabo/abc-proof-navigator/pull/2). |
+| 4 | Expand the landscape, E to H | 1 | in-progress | E to H merged in #3. The eight-track comparison remains open. |
+| 5 | Interactive web MVP | 3, 4 | pending | Hosting is undecided ([INVENTORY.md](INVENTORY.md), section 6) |
 | 6 | Advanced navigation | 5 | pending | |
 | 7 | Lean verification infrastructure | 2, 3 | pending | |
 | 8 | Cross-approach audit | 7 | pending | |
 | 9 | OSS release v0.1 (the formal v0.1.0) | 6, 8 | pending | Not satisfied by `v0.1.0-beta` below. License is decided (2026-12-07). |
 
-## v0.1.0-beta: early public release (not Phase 9)
+## Beta snapshots
 
-On 2026-12-07 the owner decided to publish this repository and `iut-proof-explorer` as open
-source, announced as `v0.1.0-beta`. On 2026-12-08 the owner moved the publication of this
-repository forward to that day, ahead of `iut-proof-explorer` (then planned for 2026-12-11), and it was
-published at 13:45 JST (tag `v0.1.0-beta`, pre-release). It is an
-early public beta of what exists after Phase 2: one IUT track with content, seven stub tracks,
-no web portal, no Navigator audit records. It is separate from Phase 9 (the formal v0.1.0), whose completion
-criteria are not met, and it does not change the status of any phase. What remains is listed in
-[HANDOFF.md](HANDOFF.md); the contents and limits are in
-[RELEASE_NOTES.md](RELEASE_NOTES.md).
+- The [December 8 public beta](https://github.com/hirorylabo/abc-proof-navigator/releases/tag/v0.1.0-beta)
+  had IUT data and seven stubs. [PR #3](https://github.com/hirorylabo/abc-proof-navigator/pull/3)
+  then added records for C–H. PR #5 added instructions for contributors.
+- The December 12 companion candidate `v0.1.0-beta.2` refreshes the Phase 2 IUT index.
+  The [handoff](HANDOFF.md) records verification and the remaining release steps.
+  No phase was advanced by this maintenance work. The web portal and independent audit
+  infrastructure remain on the roadmap.
 
 ## Phase 1: Foundation
 
@@ -62,26 +60,15 @@ formal-conjectures formulation beside it, and ten source records that are all un
 
 ## Phases 3 and 4 — in progress
 
-Completion criteria of master plan sections 9 and 10, as of 2026-12-08. None is checked yet, because
-the records are on branches that the owner has not merged.
+Current scope as of December 12. See master plan sections 9 and 10.
 
-- [ ] The records of the eight tracks conform to the common schemas. On the branch
-  `claude/tracks-cdg-recent`, tracks A and C to H pass the validator; B is in its own pull request.
-- [ ] Key claims, sources, statuses and tasks are recorded with evidence. Each seeded track has at
-  least one claim and one open task.
-- [ ] Unverified links, claims and gaps are not hidden. Sources that were not opened keep
-  `retrieval.status: unverified`, and the `limits` of each status say what was not checked.
-- [ ] The eight tracks can be compared, or the comparison is a stated task after merge. It is a
-  stated task in [HANDOFF.md](HANDOFF.md).
-- [ ] Data validation and reference checks pass. They pass on the branch.
-- [ ] Commit, HANDOFF and ROADMAP are updated. Done on the branch; the phases are reassessed after
-  the merge.
+- [x] A and C–H include sources, claims and tasks. H links to shared records.
+- [x] Record validation and local reference checks pass for the indexed tracks.
+- [ ] Review track B separately and check all eight against the completion criteria.
+- [ ] Complete the cross-track comparison, with unverified sources and gaps clearly labelled.
 
-## Decisions awaiting the owner
+## Decisions
 
-Decided on 2026-12-07: the license (Apache-2.0 for code, CC BY 4.0 for data and documents),
-the publication of both repositories as `v0.1.0-beta` (this repository on 2026-12-08,
-`iut-proof-explorer` then planned for 2026-12-11), the form of the
-`iut-proof-explorer` publication (a new independent repository with noreply commit metadata),
-and no formal LANA fork. Still open: upstream contributions and the web hosting
-([INVENTORY.md](INVENTORY.md), section 6). Neither blocks the beta.
+Code uses Apache-2.0 and data and documents use CC BY 4.0. IUT Proof Explorer is an
+independent repository. The December 7 decision against a formal LANA fork stands.
+Hosting and upstream contributions remain undecided. Neither blocks the beta.

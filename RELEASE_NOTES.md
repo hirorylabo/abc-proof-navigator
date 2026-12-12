@@ -1,54 +1,28 @@
-# Release notes: v0.1.0-beta
+# ABC Proof Navigator release notes
 
-An early public beta of ABC Proof Navigator, published on 2026-12-08, ahead of the IUT research
-repository (planned for 2026-12-11). It is not the v0.1.0 release of Phase 9 of the
-[roadmap](ROADMAP.md); the completion criteria of that phase are not met.
+## v0.1.0-beta.2 · December 12 source snapshot
 
-## What is in it
+[English](README.md) · [日本語](README.ja.md) · [Explore the IUT example](IUT.md)
 
-- Schemas for eight record types (`track`, `claim`, `source`, `dependency`, `formalization`,
-  `audit`, `task`, `attempt`) in [schemas/](schemas/), and a validator, `scripts/validate.py`,
-  that checks layout, YAML, schemas, references, Markdown links and the evidence rules of the
-  [research policy](RESEARCH_POLICY.md).
-- Records in [data/](data/): eight tracks, of which only the [IUT track](data/track/iut.yaml)
-  has content; 14 formalization records, 8 tasks and 5 attempts for it; and source records
-  imported from the IUT prior-art registry (67 rows), with each row's recorded revision,
-  license and reuse decision.
-- An importer, `scripts/import_iut_registry.py`, that replays that registry and checks it
-  against the data (`--check`).
-- Working rules for agents and humans: [AGENTS.md](AGENTS.md).
+This candidate pairs the updated research map with the [IUT Proof Explorer distribution](https://github.com/hirorylabo/iut-proof-explorer/tree/e6f465051011b4cd93c0094abeaf7fa24314cc9c). The December 12 date identifies the source snapshot. Publication is a separate step.
 
-## How to verify
+- Browse eight tracks from either README. A and C–H have records. The Joshi / Arithmetic Teichmüller Spaces track still has a scope description pending review.
+- Compare the two gap theorems with the open target for the image of `Ism`. The map now distinguishes the step 3 linearity theorem from the step 4 transport question and the open gap statement.
+- Follow 17 IUT formalization records and 5 historical attempts to the standalone distribution. The IUT prior-art registry contributes 68 rows. Its source revisions, license annotations and reuse decisions are preserved.
+- Use the [offline cross-check](IUT.md#compare-two-checkouts) to compare the index with the IUT Git objects. The two projects have different Git object formats.
 
-```sh
-python3 -m pip install -r requirements.txt
-./scripts/check.sh
-```
+### Scope and checks
 
-`check.sh` runs the validator and its tests. It does not run Lean.
+The snapshot has 32 claims, 94 sources, 6 dependencies, 19 formalization records, 13 open tasks and 5 attempts. Direct retrieval remains unverified for 77 sources. The index has no audit records. All formalization statuses stay at `statement-formalized`, including the two open targets. The implication from a variant of Corollary 3.12 to the finiteness formulation of abc requires its premise.
 
-## Known limits
+[Run the checks](README.md#check-the-data) for YAML, schema constraints, evidence rules, local links and tests. No web portal or Lean build is part of Navigator. The [roadmap](ROADMAP.md) tracks the later v0.1.0 release separately.
 
-- Seven of the eight tracks are stubs. There is no web portal; navigation is by reading the
-  YAML records.
-- Every formalization record has status `statement-formalized`. This repository has no audit
-  records of its own, and has not run Lean or reproduced an axiom audit.
-- The IUT research repository, `hirorylabo/iut-proof-explorer`, is not public yet. Until its
-  publication, planned for 2026-12-11, outside readers cannot open the IUT track's references,
-  which pin its revision `879a7365af262adb3b18d03a5b3dfe1528625d17`. After the publication they
-  are replaced by the corresponding revision of the new public repository, whose commit ids
-  differ (same tree).
-- This repository uses SHA-256 object ids, a public preview on GitHub. Cloning it needs Git
-  2.30 or later.
-- The history up to `66aef95` was made in an earlier private repository. The pull request
-  numbers #1 to #3 in its merge commits refer to that repository; on GitHub they may link to
-  unrelated items of this repository, or to nothing.
-- The records state what the pinned sources contain. They do not assess whether IUT,
-  Corollary 3.12 or the abc conjecture is proved.
+## v0.1.0-beta · December 8, 2026
 
-## License
+The [original public prerelease](https://github.com/hirorylabo/abc-proof-navigator/releases/tag/v0.1.0-beta) introduced the schemas, validator, registry importer and IUT index with 14 formalizations, 8 tasks, 5 attempts and 67 imported rows. Seven tracks were stubs at that tag. Tracks C–H were seeded in [PR #3](https://github.com/hirorylabo/abc-proof-navigator/pull/3) after the tag. [PR #5](https://github.com/hirorylabo/abc-proof-navigator/pull/5) added contribution instructions for AI agents.
 
-Code (`scripts/`, `schemas/`, `tests/`, `requirements.txt` and similar): Apache-2.0
-([LICENSE](LICENSE)). Data (`data/`) and documents (`*.md`): CC BY 4.0
-([LICENSE-DATA](LICENSE-DATA)). Third-party works are linked, not copied, and keep their own
-licenses.
+Historical pull request numbers through commit `66aef95` refer to an earlier repository. The original release and its citation date remain in that tag.
+
+## License and attribution
+
+[Apache-2.0](LICENSE) covers code, including schemas and tests. [CC BY 4.0](LICENSE-DATA) covers research records and documents. External works retain their own licenses. See [NOTICE](NOTICE), [citation metadata](CITATION.cff) and the [inventory](INVENTORY.md).

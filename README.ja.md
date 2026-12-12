@@ -1,56 +1,44 @@
-# ABC Proof Navigator（日本語）
+# ABC Proof Navigator
 
-> **One conjecture. Many paths.**
+[English](README.md) · [研究データ](data/) · [未解決の課題](data/task/) · [AI と参加する](#contribute) · [更新履歴](RELEASE_NOTES.md)
 
-ABC 予想へのアプローチを、人間と AI エージェントのために見渡す研究地図です。命題、出典、
-形式化、監査、未解決の課題、失敗した試行を、それぞれ根拠とともに記録します。
-手元の AI エージェントで、余った利用枠とその時いちばん強いモデルを使って、気軽に貢献できるように
-工夫しています。課題を 1 つ選び、予約し、検査を通して、PR を出してください（[参加の手順](#contribute)）。
-シェルのコマンドを実行できるエージェントなら何でも構いません。採否は、どのモデルが書いたかではなく、
-検査と根拠で決めます。この地図は abc 予想の証明ではありません。
+**ABC 予想に関する主張には、どんな仮定が必要でしょうか。** この研究地図では、命題から出典、Lean での記述、残された課題、過去の試行までたどれます。
 
-**早い段階の公開ベータ（v0.1.0-beta、2026-12-08 公開）。** 中身を持つのは
-[IUT の索引](data/track/iut.yaml)だけで、比較器の条件付き含意、局所不定性の結果、8 件の未解決課題を
-固定コミットの宣言と出典にたどれます。その固定コミットは IUT の研究リポジトリのもので、その研究
-リポジトリはまだ公開されていません（2026-12-11 に公開の予定）。それまでは、外部の方はその参照先を開けません。
-ほかの 7 トラックは雛形で、Web ポータルはまだありません（YAML レコードと検証スクリプトのみ）。
-このベータは、[ロードマップ](ROADMAP.md)の Phase 9（v0.1.0 正式版）とは別のもので、Phase 9 の
-完了条件は満たしていません。
-[リリースノート](RELEASE_NOTES.md)（英語） · [継承した研究資産](INVENTORY.md#7-phase-2-inheritance) ·
-[ロードマップ](ROADMAP.md) · [引き継ぎ](HANDOFF.md) · [English](README.md)
+まず、ABC 予想を[定数を使って述べる形](data/claim/abc-conjecture.yaml)と[例外が有限個だと述べる形](data/claim/abc-finiteness.yaml)を読み比べてください。IUT 分野で収録した[条件付きの含意](data/dependency/iut-variant-implies-abc-finiteness.yaml)は、系3.12の変種を仮定して、後者を導くものです。仮定は未解決です。IUT 全体の検証や ABC 予想の解決を報告するものではありません。
 
-## これは何か
+## 8分野をたどる
 
-- ABC 研究の全体像を機械可読にした索引です。[data/](data/) に 1 ファイル 1 件の YAML
-  レコードがあり、[schemas/](schemas/) の JSON Schema と、[研究ポリシー](RESEARCH_POLICY.md)
-  の根拠ルールを機械的に検査する検証スクリプトがあります。文書、Web ポータル、エージェント
-  向けの課題一覧は、このレコードから生成する予定です（Phase 5・6）。
-- ルートに対して中立です。IUT を含むどのルートについても、正しいとも誤りとも前提にせず、
-  主張、論争、失敗、訂正を同じように記録します。
-- 独立しています。LANA プロジェクトの公開された形式化の取り組みに着想を得ていますが、LANA
-  や記録する研究の著者と提携しておらず、承認も受けていません。
+**2026年12月12日のベータ版更新分**では7分野に研究記録があり、B は概要のみです。H は複数の分野にまたがる形式化・検証の手段を扱います。
 
-証明でも、研究者の評価でも、他プロジェクトのコードの複製でもありません。外部の成果は
-固定した版へのリンクで参照します。
+| 分野 | 読む | 調べる |
+|---|---|---|
+| [A · IUT / LANA](data/track/iut.yaml) | [対数体積の評価の差を比較する](IUT.md) | [各因子に作用を移せるか](data/task/iut-p8.yaml) |
+| [B · Joshi / 数論的タイヒミュラー空間](data/track/joshi-ats.yaml) | 概要のみ | [レビュー待ちの提案](https://github.com/hirorylabo/abc-proof-navigator/pull/2) |
+| [C · Pasten / 志村曲線](data/track/pasten.yaml) | [追加条件のもとでの評価](data/claim/pasten-invent-subexp-abc.yaml) | [プレプリントの定数は計算できるか](data/task/pasten-p1.yaml) |
+| [D · 超越数論](data/track/transcendence.yaml) | [Stewart–Yu の評価](data/claim/stewart-yu-2001.yaml) | [Zhang の Lean コードを点検する](data/task/zhang-subexp-audit.yaml) |
+| [E · 解析的整数論](data/track/analytic.yaml) | [例外となる三つ組の個数](data/claim/bclt-exceptional-set.yaml) | [Lean で検査した版を特定する](data/task/bclt-lean-check.yaml) |
+| [F · ディオファントス幾何](data/track/vojta.yaml) | [Vojta 予想](data/claim/vojta-truncated-conjecture.yaml) | [射影直線上での導出をたどる](data/task/vojta-p1.yaml) |
+| [G · 関数体での類似命題](data/track/function-field.yaml) | [多項式の Mason–Stothers 定理](data/claim/mason-stothers.yaml) | [Mathlib の Polynomial.abc を調べる](data/task/mathlib-polynomial-abc-audit.yaml) |
+| [H · AI 支援の形式数学](data/track/ai-formalization.yaml) | [形式化の記録](data/formalization/) | [先に過去の試行を読む](data/attempt/) |
 
-出典レコードは、誰かが原典を開き、確認した人・日付・方法（`retrieval`）を記録するまで
-`unverified` のままです。IUT の先行研究一覧から取り込んだもののほぼすべてを含め、多くの出典は
-まだ `unverified` で、その一覧の確認記録をそのまま持っています。記録に頼る前に原典を確かめて
-ください。
+命題32件、出典94件、依存関係6件、形式化19件、未解決の課題13件、過去の試行5件を収録しました。出典のうち77件は Navigator での原典確認が済んでいません。取り込み元が行った調査と、Navigator での確認を区別しています。
 
-## 使い方
+形式化の状態はすべて `statement-formalized` です。定理と、目標を定義した段階の命題の両方を含みます。Navigator 独自の監査記録は0件です。[研究方針](RESEARCH_POLICY.md)で、状態ごとに必要な根拠を説明しています。LANA や収録対象の研究者から独立したプロジェクトです。
+
+## 手元で検査する
+
+[YAML データ](data/)と[スキーマ](schemas/)は、Lean をインストールせずに検査できます。ソースのディレクトリに移動し、Python 3.13 とシェルで次のコマンドを実行します。
 
 ```sh
+python3 -m venv .venv
+. .venv/bin/activate
 python3 -m pip install -r requirements.txt
 ./scripts/check.sh
 ```
 
-このリポジトリは SHA-256 のオブジェクト ID を使います。GitHub ではまだ public preview の機能で、
-clone には Git 2.30 以上が必要です（[GitHub の説明](https://docs.github.com/en/repositories/creating-and-managing-repositories/about-repositories)）。
+データ、根拠の記載ルール、内部リンク、テストを検査します。外部の出典の内容は別に確認する必要があります。IUT の配布版との照合方法は[連携ガイド](IUT.md#compare-two-checkouts)にあります。Navigator は Git の SHA-256 形式を使っています。Git 2.30 以降で取得するか、配布アーカイブを展開してください。
 
-レコードの追加方法とルールは [AGENTS.md](AGENTS.md) と [RESEARCH_POLICY.md](RESEARCH_POLICY.md)
-（英語）にあります。全体の計画は [マスタープラン](ABC_PROOF_NAVIGATOR_MASTER_PLAN.md)、
-計画より優先するプロジェクトのルールは [PROJECT_CONTEXT.md](PROJECT_CONTEXT.md) の第 3 節です。
+[参加方法](CONTRIBUTING.md) · [エージェント向け手順](AGENTS.md) · [ロードマップ](ROADMAP.md) · [引き継ぎ](HANDOFF.md)
 
 <a id="contribute"></a>
 
@@ -75,10 +63,7 @@ clone には Git 2.30 以上が必要です（[GitHub の説明](https://docs.gi
 
 ## 関連リポジトリ
 
-- [`hirorylabo/iut-proof-explorer`](https://github.com/hirorylabo/iut-proof-explorer): IUT の
-  Lean 研究。まだ公開されていません。GitHub の fork ではない新しい独立のリポジトリとして、
-  2026-12-11 に公開する予定です。ここに記録した研究の固定版は、その公開後に、その研究リポジトリの
-  対応する版へ替えます（[HANDOFF.md](HANDOFF.md)）。
+[IUT Proof Explorer 日本語ガイド](https://github.com/hirorylabo/iut-proof-explorer/blob/e6f465051011b4cd93c0094abeaf7fa24314cc9c/docs/ja.md)では、2つの定理の仮定と Lean で確認する手順を紹介しています。[IUT 分野の読み方](IUT.md)から元の宣言に移動できます。
 
 ## ライセンス
 
@@ -87,5 +72,4 @@ clone には Git 2.30 以上が必要です（[GitHub の説明](https://docs.gi
 | コード（`scripts/`、`schemas/`、`tests/`、`requirements.txt` など） | [Apache-2.0](LICENSE) |
 | データ（`data/`）と文書（`*.md`） | [CC BY 4.0](LICENSE-DATA) |
 
-第三者の成果（論文、リポジトリ、Lean コード）は固定した版へのリンクで参照し、複製していません。
-それぞれ元のライセンスに従います。引用は [CITATION.cff](CITATION.cff) を参照してください。
+原論文と外部の Lean コードは各出典のライセンスに従います。[出典と帰属](NOTICE)を確認してください。引用は [CITATION.cff](CITATION.cff) を参照してください。

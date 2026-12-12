@@ -1,0 +1,28 @@
+id: claim/iut-ism-linearity
+kind: theorem
+title:
+  en: The logarithmic action commutes with p-adic scalar multiplication on K
+  ja: 有限拡大体上での対数作用の ℚₚ 線形性
+statement:
+  text: Reconstruction.ismLogEquiv (toRec ι) (c • y) = c • Reconstruction.ismLogEquiv (toRec ι) y.
+  hypotheses:
+  - p is prime. K is an intermediate field of ℚ_p in PadicAlgCl p, finite-dimensional over ℚ_p.
+  - ι belongs to PrimeStrip.Ism p K. The scalar c lies in ℚ_p and y belongs to K.
+  quantifiers: For all such p, K, ι, c and y.
+stated_in:
+- source: source/hirorylabo-iut-proof-explorer
+  locator: Iut/WallEquiv/IsmLinear.lean — Iut.WallEquiv.IsmLinear.ismLogEquiv_smul
+- source: source/hirorylabo-iut-proof-explorer
+  locator: OPEN_PROBLEMS.md, Problem 8(c).
+tracks:
+- track/iut
+status:
+  mathematical:
+  - value: conditional-result
+    as_of: '2026-12-12'
+    checked_by: Codex, Navigator release preparation
+    method: Read the exact Lean declaration and its parameters in the pinned distribution.
+    evidence:
+    - source/hirorylabo-iut-proof-explorer
+    limits: Step 3 concerns the action on K. It does not supply the automorphism of Factor required
+      in step 4.

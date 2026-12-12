@@ -5,6 +5,7 @@ tracks:
 - track/iut
 targets:
 - claim/iut-ism-factor-transport
+- claim/iut-ism-gap
 - claim/iut-tensor-gap
 - claim/iut-open-stable-gap
 sources:
@@ -12,19 +13,26 @@ sources:
   locator: OPEN_PROBLEMS.md, Problem 8.
 - source: source/hirorylabo-iut-proof-explorer
   locator: Iut/WallEquiv/Ind2Fidelity.lean; Iut/WallEquiv/IsmNorm.lean; Iut/WallEquiv/IsmLog.lean
+- source: source/hirorylabo-iut-proof-explorer
+  locator: Iut/WallEquiv/IsmLinear.lean and Iut/WallEquiv/IsmStatements.lean, step 3 and the two open targets.
+- source: source/hirorylabo-iut-proof-explorer
+  locator: prior-art/reviews.md, p8-fixed-ism. Compare the fixed-coordinate result before starting.
 barriers:
-- For part (c), finite index and the logarithmic subgroup step are recorded. ℚ_p-linearity on K and transport
-  to a factor automorphism with OpenStable remain open.
-done_when: 'Address the remaining subparts individually: compare the Ind1/Ind2 tier at small places, treat
-  wild and dyadic places, or build the remaining linearity and factor-transport steps of part (c).'
-verify: Use the checks specified in the cited OPEN_PROBLEMS.md section. Build the resulting declaration
+- In part (c), step 3 establishes ℚ_p-linearity on the finite extension. Step 4 still requires an
+  induced factor automorphism satisfying OpenStable. The gap for the induced family is also open.
+done_when: >-
+  Record a resolution of each remaining part. Compare the Ind1/Ind2 tier at small places,
+  treat wild and dyadic places, and address IsmFactorStatement and GapIsmStatement for part (c).
+verify: Use the checks specified in the cited OPEN_PROBLEMS.md section. Build any resulting declaration
   and inspect its exact type and axiom dependencies in IUT Proof Explorer.
 state: open
-notes: Research scheduling lies with IUT Proof Explorer. The owner deferred starting step 3 during OSS
-  preparation on 2026-12-06.
+notes: The numbered problem and its scheduling belong to IUT Proof Explorer.
 code:
 - formalization/iut-open-stable-gap
 - formalization/iut-ism-finite-index
 - formalization/iut-ism-to-reconstruction
 - formalization/iut-ism-log-shell
 - formalization/iut-tensor-gap
+- formalization/iut-ism-linearity
+- formalization/iut-ism-factor-transport
+- formalization/iut-ism-gap
