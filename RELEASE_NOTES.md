@@ -2,11 +2,11 @@
 
 ## v0.1.0-beta.2 · December 12 source snapshot
 
-[English](README.md) · [日本語](README.md#日本語) · [Explore the IUT example](IUT.md)
+[English](README.md) · [日本語](README.ja.md) · [Explore the IUT example](IUT.md)
 
 This candidate pairs the updated research map with the [IUT Proof Explorer distribution](https://github.com/hirorylabo/iut-proof-explorer/tree/e6f465051011b4cd93c0094abeaf7fa24314cc9c). The December 12 date identifies the source snapshot. Publication is a separate step.
 
-- Browse eight tracks from the English or Japanese section of the README. A and C–H have records. The Joshi / Arithmetic Teichmüller Spaces track still has a scope description pending review.
+- Browse eight tracks from either README. A and C–H have records. The Joshi / Arithmetic Teichmüller Spaces track still has a scope description pending review.
 - Compare the two gap theorems with the open target for the image of `Ism`. The map now distinguishes the step 3 linearity theorem from the step 4 transport question and the open gap statement.
 - Follow 17 IUT formalization records and 5 historical attempts to the standalone distribution. The IUT prior-art registry contributes 68 rows. Its source revisions, license annotations and reuse decisions are preserved.
 - Use the [offline cross-check](IUT.md#compare-two-checkouts) to compare the index with the IUT Git objects. The two projects have different Git object formats.

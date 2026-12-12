@@ -43,7 +43,7 @@ A track is a way in, not a claim that the area is a complete route to abc. Claim
 The pinned snapshot is commit `e6f465051011b4cd93c0094abeaf7fa24314cc9c` of [hirorylabo/iut-proof-explorer](https://github.com/hirorylabo/iut-proof-explorer/tree/e6f465051011b4cd93c0094abeaf7fa24314cc9c). The source record is [source/hirorylabo-iut-proof-explorer](data/source/hirorylabo-iut-proof-explorer.yaml). Its retrieval status is `verified` as of 2026-12-12. That check inspected the snapshot. It is not a mathematical audit.
 
 ```mermaid
-flowchart LR
+flowchart TB
   Lana["lana-agents/iut · public third party · b4a9966"]
   Explorer["hirorylabo/iut-proof-explorer · e6f4650"]
   Nav["abc-proof-navigator · this repository"]
@@ -79,37 +79,20 @@ The script checks the registry, revision, toolchain, library pins, declaration s
 
 ### Tracks, status counts, and the six dependency records
 
-Claims and tasks may list more than one track, so the numbers in a node are membership counts, not a partition of the 32 claims or the 13 tasks. Five claims list two tracks: [abc-finiteness](data/claim/abc-finiteness.yaml) lists A and H, [mason-stothers](data/claim/mason-stothers.yaml) lists G and H, [pasten-invent-subexp-abc](data/claim/pasten-invent-subexp-abc.yaml) and [pasten-2612-02284-loglog](data/claim/pasten-2612-02284-loglog.yaml) list C and D, and [zhang-subexp-log-c](data/claim/zhang-subexp-log-c.yaml) lists D and H. [claim/abc-conjecture](data/claim/abc-conjecture.yaml) lists no track. Track A’s `key_claims` list has 19 entries. Three further claims also list `track/iut`: [iut-all-complex-hull-defect](data/claim/iut-all-complex-hull-defect.yaml), [iut-galois-packet-index](data/claim/iut-galois-packet-index.yaml), and [iut-packet-shell-additivity](data/claim/iut-packet-shell-additivity.yaml). Track H is cross-cutting. Every claim and task that lists H also lists another track. Track B has `data_status: stub` and no claim record.
+Claims and tasks may list more than one track, so the numbers in the table are membership counts, not a partition of the 32 claims or the 13 tasks. Five claims list two tracks: [abc-finiteness](data/claim/abc-finiteness.yaml) lists A and H, [mason-stothers](data/claim/mason-stothers.yaml) lists G and H, [pasten-invent-subexp-abc](data/claim/pasten-invent-subexp-abc.yaml) and [pasten-2612-02284-loglog](data/claim/pasten-2612-02284-loglog.yaml) list C and D, and [zhang-subexp-log-c](data/claim/zhang-subexp-log-c.yaml) lists D and H. [claim/abc-conjecture](data/claim/abc-conjecture.yaml) lists no track. Track A’s `key_claims` list has 19 entries. Three further claims also list `track/iut`: [iut-all-complex-hull-defect](data/claim/iut-all-complex-hull-defect.yaml), [iut-galois-packet-index](data/claim/iut-galois-packet-index.yaml), and [iut-packet-shell-additivity](data/claim/iut-packet-shell-additivity.yaml). Track H is cross-cutting. Every claim and task that lists H also lists another track. Track B has `data_status: stub` and no claim record.
 
-```mermaid
-flowchart TB
-  subgraph trackA ["A · seeded"]
-    Anode["IUT / LANA · 22 claims · 8 open tasks"]
-  end
-  subgraph trackB ["B · stub"]
-    Bnode["Joshi / Arithmetic Teichmüller Spaces · 0 claims"]
-  end
-  subgraph trackC ["C · seeded"]
-    Cnode["Pasten / Shimura curves · 3 claims · 1 open task"]
-  end
-  subgraph trackD ["D · seeded"]
-    Dnode["Transcendence theory · 5 claims · 1 open task"]
-  end
-  subgraph trackE ["E · seeded"]
-    Enode["Analytic number theory · 1 claim · 1 open task"]
-  end
-  subgraph trackF ["F · seeded"]
-    Fnode["Vojta / Diophantine geometry · 1 claim · 1 open task"]
-  end
-  subgraph trackG ["G · seeded"]
-    Gnode["Function field analogues · 1 claim · 1 open task"]
-  end
-  subgraph trackH ["H · cross-cutting · seeded"]
-    Hnode["AI-assisted formal mathematics · 3 claims · 3 open tasks"]
-  end
-```
+| Track | `data_status` | Claims that list the track | Open tasks that list the track |
+|---|---|---:|---:|
+| A · IUT / LANA | `seeded` | 22 | 8 |
+| B · Joshi / Arithmetic Teichmüller Spaces | `stub` | 0 | 0 |
+| C · Pasten / Shimura curves | `seeded` | 3 | 1 |
+| D · Transcendence theory | `seeded` | 5 | 1 |
+| E · Analytic number theory | `seeded` | 1 | 1 |
+| F · Vojta / Diophantine geometry | `seeded` | 1 | 1 |
+| G · Function field analogues | `seeded` | 1 | 1 |
+| H · AI-assisted formal mathematics, cross-cutting | `seeded` | 3 | 3 |
 
-Each claim stores a list of dated mathematical assertions. The table uses the assertion that has no `until` date. [claim/iut-ism-factor-transport](data/claim/iut-ism-factor-transport.yaml) also has an older `conjecture` assertion with `until: 2026-12-11`, which is not counted again. These 32 current values are not a measure of progress.
+Each claim stores a list of dated mathematical assertions. The status table below uses the assertion that has no `until` date. [claim/iut-ism-factor-transport](data/claim/iut-ism-factor-transport.yaml) also has an older `conjecture` assertion with `until: 2026-12-11`, which is not counted again. These 32 current values are not a measure of progress.
 
 | Current mathematical status | Claims |
 |---|---|
@@ -324,7 +307,7 @@ track は入り口であり、その分野だけで ABC 予想に至る、とい
 固定しているスナップショットは [hirorylabo/iut-proof-explorer](https://github.com/hirorylabo/iut-proof-explorer/tree/e6f465051011b4cd93c0094abeaf7fa24314cc9c) のコミット `e6f465051011b4cd93c0094abeaf7fa24314cc9c` です。出典記録は [source/hirorylabo-iut-proof-explorer](data/source/hirorylabo-iut-proof-explorer.yaml) で、retrieval は 2026-12-12 時点の `verified` です。これはスナップショットを見た記録であり、数学的な監査ではありません。
 
 ```mermaid
-flowchart LR
+flowchart TB
   Lana["lana-agents/iut · 公開の第三者 · b4a9966"]
   Explorer["hirorylabo/iut-proof-explorer · e6f4650"]
   Nav["abc-proof-navigator · このリポジトリ"]
@@ -360,37 +343,20 @@ registry、revision、toolchain、library pins、宣言の綴り、attempt の�
 
 ### 分野、状態の件数、6 件の dependency
 
-主張と課題は複数の track を持ち得るので、ノードの数は所属の件数です。32 件や 13 件を、重複なく分けた数ではありません。2 つの track を持つ claim は 5 件です。[abc-finiteness](data/claim/abc-finiteness.yaml) は A と H、[mason-stothers](data/claim/mason-stothers.yaml) は G と H、[pasten-invent-subexp-abc](data/claim/pasten-invent-subexp-abc.yaml) と [pasten-2612-02284-loglog](data/claim/pasten-2612-02284-loglog.yaml) は C と D、[zhang-subexp-log-c](data/claim/zhang-subexp-log-c.yaml) は D と H です。[claim/abc-conjecture](data/claim/abc-conjecture.yaml) は track を持ちません。track A の `key_claims` は 19 件です。ほかに [iut-all-complex-hull-defect](data/claim/iut-all-complex-hull-defect.yaml)、[iut-galois-packet-index](data/claim/iut-galois-packet-index.yaml)、[iut-packet-shell-additivity](data/claim/iut-packet-shell-additivity.yaml) が `track/iut` を持ちます。H は横断的な手段です。H を持つ claim と task は、必ず別の track も持ちます。B は `data_status: stub` で、claim はありません。
+主張と課題は複数の track を持ち得るので、表の数は所属の件数です。32 件や 13 件を、重複なく分けた数ではありません。2 つの track を持つ claim は 5 件です。[abc-finiteness](data/claim/abc-finiteness.yaml) は A と H、[mason-stothers](data/claim/mason-stothers.yaml) は G と H、[pasten-invent-subexp-abc](data/claim/pasten-invent-subexp-abc.yaml) と [pasten-2612-02284-loglog](data/claim/pasten-2612-02284-loglog.yaml) は C と D、[zhang-subexp-log-c](data/claim/zhang-subexp-log-c.yaml) は D と H です。[claim/abc-conjecture](data/claim/abc-conjecture.yaml) は track を持ちません。track A の `key_claims` は 19 件です。ほかに [iut-all-complex-hull-defect](data/claim/iut-all-complex-hull-defect.yaml)、[iut-galois-packet-index](data/claim/iut-galois-packet-index.yaml)、[iut-packet-shell-additivity](data/claim/iut-packet-shell-additivity.yaml) が `track/iut` を持ちます。H は横断的な手段です。H を持つ claim と task は、必ず別の track も持ちます。B は `data_status: stub` で、claim はありません。
 
-```mermaid
-flowchart TB
-  subgraph trackA ["A · seeded"]
-    Anode["IUT / LANA · claim 22 件 · task 8 件"]
-  end
-  subgraph trackB ["B · stub"]
-    Bnode["Joshi / 数論的タイヒミュラー空間 · claim 0 件"]
-  end
-  subgraph trackC ["C · seeded"]
-    Cnode["Pasten / 志村曲線 · claim 3 件 · task 1 件"]
-  end
-  subgraph trackD ["D · seeded"]
-    Dnode["超越数論 · claim 5 件 · task 1 件"]
-  end
-  subgraph trackE ["E · seeded"]
-    Enode["解析的整数論 · claim 1 件 · task 1 件"]
-  end
-  subgraph trackF ["F · seeded"]
-    Fnode["Vojta / ディオファントス幾何 · claim 1 件 · task 1 件"]
-  end
-  subgraph trackG ["G · seeded"]
-    Gnode["関数体の類似 · claim 1 件 · task 1 件"]
-  end
-  subgraph trackH ["H · cross-cutting · seeded"]
-    Hnode["AI 支援の形式数学 · claim 3 件 · task 3 件"]
-  end
-```
+| 分野 | `data_status` | その分野を挙げる claim | その分野を挙げる未解決の task |
+|---|---|---:|---:|
+| A · IUT / LANA | `seeded` | 22 | 8 |
+| B · Joshi / 数論的タイヒミュラー空間 | `stub` | 0 | 0 |
+| C · Pasten / 志村曲線 | `seeded` | 3 | 1 |
+| D · 超越数論 | `seeded` | 5 | 1 |
+| E · 解析的整数論 | `seeded` | 1 | 1 |
+| F · Vojta / ディオファントス幾何 | `seeded` | 1 | 1 |
+| G · 関数体の類似 | `seeded` | 1 | 1 |
+| H · AI 支援の形式数学（横断） | `seeded` | 3 | 3 |
 
-各 claim の数学的状態は、日付付きの列です。表は `until` の無い表明を数えています。[claim/iut-ism-factor-transport](data/claim/iut-ism-factor-transport.yaml) には `until: 2026-12-11` の古い `conjecture` があり、それとは重ねて数えていません。この 32 件は進捗の割合ではありません。
+各 claim の数学的状態は、日付付きの列です。次の表は `until` の無い表明を数えています。[claim/iut-ism-factor-transport](data/claim/iut-ism-factor-transport.yaml) には `until: 2026-12-11` の古い `conjecture` があり、それとは重ねて数えていません。この 32 件は進捗の割合ではありません。
 
 | 現在の数学的状態 | 件数 |
 |---|---|
@@ -452,7 +418,7 @@ flowchart TD
 
 `./scripts/check.sh` は `scripts/validate.py` と単体テストを実行します。Lean は実行せず、IUT スナップショットの照合もしません。`.github/workflows/` に workflow はありません。AI エージェントの入り口は、英語節の[定型プロンプト](#contribute-with-your-own-ai-agent)と [AGENTS.md](AGENTS.md) です。受け付ける貢献は [CONTRIBUTING.md](CONTRIBUTING.md) にあります。マージを決めるのはオーナーです。
 
-## 8分野をたどる
+### 8分野をたどる
 
 **2026年12月12日のベータ版更新分**では 7 分野に研究記録があり、B は概要のみです。H は複数の分野にまたがる形式化と検証の手段を扱います。
 
@@ -473,7 +439,7 @@ flowchart TD
 
 <a id="ja-check"></a>
 
-## 手元で検査する
+### 手元で検査する
 
 [YAML データ](data/)と[スキーマ](schemas/)は、Lean をインストールせずに検査できます。ソースのディレクトリに移動し、Python 3.13 とシェルで次のコマンドを実行します。
 
@@ -490,7 +456,7 @@ python3 -m pip install -r requirements.txt
 
 <a id="contribute"></a>
 
-## 手元の AI エージェントで参加する
+### 手元の AI エージェントで参加する
 
 [data/task/](data/task/) の未着手の課題は、1 回のセッションで扱える大きさにしてあります。各課題には、対象、完了の条件（`done_when`）、確かめ方（`verify`）が書いてあります。検査は Python だけで数秒で終わるので、どのエージェント、ハーネス、モデルでも参加できます。特定のモデルや有料サービスは前提にしていません。
 
@@ -501,11 +467,11 @@ python3 -m pip install -r requirements.txt
 
 受け付ける貢献と受け付けないものは [CONTRIBUTING.md](CONTRIBUTING.md) にあります。IUT そのものの Lean の作業は、[関連リポジトリ](#関連リポジトリ) の研究リポジトリで受け付けていて、そちらにも予約の手順があります。
 
-## 関連リポジトリ
+### 関連リポジトリ
 
 [IUT Proof Explorer 日本語ガイド](https://github.com/hirorylabo/iut-proof-explorer/blob/e6f465051011b4cd93c0094abeaf7fa24314cc9c/docs/ja.md)では、2 つの評価の仮定と、Lean で確認する手順を紹介しています。[IUT 分野の読み方](IUT.md)から元の宣言に移動できます。
 
-## ライセンス
+### ライセンス
 
 | 部分 | ライセンス |
 |---|---|
