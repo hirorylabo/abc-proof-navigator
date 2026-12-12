@@ -1,19 +1,20 @@
 id: claim/iut-ism-factor-transport
 kind: conjecture
 title:
-  en: The remaining local transport in Problem 8(c)
+  en: A factor automorphism induced by each local Ism action
+  ja: 各因子に Ism の作用を移す条件
 statement:
-  text: The logarithmic action associated to ι induces a ℚ_p-linear factor automorphism through the local
-    field equivalence and factorMk; the induced map preserves the factor log-shell and its prescribed
-    open submodules.
+  text: There exists a ℚ_p-linear automorphism g of Factor K p v with g ∈ factorAut p v, OpenStable
+    p v g and InducedBy h ι g.
   hypotheses:
-  - 'D : InitialThetaData.{0}, a nonarchimedean place v, and ι ∈ IsmV D v.'
-  quantifiers: For each admissible local datum and each such ι.
+  - K is a number field, p a rational prime and v a place of K.
+  - h witnesses IsOver K p v and ι belongs to IsmAt p v h.
+  quantifiers: For every such K, p, v, h and ι there exists such a g.
 stated_in:
 - source: source/hirorylabo-iut-proof-explorer
-  locator: Iut/WallEquiv/IsmLog.lean, module introduction; Iut/WallEquiv/Ind2Fidelity.lean, OpenStable.
+  locator: Iut/WallEquiv/IsmStatements.lean — Iut.WallEquiv.IsmStatements.IsmFactorStatement and InducedBy.
 - source: source/hirorylabo-iut-proof-explorer
-  locator: OPEN_PROBLEMS.md, Problem 8.
+  locator: OPEN_PROBLEMS.md, Problem 8(c).
 tracks:
 - track/iut
 status:
@@ -26,3 +27,13 @@ status:
     - source/hirorylabo-iut-proof-explorer
     limits: Proposed conclusion for part (c), steps 3 and 4. The (Ind1) and wild/dyadic comparison questions
       in parts (a) and (b) remain separate.
+    until: '2026-12-11'
+    target_version: Navigator v0.1.0-beta (2026-12-08), initial formulation
+  - value: conjecture
+    as_of: '2026-12-12'
+    checked_by: Codex, Navigator release preparation
+    method: Read the exact Lean declaration and its parameters in the pinned distribution.
+    evidence:
+    - source/hirorylabo-iut-proof-explorer
+    limits: Open step 4. InducedBy compares factorMk and the embedded completion. The target ranges
+      over number fields and places, including those arising from initial Θ-data.

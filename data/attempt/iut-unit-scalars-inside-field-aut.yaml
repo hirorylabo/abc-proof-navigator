@@ -10,7 +10,7 @@ failure_reason: On a nontrivial tensor, multiplication by −1 moves 1. A field 
 verification:
 - source/hirorylabo-iut-proof-explorer
 - formalization/iut-field-unit-gap
-reproduce: At 879a7365af262adb3b18d03a5b3dfe1528625d17, open Iut/WallEquiv/Ind2Tiers.lean and inspect
+reproduce: At e6f465051011b4cd93c0094abeaf7fa24314cc9c, open Iut/WallEquiv/Ind2Tiers.lean and inspect
   Ind2Tiers.not_unitScalarAut_subset_fieldAut. Compare RESEARCH.md §5 item 2.
 notes: The date is the research checkpoint documenting the rejection. Navigator inspected the cited code;
   it did not rerun this historical attempt.

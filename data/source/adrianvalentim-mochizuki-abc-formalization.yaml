@@ -1,0 +1,28 @@
+id: source/adrianvalentim-mochizuki-abc-formalization
+kind: repository
+label: adrianvalentim/Mochizuki-ABC-formalization
+locator:
+  url: https://github.com/adrianvalentim/Mochizuki-ABC-formalization
+  repo: adrianvalentim/Mochizuki-ABC-formalization
+origin: IUT Proof Explorer prior-art registry (see registry for the original row).
+retrieval:
+  status: unverified
+publication:
+- value: unknown
+  as_of: '2026-12-12'
+  method: The registry row makes no publication assessment.
+  checked_by: IUT registry importer
+registry:
+  source: source/hirorylabo-iut-proof-explorer
+  commit: e6f465051011b4cd93c0094abeaf7fa24314cc9c
+  path: prior-art/registry.tsv
+  line: 81
+  branch: main
+  checked_sha: 0cf5c74abc0b2b83319e61f7ce75912fd0d48387
+  checked_date: '2026-12-12'
+  license: Apache-2.0(own);vendored-separate
+  toolchain: v4.32.0
+  base: vendored-iut
+  reuse: cite
+  topics:
+  - IND2
