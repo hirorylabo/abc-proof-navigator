@@ -1,6 +1,8 @@
 # Inventory of existing assets (Phase 1)
 
-Snapshot of 2026-12-06, taken by the Phase 1 session. Each row says how it was checked. It
+For the current source revision see [the December 12 update](#8-december-12-distribution).
+
+Historical snapshot of 2026-12-06, taken by the Phase 1 session. Each row says how it was checked. It
 describes the repositories as they were then, when both were private; this repository was
 published on 2026-12-08 ([release notes](RELEASE_NOTES.md)).
 Nothing in the inventoried repositories was changed, and nothing was pushed upstream.
@@ -54,7 +56,7 @@ Nothing in the inventoried repositories was changed, and nothing was pushed upst
 |---|---|---|---|---|
 | Eight Lean research modules | `Iut/WallEquiv/*.lean` | the fork's own work on `lana-agents/iut`; Apache-2.0 | Formalization records of the IUT track, by repository, commit and declaration (Phase 2); audit records in Phase 7. Code is referenced, not copied | When the owner publishes `iut-proof-explorer` |
 | Research log, open problems, roadmap | `RESEARCH.md`, `OPEN_PROBLEMS.md`, `ROADMAP.md` | the fork; Apache-2.0 | Claims, tasks and failed attempts of the IUT track (Phase 2 and 3), as records that link back | Same |
-| Prior-art registry | `prior-art/registry.tsv` (68 rows), `PRIOR_ART.md`, `prior-art/reviews.md`, `scripts/prior_art_check.*` | the fork; rows describe third-party repositories under their own licenses | Source records for all tracks (Phase 2 to 4), imported by script; the registry stays canonical for IUT prior art | Row metadata is public information; review before release |
+| Prior-art registry | `prior-art/registry.tsv` (67 data rows plus the header), `PRIOR_ART.md`, `prior-art/reviews.md`, `scripts/prior_art_check.*` | the fork; rows describe third-party repositories under their own licenses | Source records for all tracks (Phase 2 to 4), imported by script; the registry stays canonical for IUT prior art | Row metadata is public information; review before release |
 | Audit scripts | `scripts/audit_axioms.sh`, `audit_trust.sh`, `cloud_ci.sh` | upstream and the fork; Apache-2.0 | Procedure for Phase 7 audits; referenced, or ported with attribution | Yes, with attribution |
 | Comparator | `Comparator/Challenge.lean`, `Solution.lean`, `config.json` | upstream; Apache-2.0; contains `ABC.abc` and `ABC.radical` copied verbatim from formal-conjectures `1646ca1` (Apache-2.0) | Second formulation in `data/claim/abc-conjecture.yaml`; common definitions in Phase 7 | Already public upstream |
 | `formalization.yaml` | repository root | upstream; Apache-2.0 | An existing metadata format with `relationship`, `author_endorsement`, `sorry_count` and `axioms`. Phase 2 and 7 should import such files from other repositories rather than retype them | Already public upstream |
@@ -116,11 +118,9 @@ None of these blocks Phase 1.
 4. **Hosting of the web portal (Phase 5).** Not decided. On a free personal account, GitHub
    Pages serves public repositories only, so it is available once this repository is public.
    [GitHub's plans](https://docs.github.com/en/get-started/learning-about-github/githubs-plans)
-5. **Commit metadata in the history of `iut-proof-explorer`.** Decided (2026-12-07): the
-   public repository is published from a history with the author email replaced by a noreply
-   address, so commit SHAs change while the tree stays the same; the previous private
-   repository is kept as `iut-proof-explorer-private`. The Navigator's own commits are made
-   under a generic name.
+5. **Commit metadata in the history of `iut-proof-explorer`.** The December 7 plan used
+   noreply addresses. The December 12 distribution also separates the public source history
+   from the development history. See section 8.
 
 ## 7. Phase 2 inheritance
 
@@ -167,9 +167,29 @@ with IsmNorm, IsmLog and Iut recompiled. Navigator read the declarations and did
 that gate. Its records use `statement-formalized`. There is no Navigator audit record for
 this revision.
 
-**Fork handoff.** Until the owner approves publication, the source coordinate and research
+**Historical fork handoff (December 6).** Until the owner approves publication, the source coordinate and research
 pin above are the integration point. If a formal fork is later authorized, create it from
 the upstream repository, check its GitHub parent and visibility, and clone it separately
 with the owner's fork as `origin` and LANA as `upstream`. Check the new base against the
 recorded research pin before proposing any migration of patches. A reverse link from the
 private research repository requires its own approved PR.
+
+## 8. December 12 distribution
+
+The [current IUT source record](data/source/hirorylabo-iut-proof-explorer.yaml) identifies
+`e6f465051011b4cd93c0094abeaf7fa24314cc9c`. The initial distribution commit preserves
+the LANA baseline `b4a9966ffe09b5019b57e05b2497972b22799e4a` without the IUT IV paper
+and two extracts. The next commit contains the independent research tree. The original
+LANA commit is a provenance reference outside this two-commit history.
+
+The eight research modules above are now joined by `PadicSmul`, `IsmLinear` and
+`IsmStatements`. The [step 3 theorem](data/formalization/iut-ism-linearity.yaml) uses
+the scalar multiplication result from `PadicSmul`. The other new records index the
+[local transport target](data/formalization/iut-ism-factor-transport.yaml) and the
+[gap target](data/formalization/iut-ism-gap.yaml). The underlying source of `IsmLog`
+changed in its introductory comments. The fourteen earlier declarations remain available.
+
+The registry now has 68 rows. The [additional source](data/source/adrianvalentim-mochizuki-abc-formalization.yaml)
+keeps the registry's revision and license notes. Its Navigator retrieval is unverified.
+The stored rows are adapted into the Navigator schema. See [NOTICE](NOTICE) for attribution.
+The licenses of third-party repositories remain specific to each source.
