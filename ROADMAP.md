@@ -11,7 +11,7 @@ every phase.
 | 1 | Foundation | none | done | PR #1 (earlier private repository) merged at `4ded0031` |
 | 2 | LANA integration and asset migration | 1 | partial | Index refreshed for IUT `e6f4650` on 2026-12-12. [Cross-check](IUT.md#compare-two-checkouts) added. No formal LANA fork will be made (owner, 2026-12-07); the master-plan criterion is settled that way, and the phase stays `partial` until the owner confirms it as met. |
 | 3 | Core research tracks A to D | 1, 2 | in-progress | A is indexed. C and D merged in #3. B awaits owner review in [#2](https://github.com/hirorylabo/abc-proof-navigator/pull/2). |
-| 4 | Expand the landscape, E to H | 1 | in-progress | E to H merged in #3. The eight-track comparison remains open. |
+| 4 | Expand the landscape, E to H | 1 | in-progress | E to H merged in #3. [Track H integer abc comparison](ABC.md#integer-abc) added on 2026-12-13 in `131a33e`. The eight-track comparison remains open. |
 | 5 | Interactive web MVP | 3, 4 | pending | Hosting is undecided ([INVENTORY.md](INVENTORY.md), section 6) |
 | 6 | Advanced navigation | 5 | pending | |
 | 7 | Lean verification infrastructure | 2, 3 | pending | |
@@ -60,11 +60,12 @@ formal-conjectures formulation beside it, and ten source records that are all un
 
 ## Phases 3 and 4 — in progress
 
-Current scope as of December 12. See master plan sections 9 and 10.
+Current scope as of December 13. See master plan sections 9 and 10.
 
 - [x] A and C–H include sources, claims and tasks. H links to shared records.
 - [x] Record validation and local reference checks pass for the indexed tracks.
 - [ ] Review track B separately and check all eight against the completion criteria.
+- [x] Compare the two integer formulations across OpenAI, the Alpöge announcement and Explorer. [Evidence and limits](ABC.md) · [Verification](HANDOFF.md#verification-on-the-comparison-branch).
 - [ ] Complete the cross-track comparison, with unverified sources and gaps clearly labelled.
 
 ## Decisions
