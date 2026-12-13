@@ -1,0 +1,37 @@
+id: formalization/openai-abc-bound
+claim: claim/openai-abc
+repo: source/openai-math
+commit: 0a7d702ba75db81ba09de7600adeefcd637588c1
+language: lean4
+toolchain: leanprover/lean4:v4.34.1
+library_pins:
+  mathlib: d13f23b723b8a846827a245b89c10fc7d3f11612
+files:
+  - lean/OAI/NumberTheory/ABC/Basic.lean
+  - lean/OAI/NumberTheory/ABC/Main.lean
+declarations:
+  - OAI.NumberTheory.ABC.abc.variants.lt_constant_mul
+correspondence: faithful
+status:
+  formalization:
+    - value: statement-formalized
+      as_of: "2026-12-13"
+      target_version: 0a7d702ba75db81ba09de7600adeefcd637588c1
+      checked_by: Codex, Navigator Phase 4
+      method: >-
+        Matched ClassicalABC.lean lines 55–57 to Main.lean lines 46–48 as text.
+        Read Basic.lean lines 12–19 and Main.lean lines 49–57, including the call
+        to Rational.reduction with the argument finite_obstruction.
+      evidence:
+        - source/openai-abc-challenge
+        - https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/ABC/Basic.lean#L12-L19
+        - https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/ABC/Main.lean#L46-L57
+      limits: >-
+        Correspondence concerns the strict bound in the Comparator specification.
+        No Lean run, semantic audit or comparison of the effective multipliers here.
+notes: >-
+  Basic.lean defines OAI.NumberTheory.ABC.Conjecture with 0 < K, Nat.Coprime a b and ≤.
+  Main.lean chooses K + 1 for the strict inequality. Even with equal summands,
+  a < c lets the pairwise condition give gcd(a,c) = 1, hence gcd(a,b) = 1.
+  Rational/Reduction.lean lines 29–30 take a FiniteObstruction argument supplied by
+  FiniteObstruction.lean lines 16–17. It is absent from the exported theorem's hypotheses.

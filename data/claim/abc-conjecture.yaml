@@ -26,10 +26,14 @@ formulations:
       source: source/formal-conjectures
       locator: FormalConjectures/Wikipedia/ABC.lean, theorem ABC.abc
     comparison: >-
-      Not compared here. The quantifiers differ in form (a finite exceptional set and a strict
+      2026-12-06 (historical). Not compared here. The quantifiers differ in form (a finite exceptional set and a strict
       inequality, against a constant C_ε). A comparison of the two forms is planned for Phase 7. The text above was read from the verbatim copy in
       hirorylabo/iut-proof-explorer@e6f46505 Comparator/Challenge.lean, not from formal-conjectures
-      itself.
+      itself. On 2026-12-13 Codex read the original at 1646ca16 and the bridge
+      Iut.classicalABC_iff_abc at e6f46505. That declaration relates the two local
+      propositions. Its bound omits explicit positivity of C, which follows by testing
+      (1,1,2). See ABC.md and claim/iut-classical-abc-iff-finiteness for scope.
+      No comparison was run in Lean by Navigator.
 status:
   mathematical:
     - value: conjecture
@@ -43,4 +47,6 @@ status:
         adds them with sources.
 notes: >-
   The common target of every track (PROJECT_CONTEXT.md). Statement as in the master plan,
-  section 3.2; the original sources are added in Phase 3 after verification.
+  section 3.2. For the current comparison see ABC.md, claim/openai-abc,
+  claim/alpoge-abc-rationals and task/abc-integer-correspondence. Existence alone
+  gives no algorithm for C. The general record retains its own status.

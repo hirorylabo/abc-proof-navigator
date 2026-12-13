@@ -1,0 +1,34 @@
+id: formalization/iut-classical-abc-iff-finiteness
+claim: claim/iut-classical-abc-iff-finiteness
+repo: source/hirorylabo-iut-proof-explorer
+commit: e6f465051011b4cd93c0094abeaf7fa24314cc9c
+language: lean4
+toolchain: leanprover/lean4:v4.32.0
+library_pins:
+  mathlib: 81a5d257c8e410db227a6665ed08f64fea08e997
+files:
+  - Iut/Abc/Classical.lean
+  - Iut/Abc/FormalConjectures.lean
+declarations:
+  - Iut.classicalABC_iff_abc
+correspondence: faithful
+status:
+  formalization:
+    - value: statement-formalized
+      as_of: "2026-12-13"
+      target_version: e6f465051011b4cd93c0094abeaf7fa24314cc9c
+      checked_by: Codex, Navigator Phase 4
+      method: >-
+        Read the local propositions and theorem signature. Compared both files byte for byte
+        against the LANA baseline b4a9966ffe09b5019b57e05b2497972b22799e4a and upstream main
+        ad998c8cdf455058129a390f616bfb3db3854b63. Both comparisons matched.
+      evidence:
+        - source/hirorylabo-iut-proof-explorer
+        - source/lana-agents-iut
+      limits: >-
+        Correspondence concerns the two local propositions. No Lean build, axiom inspection
+        or semantic audit across repositories.
+notes: >-
+  FormalConjecturesABC.radical_eq and pairwise_coprime_iff compare the radical and
+  coprimality conventions. Iut.classicalABC_iff_ltConstantMul uses C+1 to pass from
+  the weak bound to a strict one. These names refer to the Explorer copy of LANA's code.

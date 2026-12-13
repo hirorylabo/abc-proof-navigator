@@ -1,0 +1,35 @@
+id: formalization/openai-abc
+claim: claim/openai-abc
+repo: source/openai-math
+commit: 0a7d702ba75db81ba09de7600adeefcd637588c1
+language: lean4
+toolchain: leanprover/lean4:v4.34.1
+library_pins:
+  mathlib: d13f23b723b8a846827a245b89c10fc7d3f11612
+files:
+  - lean/OAI/NumberTheory/ABC/Basic.lean
+  - lean/OAI/NumberTheory/ABC/Main.lean
+declarations:
+  - OAI.NumberTheory.ABC.abc
+correspondence: faithful
+status:
+  formalization:
+    - value: statement-formalized
+      as_of: "2026-12-13"
+      target_version: 0a7d702ba75db81ba09de7600adeefcd637588c1
+      checked_by: Codex, Navigator Phase 4
+      method: >-
+        Matched the literal signatures in ClassicalABC.lean lines 46–48 and Main.lean
+        lines 63–65, and the radical definitions at lines 35 and 12 of ClassicalABC.lean
+        and Basic.lean. Read the body in Main.lean lines 66–87.
+      evidence:
+        - source/openai-abc-challenge
+        - https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/ABC/Main.lean#L63-L87
+      limits: >-
+        Correspondence here concerns the named Comparator statement. No Lean build,
+        axiom check or semantic audit against the preprint by Navigator.
+notes: >-
+  For real ε > 0, the source applies the bound at ε/2 to strict exceptions R^(1+ε) < c.
+  This bounds R and then c, placing positive triples with a + b = c in a finite box.
+  See formalization/openai-abc-bound for the multiplier and formalization/openai-abc-quality
+  for the separate logarithmic condition.

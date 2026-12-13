@@ -14,7 +14,14 @@ tracks:
 origin: >-
   hirorylabo/iut-proof-explorer@e6f46505 Comparator/Challenge.lean, which copies ABC.abc and ABC.radical verbatim from this commit with their Apache-2.0 notice.
 retrieval:
-  status: unverified
+  status: verified
+  checked_on: "2026-12-13"
+  checked_by: Codex, Navigator Phase 4
+  note: >-
+    Unverified in Phase 1. Read the pinned GitHub raw file, lines 33, 57 and 62–84.
+    The three research statements have placeholder bodies. The file at main
+    e9d6584f46a23a9b04d3a5ad09071b6b5cc9f322 matched byte for byte. Compared
+    the quantifiers with the Explorer copy in source text, without running Lean.
 publication:
   - value: unknown
     as_of: "2026-12-06"

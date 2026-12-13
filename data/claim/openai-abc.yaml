@@ -1,0 +1,76 @@
+id: claim/openai-abc
+kind: claim
+title:
+  en: OpenAI's integer abc claim in the ClassicalABC finiteness form
+  ja: OpenAI の整数 abc に関する主張（ClassicalABC の有限例外形）
+statement:
+  text: >-
+    OpenAI states that for each real ε > 0, only finitely many admissible triples
+    satisfy R^(1+ε) < c, with R the product of the distinct prime factors of abc.
+  hypotheses:
+    - a, b and c are positive natural numbers with a + b = c.
+    - "The set {a, b, c} is pairwise coprime in the sense of Set.Pairwise Nat.Coprime."
+  quantifiers: "∀ ε : ℝ, 0 < ε → {admissible (a, b, c) with R^(1+ε) < c}.Finite"
+  constants: The finite-set statement gives neither a multiplier nor an algorithm to enumerate exceptions.
+stated_in:
+  - source: source/openai-abc-challenge
+    locator: ClassicalABC.lean lines 35 and 46–49, OAI.NumberTheory.ABC.abc.
+  - source: source/openai-math
+    locator: lean/OAI/NumberTheory/ABC/Basic.lean line 12 and Main.lean lines 63–87.
+formulations:
+  - label: Theorem A, explicit threshold
+    text: >-
+      For each real ε > 0 and each coprime positive integer sum a + b = c,
+      c ≤ max{T, R^(1+ε)}, where N = 1 + ⌈1/ε⌉, T = tow₆(10¹⁵ N),
+      tow₀(t) = t and towⱼ₊₁(t) = 2^towⱼ(t).
+    stated_in:
+      source: source/openai-abc-paper
+      locator: Page 1, Theorem A (1.1), and §13.2 on pp. 59–60.
+    comparison: >-
+      In prose, strict exceptions require c ≤ T. As R ≥ 1 and T ≥ 1, T also works as a
+      positive multiplier in claim/abc-conjecture. The paper claims computability of the
+      least multiplier for rational ε > 0 via a search up to B_ε, distinct from T.
+      The link between the paper's bounds and EffectiveABC.lean remains to be checked.
+  - label: Strict uniform bound
+    text: >-
+      For each real ε > 0 there exists a real K such that c < K R^(1+ε) for every
+      admissible triple. K is independent of the triple.
+    stated_in:
+      source: source/openai-abc-challenge
+      locator: ClassicalABC.lean lines 55–58, abc.variants.lt_constant_mul.
+    comparison: >-
+      Unlike the definition Conjecture in Basic.lean lines 16–19, this type omits an
+      explicit positivity conjunct and uses a strict inequality. The triple (1,1,2)
+      forces K > 0. Neither type asks for a computable K.
+  - label: Quality
+    text: >-
+      For each real ε > 0 there are finitely many admissible triples with
+      log(c) / log(R) > 1 + ε.
+    stated_in:
+      source: source/openai-abc-challenge
+      locator: ClassicalABC.lean lines 40 and 64–67, abc.variants.quality.
+    comparison: >-
+      The source uses the inclusion of these triples in the exceptional set for abc.
+      Since c ≥ 2 divides abc, R > 1 and the logarithmic denominator is positive.
+abc_formulation: claim/abc-finiteness
+tracks:
+  - track/ai-formalization
+status:
+  mathematical:
+    - value: proof-claimed
+      as_of: "2026-12-13"
+      target_version: 0a7d702ba75db81ba09de7600adeefcd637588c1
+      method: >-
+        Read OpenAI's Theorem A, the classical challenge and the three declarations in
+        Main.lean. Compared the displayed hypotheses, exponents and inequalities in prose.
+      checked_by: Codex, Navigator Phase 4
+      evidence:
+        - source/openai-abc-paper
+        - source/openai-abc-challenge
+        - source/openai-math
+      limits: >-
+        Author's claim. No independent mathematical assessment, Lean run or semantic audit here.
+notes: >-
+  See source/sutherland-abc-verification for external checks against the challenge statements.
+  Those checks do not establish correspondence to the preprint. Track the remaining comparison
+  in task/openai-abc-correspondence. The reference to claim/abc-finiteness carries no logical edge.

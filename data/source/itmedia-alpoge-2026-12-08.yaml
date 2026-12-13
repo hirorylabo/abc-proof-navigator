@@ -10,9 +10,13 @@ tracks:
 origin: Research note of 2026-12-08 (ai_formal_news.md, section 3); checked on 2026-12-08.
 retrieval:
   status: verified
-  checked_on: "2026-12-08"
-  checked_by: Claude (Opus 5.5), Navigator records session
-  note: >-
+  checked_on: "2026-12-13"
+  checked_by: Codex, Navigator Phase 4
+  note: |-
+    Reopened the Yahoo! distribution of the ITmedia NEWS article. Its attribution
+    and promise of later details agree with the post. It provides no integer formula.
+
+    Previous check, 2026-12-08, Claude (Opus 5.5), Navigator records session, verified.
     Read the page: an ITmedia NEWS article distributed on 2026-12-08 at 11:51 JST. The copy on
     ITmedia's own site was not opened.
 publication:

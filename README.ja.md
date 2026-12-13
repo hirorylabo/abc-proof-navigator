@@ -2,7 +2,7 @@
 
 日本語の本文と図は [README の日本語](README.md#日本語) にあります。
 
-[日本語はこちら](README.md#日本語) · [English](README.md)
+[整数 abc の比較表](ABC.md#整数-abc) · [日本語はこちら](README.md#日本語) · [English](README.md)
 
 <a id="contribute"></a>
 

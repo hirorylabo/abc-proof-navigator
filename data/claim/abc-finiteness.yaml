@@ -2,6 +2,7 @@ id: claim/abc-finiteness
 kind: conjecture
 title:
   en: The formal-conjectures finiteness formulation of abc
+  ja: formal-conjectures の ABC 予想の有限例外形
 statement:
   text: For every positive real ε, the set of triples of positive naturals a, b, c with a + b = c, pairwise
     coprimality of {a, b, c}, and rad(abc)^(1+ε) < c is finite.
@@ -24,3 +25,10 @@ status:
     method: Read the comparator target and its quantifiers.
     checked_by: Codex, Navigator Phase 2
     limits: The constant-bound formulation listed in the general abc record has not been compared here.
+notes: >-
+  2026-12-13 JST, Codex. Compared the text at source/formal-conjectures lines 62–66
+  with OAI.NumberTheory.ABC.abc (claim/openai-abc) and the body of _root_.ABC
+  at the Explorer pin. Each tests a strict excess for every positive real ε.
+  See ABC.md and task/abc-integer-correspondence. The abc_formulation link is a reference.
+  Iut.classicalABC_iff_abc concerns the local definitions. Iut.abc_of_cor312Variant
+  requires the open Iut.Cor312VariantHolds. No cross-project type check or audit.

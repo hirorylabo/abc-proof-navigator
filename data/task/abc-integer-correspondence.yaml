@@ -1,0 +1,41 @@
+id: task/abc-integer-correspondence
+title:
+  en: Check where the integer formulations need an argument to pass from one to another
+  ja: 整数版の定式化の違いを埋める論証を点検する
+tracks:
+  - track/ai-formalization
+targets:
+  - claim/abc-conjecture
+  - claim/abc-finiteness
+  - claim/iut-classical-abc-iff-finiteness
+  - claim/iut-variant-to-abc
+  - claim/openai-abc
+  - claim/alpoge-abc-rationals
+sources:
+  - source: source/formal-conjectures
+    locator: FormalConjectures/Wikipedia/ABC.lean, lines 33 and 57–84
+  - source: source/hirorylabo-iut-proof-explorer
+    locator: Iut/Abc/Classical.lean, Iut/Abc/FormalConjectures.lean and Comparator/Solution.lean
+  - source: source/openai-math
+    locator: lean/OAI/NumberTheory/ABC/Basic.lean and Main.lean
+  - source: source/alpoge-statements-only
+    locator: AbcInequalityRationals.lean, lines 15–49
+code:
+  - formalization/iut-classical-abc-iff-finiteness
+  - formalization/iut-variant-to-abc
+  - formalization/openai-abc
+  - formalization/openai-abc-bound
+barriers:
+  - A set can identify equal summands. Check coprimality via a and c.
+  - Existence, explicit thresholds and an algorithm for a least multiplier are different statements.
+  - A hypothesis on every initial theta datum cannot be recovered from the consequent.
+done_when: >-
+  A second reader checks the comparisons in ABC.md at the listed versions, annotating
+  each conversion with the exact local declaration or the remaining paper argument.
+  Include equality of summands, empty exceptional sets and the choice of n for a given
+  real ε. Preserve the open Cor312VariantHolds premise and record any disagreement.
+verify: >-
+  Compare both languages to the definitions and theorem signatures. Check whether
+  the positive multiplier and strict inequality need adjustment, and whether each
+  argument preserves effectivity. Record missing steps without adding logical edges.
+state: open

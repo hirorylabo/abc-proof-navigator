@@ -1,0 +1,42 @@
+id: task/openai-abc-correspondence
+title:
+  en: Compare the paper's threshold and search range with the EffectiveABC specification
+  ja: 論文の閾値・探索範囲と EffectiveABC の仕様を照合する
+tracks:
+  - track/ai-formalization
+targets:
+  - claim/openai-abc
+  - claim/abc-conjecture
+  - claim/abc-finiteness
+sources:
+  - source: source/openai-abc-paper
+    locator: December 11 edition, Theorem A (1.1) and §13.2, including B_ε on p. 60.
+  - source: source/openai-abc-challenge
+    locator: ClassicalABC.lean lines 35–67 and EffectiveABC.lean lines 18–103.
+  - source: source/openai-math
+    locator: lean/docs/383.md and lean/OAI/NumberTheory/ABC/ at 0a7d702ba75db81ba09de7600adeefcd637588c1.
+  - source: source/sutherland-abc-verification
+    locator: >-
+      ClassicalABC and EffectiveABC target lists, judge and standalone Comparator logs.
+      External checks against the challenges leave the paper correspondence open.
+code:
+  - formalization/openai-abc
+  - formalization/openai-abc-bound
+  - formalization/openai-abc-quality
+  - https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/ComparatorChallenges/EffectiveABC.lean#L18-L103
+barriers:
+  - >-
+    Theorem A uses a maximum. Effective.explicit_abc_bound uses a product with
+    cutoff δ = 3 ^ heightThreshold (δ / (1 + 2δ)).
+  - >-
+    The paper searches through c ≤ B_ε. Effective.cut uses c < cutoff ε.
+    Computation of the optimum requires distinguishing rational inputs from real increments.
+done_when: >-
+  A dated comparison cites the implementation lines for the threshold, strict cutoff and
+  rational optimum. It records which bounds and endpoint conventions yield each claimed
+  conclusion, with a derivation for each step or a precise gap.
+verify: >-
+  Re-read both specifications and the pinned declarations. Check the roles of ε and ε/2,
+  the baseline triple (1,1,2), and the distinction between exact q-th powers and dyadic
+  approximations for ε = p/q. Keep third-party logs separate from semantic conclusions.
+state: open

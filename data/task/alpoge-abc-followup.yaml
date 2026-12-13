@@ -1,0 +1,25 @@
+id: task/alpoge-abc-followup
+title:
+  en: Check for a dated successor to the three abc statements linked by Alpöge
+  ja: Alpöge 氏の abc 関連3命題に後続版があるか確認する
+tracks:
+  - track/ai-formalization
+targets:
+  - claim/alpoge-abc-rationals
+  - claim/abc-conjecture
+sources:
+  - source: source/x-alpoge-2026-12-07
+    locator: Item 1 and the link at the end of the post
+  - source: source/alpoge-statements-only
+    locator: AbcInequalityRationals.lean, AbcInequalityFields.lean and AbcInequalityRelative.lean
+barriers:
+  - A mutable archive URL identifies no Git revision. The three inspected bodies are placeholders.
+done_when: >-
+  Record where and when a successor or correction was sought. If one is found, pin it
+  separately and compare the integer exponent, multiplier, field degree, base-field terms
+  and the three proof slots. Otherwise record the scope of the unsuccessful search.
+verify: >-
+  Recompute the archive digest without executing its contents. Compare the three named
+  statement definitions and theorem bodies with the previous version, retaining both
+  sets of findings. Treat news coverage separately from material posted by the authors.
+state: open

@@ -1,0 +1,53 @@
+id: source/sutherland-abc-verification
+kind: website
+title: "The abc conjecture: verification status"
+authors:
+  - Andrew V. Sutherland
+locator:
+  url: https://math.mit.edu/~drew/abc/
+  version: "Page generated 2026-12-12 21:39 UTC for openai/math@0a7d702ba75db81ba09de7600adeefcd637588c1"
+dates:
+  published: "2026-12-12"
+tracks:
+  - track/ai-formalization
+origin: >-
+  External check linked from Andrew V. Sutherland's MIT page https://math.mit.edu/~drew/
+  under the December 12 entries. Attribution is to the report there.
+retrieval:
+  status: verified
+  checked_on: "2026-12-13"
+  checked_by: Codex, Navigator Phase 4
+  note: >-
+    Read the report (HTML SHA-256 9a99d88c6a84f723851caa3b18a62a9b8960e6d8f285287462e3f4ebdc63e07a)
+    and linked log excerpts over HTTPS. Compared the four Lean challenge files in logs/ byte for
+    byte with the pinned OpenAI files and checked their hashes against logs/challenge-files.sha256.
+    No exports downloaded, proof code executed or checks rerun.
+publication:
+  - value: unpublished
+    as_of: "2026-12-13"
+    target_version: "2026-12-12 21:39 UTC"
+    method: The verification page and its logs are a public web report outside the paper.
+    checked_by: Codex, Navigator Phase 4
+    evidence:
+      - https://math.mit.edu/~drew/abc/
+    limits: No assessment of peer review of the manuscript.
+notes: >-
+  External results for the challenge statements. logs/env.txt identifies the source and Lean
+  4.34.1, with Mathlib d13f23b7 on the page. logs/axioms.log lists propext, Classical.choice
+  and Quot.sound for all 11 targets including the three in logs/ClassicalABC.targets.txt.
+  The timeline summary says 10 of 11 at 19:10:45 UTC. Counting exact single-line lists
+  gives 10. Reading the bracketed entries across line breaks gives 11, as on the page.
+  The four-term entry wraps. The original counting method was not determined.
+  logs/replay-results.txt and logs/l4l-results.txt each have 1189 module successes across
+  the suite. Separately the lean4lean bundled with 4.36 could not read the 4.34 exports
+  (logs/timeline.txt and the four *.lean4lean.log files, unknown Decidable.intro).
+  For each of ClassicalABC, EffectiveABC and SharpHigherABC, logs/<name>.judge.log
+  (lake comparator, Lean 4.36.0) and logs/<name>.comparator-v4.34.0.log
+  (standalone leanprover/comparator on Lean 4.34.1) record exit 0.
+  Both corresponding MinimalFourTermException logs record exit 1 on
+  OAI.NumberTheory.Vojta.Unbounded.Four.Curve.instIsPrimePolyIdeal.
+  The report attributes this to different auxiliary proof terms for the same proposition
+  up to binder names (logs/comparator-mismatch.txt). Both con-leche and con-ron
+  statement comparisons accepted this pair. Comparator can stop at the first difference.
+  No conclusion here about correspondence with the paper, later versions or any IUT input.
+  See task/openai-abc-correspondence and the log links in ABC.md.
