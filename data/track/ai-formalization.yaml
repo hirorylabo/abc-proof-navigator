@@ -12,10 +12,18 @@ summary:
     Lean 4、Mathlib、Formal Conjectures。AI エージェントによる形式化・証明探索・独立監査を、全ルートに横断して扱う。
     数学的な研究ルートではなく、検証の手段。
 key_claims:
+  - claim/abc-conjecture
+  - claim/openai-abc
+  - claim/alpoge-abc-rationals
+  - claim/iut-classical-abc-iff-finiteness
+  - claim/iut-variant-to-abc
   - claim/abc-finiteness
   - claim/mason-stothers
   - claim/zhang-subexp-log-c
 open_tasks:
+  - task/abc-integer-correspondence
+  - task/openai-abc-correspondence
+  - task/alpoge-abc-followup
   - task/mathlib-polynomial-abc-audit
   - task/zhang-subexp-audit
   - task/bclt-lean-check
@@ -24,8 +32,17 @@ provenance: >-
   Records added on 2026-12-08 from the GitHub API, the Zenodo API, the X post's page metadata and two
   news pages, cross-checked with the research notes of 2026-12-08 in the owner's IUT project. The scope
   comes from ABC_PROOF_NAVIGATOR_MASTER_PLAN.md section 3 (2026-12-06).
-notes: >-
-  State as of 2026-12-08. Formal statements recorded: the formal-conjectures finiteness form of abc,
+  On 2026-12-13 JST Codex read the dated sources linked in ABC.md and compared definitions,
+  declarations and the external report at source/sutherland-abc-verification.
+notes: |-
+  2026-12-13. ABC.md compares the integer bound and finiteness forms across approaches.
+  The OpenAI preprint, challenge specifications and implementation are separate sources.
+  Sutherland reports checks against the challenge files. The Alpöge announcement now has
+  a retrieved statement archive with placeholders in the three abc files examined.
+  Explorer's local equivalence and its implication from Iut.Cor312VariantHolds are distinct.
+  The premise is open. Navigator made no Lean run or semantic audit.
+
+  Historical note. State as of 2026-12-08. Formal statements recorded: the formal-conjectures finiteness form of abc,
   Mathlib's Polynomial.abc and the Lean statement accompanying Zhang's preprint; none of them was built
   or audited by this project, so all are statement-formalized. Items dated 2026-11-01 or later: the post
   of Levent Alpöge on X (2026-12-07 23:21 UTC) announcing results that include abc over number fields,

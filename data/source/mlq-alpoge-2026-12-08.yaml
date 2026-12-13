@@ -10,10 +10,14 @@ tracks:
   - track/ai-formalization
 origin: Research note of 2026-12-08 (alpoge_announcement.md); checked on 2026-12-08.
 retrieval:
-  status: verified
-  checked_on: "2026-12-08"
-  checked_by: Claude (Opus 5.5), Navigator records session
-  note: >-
+  status: unreachable
+  checked_on: "2026-12-13"
+  checked_by: Codex, Navigator Phase 4
+  note: |-
+    The same URL returned HTTP 403. This check could not confirm the current article
+    or any revisions. The content description below comes from the earlier reading.
+
+    Previous check, 2026-12-08, Claude (Opus 5.5), Navigator records session, verified.
     Read the page: published 2026-12-08 03:14 (UTC−5); it links the post on X and adds no primary
     material.
 publication:

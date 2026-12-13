@@ -1,0 +1,37 @@
+id: source/openai-math
+kind: repository
+label: OpenAI mathematics release, family 383 integer abc implementation
+locator:
+  repo: openai/math
+  commit: 0a7d702ba75db81ba09de7600adeefcd637588c1
+  url: https://github.com/openai/math/tree/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/ABC
+  version: December 12, 2026 release
+license: Apache-2.0
+tracks:
+  - track/ai-formalization
+origin: >-
+  December 12 entry of https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/history.md
+  and the family 383 index in lean/docs/383.md.
+retrieval:
+  status: verified
+  checked_on: "2026-12-13"
+  checked_by: Codex, Navigator Phase 4
+  note: >-
+    GitHub API main matched the pin (merge on December 12 at 17:28 UTC, December 13 JST).
+    Compared the raw main and pinned history.md, read the December 12 entry, lean/docs/383.md,
+    Basic.lean and Main.lean in the linked directory, Rational/Reduction.lean and
+    FiniteObstruction.lean. Read lean/lean-toolchain, the Mathlib pin in lean/lake-manifest.json
+    and the license headers. No later edits appeared in the path histories of Basic and Main.
+publication:
+  - value: unknown
+    as_of: "2026-12-13"
+    target_version: 0a7d702ba75db81ba09de7600adeefcd637588c1
+    method: Inspected the repository release and file history for the code.
+    checked_by: Codex, Navigator Phase 4
+    evidence:
+      - https://github.com/openai/math/commit/0a7d702ba75db81ba09de7600adeefcd637588c1
+    limits: The manuscript has its own publication record. No editorial review of the code was assessed.
+notes: >-
+  Source reading in track H. Main.lean supplies bodies for the three targets in
+  source/openai-abc-challenge. This inspection did not follow the full import graph or run Lean.
+  The history entry also links Alpöge's X announcement and statement archive.

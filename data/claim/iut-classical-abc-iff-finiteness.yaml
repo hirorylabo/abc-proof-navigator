@@ -1,0 +1,46 @@
+id: claim/iut-classical-abc-iff-finiteness
+kind: theorem
+title:
+  en: The two integer abc formulations in IUT Proof Explorer
+  ja: IUT Proof Explorer における整数 abc の定数上界形と有限例外形の対応
+statement:
+  text: >-
+    Iut.ClassicalABC ↔ FormalConjecturesABC.abc. Write R for the product of distinct
+    primes dividing abc. The left side bounds c ≤ C · R^(1+ε) for coprime a and b.
+    The right side concerns triples with {a,b,c} pairwise coprime and R^(1+ε) < c.
+  hypotheses:
+    - Both sides concern positive natural numbers a, b, c with a+b=c. On the left c>0 follows from the sum.
+  quantifiers: >-
+    On the left, for every real ε > 0 there exists a real C for all such triples.
+    On the right, for every real ε > 0 the set of exceptional triples is finite.
+  constants: >-
+    C depends on ε. The binder omits positivity, which follows by testing (1,1,2).
+    The declaration supplies no algorithm for C.
+stated_in:
+  - source: source/hirorylabo-iut-proof-explorer
+    locator: Iut/Abc/Classical.lean lines 38–40 and Iut/Abc/FormalConjectures.lean lines 56–71, 94–118 and 164–217.
+  - source: source/lana-agents-iut
+    locator: Iut/Abc/FormalConjectures.lean lines 164–217 at the upstream baseline.
+abc_formulation: claim/abc-finiteness
+tracks:
+  - track/ai-formalization
+status:
+  mathematical:
+    - value: partial-result
+      as_of: "2026-12-13"
+      target_version: e6f465051011b4cd93c0094abeaf7fa24314cc9c
+      checked_by: Codex, Navigator Phase 4
+      method: >-
+        Read the definitions and both directions of the declaration in the public snapshot.
+        For ε/2 the bound confines the exceptions for ε to a finite box. Conversely, an
+        upper bound M for their c coordinates gives C = max(1,M).
+      evidence:
+        - formalization/iut-classical-abc-iff-finiteness
+        - source/hirorylabo-iut-proof-explorer
+      limits: >-
+        This compares two propositions within one source tree. It establishes neither
+        side in isolation and does not assume or discharge Iut.Cor312VariantHolds.
+notes: >-
+  Compare claim/abc-conjecture for the explicit positive constant. The separate implication
+  in claim/iut-variant-to-abc assumes Iut.Cor312VariantHolds and concludes _root_.ABC.
+  See task/abc-integer-correspondence for the comparison across projects.

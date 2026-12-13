@@ -1,0 +1,40 @@
+id: source/openai-abc-challenge
+kind: other
+label: OpenAI family 383, ClassicalABC Comparator specification
+locator:
+  url: https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/ComparatorChallenges/ClassicalABC.lean#L35-L67
+  commit: 0a7d702ba75db81ba09de7600adeefcd637588c1
+  version: December 12, 2026 release
+license: Apache-2.0
+tracks:
+  - track/ai-formalization
+origin: https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/383.md#comparator-links
+retrieval:
+  status: verified
+  checked_on: "2026-12-13"
+  checked_by: Codex, Navigator Phase 4
+  note: >-
+    Read lean/docs/383.md and ClassicalABC.lean. Also read EffectiveABC.lean,
+    SharpHigherABC.lean and Smallest, CanCompute and the final target in MinimalFourTermException.lean.
+    Compared all four raw challenge files with the corresponding files in the external
+    verification logs byte for byte. They matched. The GitHub path histories for 383.md
+    and ClassicalABC.lean showed no subsequent edits.
+publication:
+  - value: unknown
+    as_of: "2026-12-13"
+    target_version: 0a7d702ba75db81ba09de7600adeefcd637588c1
+    method: Read the public challenge files and family index as specifications.
+    checked_by: Codex, Navigator Phase 4
+    evidence:
+      - https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/383.md
+    limits: No separate publication assessment for the specifications.
+notes: >-
+  ClassicalABC.lean credits the Formal Conjectures Authors and identifies modifications.
+  Its three theorem bodies are placeholders. For the implementations see source/openai-math.
+  EffectiveABC.lean lines 18–103 specify an explicit multiplier, cutoff, attainment and
+  primitive recursive computations at positive rational increments. SharpHigherABC.lean
+  lines 50–63 concern nonzero entries of zero-sum tuples over number fields with bounded
+  relative degree of coordinate ratios, outside a hypersurface (P = 1 for triples).
+  MinimalFourTermException.lean lines 325–379 distinguish minimality at real coefficients
+  greater than one from computation of curve equations at rational ones. These additional
+  specifications were not compared to their full implementations here.

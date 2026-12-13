@@ -1,0 +1,46 @@
+id: claim/alpoge-abc-rationals
+kind: claim
+title:
+  en: Explicit integer bound in the statements linked by Levent Alpöge
+  ja: Levent Alpöge 氏が公開した命題集の整数版の明示上界
+statement:
+  text: >-
+    For each natural n, put ε = 1/(n+1) and K = tower 3 (12*n+90).
+    Then c ≤ K · rad(abc)^(1+ε), where rad multiplies distinct prime divisors.
+  hypotheses:
+    - a, b and c are natural numbers with 0 < a and 0 < b.
+    - Nat.Coprime a b and a + b = c. The sum ensures 0 < c.
+  quantifiers: For every n in ℕ including zero, for all such triples.
+  constants: >-
+    K is a positive integer computed from n alone. Start with 12*n+90 and apply x ↦ 2^x
+    three times. No optimality requirement for this multiplier.
+stated_in:
+  - source: source/alpoge-statements-only
+    locator: >-
+      statements_only/AbcInequalityRationals.lean, AbcInequalityRationals.AbcStatement
+      definitions naturalRadical and NaturalInequalityAt (15–18), tower (28–30),
+      AbcInequality (40), then Statement and theorem statement (46–49).
+abc_formulation: claim/abc-conjecture
+tracks:
+  - track/ai-formalization
+status:
+  mathematical:
+    - value: proof-claimed
+      as_of: "2026-12-13"
+      target_version: "SHA-256 8320c39d8c43ba74d4ba5d3b2e3bb87a6340764d1c2e5d923d3f99f848636796"
+      method: >-
+        Read item 1 and the archive link in the announcement by Levent Alpöge about his
+        work with an unnamed collaborator using Claude. Read the integer formula from
+        the linked statement file. The post itself names abc over number fields.
+      checked_by: Codex, Navigator Phase 4
+      evidence:
+        - source/x-alpoge-2026-12-07
+        - source/alpoge-statements-only
+      limits: >-
+        Attribution to the researchers. The integer theorem body is a placeholder.
+        No assessment of a completed argument or attribution to Anthropic as publisher.
+notes: >-
+  No finite exceptional set or arbitrary real increment appears in this type.
+  In prose, given ε > 0, choose n with 1/(n+1) ≤ ε and use rad(abc) ≥ 2.
+  This observation does not verify the claimed input. Compare the separate field and
+  relative statements in the source notes. See ABC.md and task/alpoge-abc-followup.

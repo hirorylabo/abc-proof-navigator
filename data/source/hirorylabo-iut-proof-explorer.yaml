@@ -24,3 +24,12 @@ publication:
     as_of: "2026-12-06"
     method: Repository inspection covered source and provenance. Publication of individual results was not assessed.
     checked_by: Codex, Navigator Phase 2
+notes: >-
+  2026-12-13 JST, Codex, Navigator Phase 4. Checked public visibility with the GitHub API
+  and inspected this pin in a fresh clone. Public main c3a087a137b9af719608b4cd48e5643085a8b272
+  changes three documentation files since the pin. Compared the two integer definitions,
+  the local equivalence, the conditional comparator signature and Problem 8(c) by reading
+  the sources listed in ABC.md. The LANA base b4a9966ffe09b5019b57e05b2497972b22799e4a
+  and upstream ad998c8cdf455058129a390f616bfb3db3854b63 matched the pin byte for byte
+  in Iut/Abc/Classical.lean, Iut/Abc/FormalConjectures.lean, Comparator/Solution.lean
+  and Iut/Concrete/ThetaRegion.lean. This comparison does not cover all upstream changes.

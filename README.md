@@ -6,6 +6,8 @@
 
 Start with the [constant-bound formulation](data/claim/abc-conjecture.yaml) and the [finite-exceptional-set formulation](data/claim/abc-finiteness.yaml). The index keeps them separate. In the IUT track, [the conditional implication](data/dependency/iut-variant-implies-abc-finiteness.yaml) assumes a variant of Corollary 3.12 and leads to the finiteness formulation. The premise remains open. This project makes no claim to have settled abc or verified IUT.
 
+**[Compare the integer abc statements](ABC.md#integer-abc)** · Follow OpenAI's finite-exception declaration to the external checks, inspect the explicit constant published by Alpöge after his joint work using Claude, and locate the open IUT premise.
+
 ## At a glance
 
 The YAML files under [data/](data/) are the authority for every count and arrow below. A figure repeats those records. It does not add a mathematical conclusion. Read [RESEARCH_POLICY.md](RESEARCH_POLICY.md) before treating a status as anything else.
@@ -16,13 +18,13 @@ The YAML files under [data/](data/) are the authority for every count and arrow 
 flowchart TB
   subgraph records ["Records under data"]
     Track["track · 8"]
-    Claim["claim · 32"]
-    Source["source · 94"]
+    Claim["claim · 35"]
+    Source["source · 99"]
     Dep["dependency · 6"]
-    Form["formalization · 19 · all statement-formalized"]
+    Form["formalization · 23 · statement-formalized"]
     Audit["audit · 0"]
-    Task["task · 13 · state open"]
-    Attempt["attempt · 5 · outcome failed"]
+    Task["task · 16 · open"]
+    Attempt["attempt · 5 · failed"]
   end
   Track -->|"field key_claims"| Claim
   Track -->|"field open_tasks"| Task
@@ -33,14 +35,14 @@ flowchart TB
   Form -->|"fields repo and commit"| Source
   Task -->|"field targets"| Claim
   Attempt -->|"field task"| Task
-  Audit -.->|"schema target is a formalization · no record is stored"| Form
+  Audit -.->|"schema target is a formalization"| Form
 ```
 
 A track is a way in, not a claim that the area is a complete route to abc. Claims name a statement and a mathematical status. Sources name a paper, repository, or page, with a retrieval status of their own. A dependency is a typed edge. A formalization points at a claim and at a pinned commit. An audit would record a run against a formalization. This repository has no audit file. Tasks are bounded pieces of work. Attempts record what was tried, including failures. The contracts are [schemas/](schemas/).
 
 ### How this repository sits next to IUT Proof Explorer
 
-The pinned snapshot is commit `e6f465051011b4cd93c0094abeaf7fa24314cc9c` of [hirorylabo/iut-proof-explorer](https://github.com/hirorylabo/iut-proof-explorer/tree/e6f465051011b4cd93c0094abeaf7fa24314cc9c). The source record is [source/hirorylabo-iut-proof-explorer](data/source/hirorylabo-iut-proof-explorer.yaml). Its retrieval status is `verified` as of 2026-12-12. That check inspected the snapshot. It is not a mathematical audit.
+The pinned snapshot is commit `e6f465051011b4cd93c0094abeaf7fa24314cc9c` of [hirorylabo/iut-proof-explorer](https://github.com/hirorylabo/iut-proof-explorer/tree/e6f465051011b4cd93c0094abeaf7fa24314cc9c). The source record is [source/hirorylabo-iut-proof-explorer](data/source/hirorylabo-iut-proof-explorer.yaml). The record preserves the 12 December snapshot inspection and the 13 December public source comparison. Retrieval is separate from mathematical review.
 
 ```mermaid
 flowchart TB
@@ -48,9 +50,9 @@ flowchart TB
   Explorer["hirorylabo/iut-proof-explorer · e6f4650"]
   Nav["abc-proof-navigator · this repository"]
   Src["source/hirorylabo-iut-proof-explorer · retrieval verified"]
-  Reg["prior-art/registry.tsv · 68 rows at that commit"]
+  Reg["prior-art/registry.tsv · 68 rows at the pin"]
   Imp["scripts/import_iut_registry.py · offline git show"]
-  Forms["17 formalization records · statement-formalized"]
+  Forms["formalization · 18 · statement-formalized"]
   Snap["scripts/check_iut_snapshot.py · optional · not part of check.sh"]
   Lana -->|"pinned baseline · this repository records no fork"| Explorer
   Explorer -->|"locator commit"| Src
@@ -65,9 +67,9 @@ flowchart TB
   Explorer -.->|"PROJECT_CONTEXT · December 12 README links back · no dependency on Navigator"| Nav
 ```
 
-[lana-agents/iut at `b4a9966ffe09b5019b57e05b2497972b22799e4a`](https://github.com/lana-agents/iut/tree/b4a9966ffe09b5019b57e05b2497972b22799e4a) is the public baseline named in the [IUT guide](IUT.md). Navigator does not copy Lean sources. Seventeen formalization records use that explorer repository and that commit. Sixteen have `correspondence: model-choice`. [formalization/iut-theorem110](data/formalization/iut-theorem110.yaml) has `correspondence: unknown`. The other two formalizations are [Mathlib's Polynomial.abc](data/formalization/mathlib-polynomial-abc.yaml) and [the Zhang Lean statement](data/formalization/zhang-subexp-lean.yaml), both `correspondence: faithful` and both `statement-formalized`. None of the 19 is recorded as kernel-checked.
+[lana-agents/iut at `b4a9966ffe09b5019b57e05b2497972b22799e4a`](https://github.com/lana-agents/iut/tree/b4a9966ffe09b5019b57e05b2497972b22799e4a) is the public baseline named in the [IUT guide](IUT.md). Navigator does not copy Lean sources. The diagram counts formalizations at the Explorer pin, including the [comparison of two local formulations](data/formalization/iut-classical-abc-iff-finiteness.yaml). Read each record's `correspondence` with its stated scope. The other records cover [OpenAI](data/claim/openai-abc.yaml), [Mathlib's Polynomial.abc](data/formalization/mathlib-polynomial-abc.yaml) and [Zhang](data/formalization/zhang-subexp-lean.yaml).
 
-Sixty-eight source records carry a `registry` block taken from `prior-art/registry.tsv` at the same commit. The importer reads that committed TSV with `git show`. On a source that already exists, it adds the `registry` field and leaves `retrieval.status` unchanged. A source created from a new row starts at `retrieval.status: unverified`. A registry block keeps another project's review history. Navigator retrieval is a separate field. A row that disappears from a later snapshot keeps its previous pin here until a reviewer decides what to do with it.
+The importer reads `prior-art/registry.tsv` from that commit with `git show`. On a source that already exists, it adds the `registry` field and leaves `retrieval.status` unchanged. A source created from a new row starts at `retrieval.status: unverified`. A registry block keeps another project's review history. Navigator retrieval is a separate field. A row that disappears from a later snapshot keeps its previous pin here until a reviewer decides what to do with it.
 
 The optional comparison is not part of `./scripts/check.sh`. From a Navigator checkout, after the [Python setup](#check-the-data), with a sibling checkout that contains the pinned commit:
 
@@ -77,54 +79,74 @@ python3 scripts/check_iut_snapshot.py ../iut-proof-explorer
 
 The script checks the registry, revision, toolchain, library pins, declaration spellings, and attempt references. It does not establish types or logical dependencies. Details and the Lean inspection commands are in [IUT.md](IUT.md#compare-two-checkouts).
 
-### Tracks, status counts, and the six dependency records
+### Tracks, statuses and dependencies
 
-Claims and tasks may list more than one track, so the numbers in the table are membership counts, not a partition of the 32 claims or the 13 tasks. Five claims list two tracks: [abc-finiteness](data/claim/abc-finiteness.yaml) lists A and H, [mason-stothers](data/claim/mason-stothers.yaml) lists G and H, [pasten-invent-subexp-abc](data/claim/pasten-invent-subexp-abc.yaml) and [pasten-2612-02284-loglog](data/claim/pasten-2612-02284-loglog.yaml) list C and D, and [zhang-subexp-log-c](data/claim/zhang-subexp-log-c.yaml) lists D and H. [claim/abc-conjecture](data/claim/abc-conjecture.yaml) lists no track. Track A’s `key_claims` list has 19 entries. Three further claims also list `track/iut`: [iut-all-complex-hull-defect](data/claim/iut-all-complex-hull-defect.yaml), [iut-galois-packet-index](data/claim/iut-galois-packet-index.yaml), and [iut-packet-shell-additivity](data/claim/iut-packet-shell-additivity.yaml). Track H is cross-cutting. Every claim and task that lists H also lists another track. Track B has `data_status: stub` and no claim record.
+The table counts membership via `tracks`. A claim or task can belong to several tracks. The [common bound](data/claim/abc-conjecture.yaml) has no track tag. H includes both shared records and comparisons specific to H. The [H index](data/track/ai-formalization.yaml) also points to related claims from elsewhere.
 
 | Track | `data_status` | Claims that list the track | Open tasks that list the track |
 |---|---|---:|---:|
 | A · IUT / LANA | `seeded` | 22 | 8 |
-| B · Joshi / Arithmetic Teichmüller Spaces | `stub` | 0 | 0 |
-| C · Pasten / Shimura curves | `seeded` | 3 | 1 |
-| D · Transcendence theory | `seeded` | 5 | 1 |
+| B · Kirti Joshi / Arithmetic Teichmüller Spaces | `stub` | 0 | 0 |
+| C · Héctor Pasten / Shimura curves | `seeded` | 3 | 1 |
+| D · Transcendence theory (Baker, Stewart–Yu, Zhang) | `seeded` | 5 | 1 |
 | E · Analytic number theory | `seeded` | 1 | 1 |
 | F · Vojta / Diophantine geometry | `seeded` | 1 | 1 |
 | G · Function field analogues | `seeded` | 1 | 1 |
-| H · AI-assisted formal mathematics, cross-cutting | `seeded` | 3 | 3 |
+| H · AI-assisted formal mathematics (cross-cutting) | `seeded` | 6 | 6 |
 
-Each claim stores a list of dated mathematical assertions. The status table below uses the assertion that has no `until` date. [claim/iut-ism-factor-transport](data/claim/iut-ism-factor-transport.yaml) also has an older `conjecture` assertion with `until: 2026-12-11`, which is not counted again. These 32 current values are not a measure of progress.
+Count each record once per current value, ignoring assertions with `until`. Different current statuses may coexist. [One case with history](data/claim/iut-ism-factor-transport.yaml) illustrates why rows of assertions cannot simply be counted. Publication and retrieval describe sources. Mathematical status describes claims.
 
-| Current mathematical status | Claims |
-|---|---|
-| `conjecture` | 9 |
-| `partial-result` | 13 |
-| `conditional-result` | 7 |
-| `proof-claimed` | 2 |
-| `established-theorem` | 1 |
+| Axis | Current status | Records |
+|---|---|---:|
+| `mathematical` | `conditional-result` | 7 |
+| `mathematical` | `conjecture` | 9 |
+| `mathematical` | `established-theorem` | 1 |
+| `mathematical` | `partial-result` | 14 |
+| `mathematical` | `proof-claimed` | 4 |
+| `publication` | `peer-reviewed` | 8 |
+| `publication` | `preprint` | 10 |
+| `publication` | `unknown` | 77 |
+| `publication` | `unpublished` | 8 |
+| `retrieval` | `unreachable` | 1 |
+| `retrieval` | `unverified` | 76 |
+| `retrieval` | `verified` | 22 |
+| `formalization` | `statement-formalized` | 23 |
 
-The two `proof-claimed` records are [Pasten's arXiv:2612.02284 statement, as claimed by the author](data/claim/pasten-2612-02284-loglog.yaml) and [Zhang's statement, as claimed by the author](data/claim/zhang-subexp-log-c.yaml). Each record says that it reports the author's statement and does not assert it. The `established-theorem` value is [Mason–Stothers for polynomials](data/claim/mason-stothers.yaml). Seven claims are `conditional-result`. The figure shows dependency edges only. It does not draw the other claims.
+`proof-claimed` attributes a result to the authors. See [OpenAI](data/claim/openai-abc.yaml), [Alpöge and collaborator](data/claim/alpoge-abc-rationals.yaml), [Pasten](data/claim/pasten-2612-02284-loglog.yaml) and [Zhang](data/claim/zhang-subexp-log-c.yaml). The [Mason–Stothers theorem](data/claim/mason-stothers.yaml) concerns polynomials.
 
-Arrow direction follows each dependency record, from `from` to `to`. A solid arrow is one of the six dependency records. The dotted arrow is the `abc_formulation` field on the finiteness claim. That field is not a dependency, and the two formulations are not recorded as equivalent. [The comparison note](data/claim/abc-conjecture.yaml) says they have not been compared here. Twenty-three claims appear in no dependency record. Among them are [Stewart–Tijdeman 1986](data/claim/stewart-tijdeman-1986.yaml), [Stewart–Yu 2001](data/claim/stewart-yu-2001.yaml), and [the BCLT counting bounds](data/claim/bclt-exceptional-set.yaml).
+Solid arrows follow `dependency` records from `from` to `to`. Read the kind on each edge. Dotted `abc_formulation` arrows are references. The [comparison](ABC.md#integer-abc) adds no logical edges. In particular, `Iut.Cor312VariantHolds → _root_.ABC` has an open premise.
+
+<!-- data:dependencies -->
 
 ```mermaid
 flowchart TB
-  COR["claim/iut-cor312-variant · conjecture"]
-  FIN["claim/abc-finiteness · conjecture"]
-  ABC["claim/abc-conjecture · conjecture"]
-  VOJ["claim/vojta-truncated-conjecture · conjecture"]
-  MS["claim/mason-stothers · established-theorem"]
-  SHIM["claim/pasten-shimura-valuation-product · partial-result"]
-  INV["claim/pasten-invent-subexp-abc · partial-result"]
-  LOG["claim/pasten-2612-02284-loglog · proof-claimed"]
-  ZH["claim/zhang-subexp-log-c · proof-claimed"]
-  COR -->|"conditionally-implies · basis claimed"| FIN
-  FIN -.->|"field abc_formulation · not recorded as equivalent"| ABC
-  VOJ -->|"implies · basis established"| ABC
-  MS -->|"analogue · not a logical derivation"| ABC
-  INV -->|"uses · basis claimed"| SHIM
-  LOG -->|"uses · basis claimed"| SHIM
-  LOG -->|"related · not a logical edge"| ZH
+  C0["claim/abc-conjecture · conjecture"]
+  C1["claim/abc-finiteness · conjecture"]
+  C2["claim/alpoge-abc-rationals · proof-claimed"]
+  C3["claim/iut-classical-abc-iff-finiteness · partial-result"]
+  C4["claim/iut-cor312-variant · conjecture"]
+  C5["claim/iut-variant-to-abc · conditional-result"]
+  C6["claim/mason-stothers · established-theorem"]
+  C7["claim/openai-abc · proof-claimed"]
+  C8["claim/pasten-2612-02284-loglog · proof-claimed"]
+  C9["claim/pasten-invent-subexp-abc · partial-result"]
+  C10["claim/pasten-shimura-valuation-product · partial-result"]
+  C11["claim/vojta-truncated-conjecture · conjecture"]
+  C12["claim/zhang-subexp-log-c · proof-claimed"]
+  C4 -->|"conditionally-implies · basis claimed"| C1
+  C6 -->|"analogue"| C0
+  C8 -->|"related"| C12
+  C8 -->|"uses · basis claimed"| C10
+  C9 -->|"uses · basis claimed"| C10
+  C11 -->|"implies · basis established"| C0
+  C1 -.->|"abc_formulation · reference"| C0
+  C2 -.->|"abc_formulation · reference"| C0
+  C3 -.->|"abc_formulation · reference"| C1
+  C5 -.->|"abc_formulation · reference"| C1
+  C7 -.->|"abc_formulation · reference"| C1
 ```
+
+<!-- /data:dependencies -->
 
 - [dependency/iut-variant-implies-abc-finiteness](data/dependency/iut-variant-implies-abc-finiteness.yaml). Kind `conditionally-implies`, basis `claimed`. The condition is that the concrete variant inequality holds for every `Iut.InitialThetaData.{0}`. The premise remains open. The same implication is also stored as [claim/iut-variant-to-abc](data/claim/iut-variant-to-abc.yaml), status `conditional-result`, with [formalization/iut-variant-to-abc](data/formalization/iut-variant-to-abc.yaml) at `statement-formalized`. That pair is not a second dependency edge. A kernel audit has not been entered.
 - [dependency/vojta-truncated-implies-abc](data/dependency/vojta-truncated-implies-abc.yaml). Kind `implies`, basis `established`, for the projective line with divisor [0] + [1] + [infinity]. The record's notes say the step from Pasten's formulation (1.3) to `claim/abc-conjecture` was not re-derived here. [task/vojta-p1](data/task/vojta-p1.yaml) is open.
@@ -156,7 +178,7 @@ flowchart TD
 
 ## Explore the eight tracks
 
-**December 12 beta snapshot.** Seven tracks contain research records. Track B has a scope description pending review. H covers tools and verification across the mathematical tracks.
+**13 December 2026 JST.** Tracks A and C–H contain research records. Track B has a scope description pending review. H covers tools and verification across the mathematical tracks.
 
 | Track | Read a record | Investigate |
 |---|---|---|
@@ -167,11 +189,15 @@ flowchart TD
 | [E · Analytic number theory](data/track/analytic.yaml) | [Counting exceptional triples](data/claim/bclt-exceptional-set.yaml) | [Locate the version checked in Lean](data/task/bclt-lean-check.yaml) |
 | [F · Diophantine geometry](data/track/vojta.yaml) | [Vojta's conjecture](data/claim/vojta-truncated-conjecture.yaml) | [Trace the deduction on the projective line](data/task/vojta-p1.yaml) |
 | [G · Function field analogues](data/track/function-field.yaml) | [Mason–Stothers for polynomials](data/claim/mason-stothers.yaml) | [Inspect Mathlib's Polynomial.abc](data/task/mathlib-polynomial-abc-audit.yaml) |
-| [H · AI-assisted formal mathematics](data/track/ai-formalization.yaml) | [Formal statements](data/formalization/) | [Review a past attempt before starting](data/attempt/) |
+| [H · AI-assisted formal mathematics](data/track/ai-formalization.yaml) | [Integer abc comparison](ABC.md#integer-abc) | [Check the conversions](data/task/abc-integer-correspondence.yaml) |
 
-There are **32 claims, 94 sources, 6 dependencies, 19 formalization records, 13 open tasks and 5 recorded attempts**. Of the sources, 77 await direct verification. The other 17 have `retrieval.status: verified`. A registry entry preserves another project's review history. Navigator records its own retrieval separately.
+<!-- data:summary -->
 
-All formalizations are indexed at `statement-formalized`. That label covers both theorem statements and open propositions. Navigator has **zero independent audit records**. Read the [evidence policy](RESEARCH_POLICY.md) before interpreting a status. This independent project has no affiliation with LANA or the authors it indexes.
+35 claims, 99 sources, 6 dependencies, 23 formalization records, 16 open tasks and 5 attempts. Navigator has **0 audit records**.
+
+<!-- /data:summary -->
+
+The [external report](data/source/sutherland-abc-verification.yaml) covers specific challenge files. The status `statement-formalized` includes theorem signatures and open propositions. [How to read the evidence](RESEARCH_POLICY.md). This independent project has no affiliation with LANA or the authors it indexes.
 
 ## Check the data
 
@@ -183,6 +209,8 @@ python3 -m venv .venv
 python3 -m pip install -r requirements.txt
 ./scripts/check.sh
 ```
+
+When the data change, run `python3 scripts/update_readme.py` to refresh the tables, diagrams and GitHub copy before running the checks.
 
 This checks the records, evidence rules, local links and tests. External sources require separate review. For the optional offline comparison with the pinned [IUT Proof Explorer snapshot](https://github.com/hirorylabo/iut-proof-explorer/tree/e6f465051011b4cd93c0094abeaf7fa24314cc9c), see [the IUT guide](IUT.md#compare-two-checkouts). Navigator uses SHA-256 Git objects. Use Git 2.30 or later to clone it, or unpack the source archive.
 
@@ -272,6 +300,8 @@ Third-party works retain their own licenses. See [attribution](NOTICE). To cite 
 
 まず、ABC 予想を[定数を使って述べる形](data/claim/abc-conjecture.yaml)と[例外が有限個だと述べる形](data/claim/abc-finiteness.yaml)を読み比べてください。IUT 分野で収録した[条件付きの含意](data/dependency/iut-variant-implies-abc-finiteness.yaml)は、系 3.12 の変種を仮定して、後者を導くものです。仮定は未解決です。IUT 全体の検証や ABC 予想の解決を報告するものではありません。
 
+**[整数 abc の比較表を開く](ABC.md#整数-abc)** · OpenAI の有限例外形から外部の検査ログへ進み、Alpöge 氏らが Claude を利用して発表した命題の定数と、IUT 側に残る前提を確かめられます。
+
 ### 記録のつながり
 
 図の根拠は [data/](data/) の YAML です。図は記録にある件数と関係だけを描きます。記録にない結論は足しません。状態の読み方は [研究方針](RESEARCH_POLICY.md) にあります。
@@ -280,13 +310,13 @@ Third-party works retain their own licenses. See [attribution](NOTICE). To cite 
 flowchart TB
   subgraph records ["data 配下の記録"]
     Track["track · 8 件"]
-    Claim["claim · 32 件"]
-    Source["source · 94 件"]
+    Claim["claim · 35 件"]
+    Source["source · 99 件"]
     Dep["dependency · 6 件"]
-    Form["formalization · 19 件 · すべて statement-formalized"]
+    Form["formalization · 23 件 · statement-formalized"]
     Audit["audit · 0 件"]
-    Task["task · 13 件 · state open"]
-    Attempt["attempt · 5 件 · outcome failed"]
+    Task["task · 16 件 · open"]
+    Attempt["attempt · 5 件 · failed"]
   end
   Track -->|"項目 key_claims"| Claim
   Track -->|"項目 open_tasks"| Task
@@ -297,14 +327,14 @@ flowchart TB
   Form -->|"項目 repo と commit"| Source
   Task -->|"項目 targets"| Claim
   Attempt -->|"項目 task"| Task
-  Audit -.->|"スキーマ上の対象は formalization · 記録は無い"| Form
+  Audit -.->|"スキーマ上の対象は formalization"| Form
 ```
 
 track は入り口であり、その分野だけで ABC 予想に至る、という主張ではありません。claim は命題と数学的状態です。source は論文、リポジトリ、またはページで、取得の状態は別に持ちます。dependency は型の付いた辺です。formalization は命題と、固定したコミットを指します。audit は形式化に対する実行の記録になる想定です。このリポジトリに audit のファイルはありません。task は区切られた作業、attempt は試行の記録で、失敗も含みます。形は [schemas/](schemas/) にあります。
 
 ### IUT Proof Explorer との関係
 
-固定しているスナップショットは [hirorylabo/iut-proof-explorer](https://github.com/hirorylabo/iut-proof-explorer/tree/e6f465051011b4cd93c0094abeaf7fa24314cc9c) のコミット `e6f465051011b4cd93c0094abeaf7fa24314cc9c` です。出典記録は [source/hirorylabo-iut-proof-explorer](data/source/hirorylabo-iut-proof-explorer.yaml) で、retrieval は 2026-12-12 時点の `verified` です。これはスナップショットを見た記録であり、数学的な監査ではありません。
+固定しているスナップショットは [hirorylabo/iut-proof-explorer](https://github.com/hirorylabo/iut-proof-explorer/tree/e6f465051011b4cd93c0094abeaf7fa24314cc9c) のコミット `e6f465051011b4cd93c0094abeaf7fa24314cc9c` です。出典記録は [source/hirorylabo-iut-proof-explorer](data/source/hirorylabo-iut-proof-explorer.yaml) に12月12日の配布版の確認と13日の公開原典の照合を残しています。取得と数学的な監査は別に扱います。
 
 ```mermaid
 flowchart TB
@@ -312,9 +342,9 @@ flowchart TB
   Explorer["hirorylabo/iut-proof-explorer · e6f4650"]
   Nav["abc-proof-navigator · このリポジトリ"]
   Src["source/hirorylabo-iut-proof-explorer · retrieval verified"]
-  Reg["prior-art/registry.tsv · そのコミットの 68 行"]
+  Reg["prior-art/registry.tsv · 固定版の 68 行"]
   Imp["scripts/import_iut_registry.py · オフラインの git show"]
-  Forms["formalization 17 件 · statement-formalized"]
+  Forms["formalization · 18 件 · statement-formalized"]
   Snap["scripts/check_iut_snapshot.py · 任意 · check.sh の外"]
   Lana -->|"固定した基線 · このリポジトリはフォークを記録していない"| Explorer
   Explorer -->|"locator の commit"| Src
@@ -329,9 +359,9 @@ flowchart TB
   Explorer -.->|"PROJECT_CONTEXT の記録 · 12月12日の README から戻るリンク · Navigator には依存しない"| Nav
 ```
 
-[lana-agents/iut の `b4a9966ffe09b5019b57e05b2497972b22799e4a`](https://github.com/lana-agents/iut/tree/b4a9966ffe09b5019b57e05b2497972b22799e4a) は、[IUT の読み方](IUT.md) が指す公開の基線です。Navigator は Lean のソースをコピーしません。formalization 17 件がそのリポジトリとそのコミットを指します。16 件は `correspondence: model-choice` です。[formalization/iut-theorem110](data/formalization/iut-theorem110.yaml) は `correspondence: unknown` です。残る 2 件は [Mathlib の Polynomial.abc](data/formalization/mathlib-polynomial-abc.yaml) と [Zhang の Lean の記述](data/formalization/zhang-subexp-lean.yaml) で、どちらも `correspondence: faithful` かつ `statement-formalized` です。19 件とも kernel-checked とは記録されていません。
+[lana-agents/iut の `b4a9966ffe09b5019b57e05b2497972b22799e4a`](https://github.com/lana-agents/iut/tree/b4a9966ffe09b5019b57e05b2497972b22799e4a) は、[IUT の読み方](IUT.md) が指す公開の基線です。Navigator は Lean のソースをコピーしません。図の形式化件数は、[二つの定義の対応](data/formalization/iut-classical-abc-iff-finiteness.yaml)を含め、Explorer の固定版を参照する記録の数です。`correspondence` の対象は各記録に明記しています。ほかに [OpenAI](data/claim/openai-abc.yaml)、[Mathlib の Polynomial.abc](data/formalization/mathlib-polynomial-abc.yaml)、[Zhang](data/formalization/zhang-subexp-lean.yaml) の記録があります。
 
-source 68 件は、同じコミットの `prior-art/registry.tsv` から取った `registry` 項目を持ちます。取り込みは `git show` で、コミット済みの TSV を読みます。すでにある source には `registry` を足し、`retrieval.status` は変えません。新しい行から作る source は `retrieval.status: unverified` から始まります。registry は取り込み元の調査履歴です。Navigator での取得確認は別の項目です。新しいスナップショットで行が消えても、ここでは以前のピンを、確認する人が扱うまで残します。
+取り込みは `git show` で、コミット済みの TSV を読みます。すでにある source には `registry` を足し、`retrieval.status` は変えません。新しい行から作る source は `retrieval.status: unverified` から始まります。registry は取り込み元の調査履歴です。Navigator での取得確認は別の項目です。新しいスナップショットで行が消えても、ここでは以前のピンを、確認する人が扱うまで残します。
 
 この照合は `./scripts/check.sh` には入りません。[Python の準備](#ja-check) のあと、固定コミットを含む隣のチェックアウトに対して、Navigator のルートから次を実行します。
 
@@ -341,54 +371,74 @@ python3 scripts/check_iut_snapshot.py ../iut-proof-explorer
 
 registry、revision、toolchain、library pins、宣言の綴り、attempt の参照を見ます。型や論理的な依存は決められません。Lean での確認手順は [IUT.md](IUT.md#compare-two-checkouts) にあります。[IUT Proof Explorer の日本語ガイド](https://github.com/hirorylabo/iut-proof-explorer/blob/e6f465051011b4cd93c0094abeaf7fa24314cc9c/docs/ja.md) は、相手の配布側の説明です。
 
-### 分野、状態の件数、6 件の dependency
+### 分野、状態、依存関係
 
-主張と課題は複数の track を持ち得るので、表の数は所属の件数です。32 件や 13 件を、重複なく分けた数ではありません。2 つの track を持つ claim は 5 件です。[abc-finiteness](data/claim/abc-finiteness.yaml) は A と H、[mason-stothers](data/claim/mason-stothers.yaml) は G と H、[pasten-invent-subexp-abc](data/claim/pasten-invent-subexp-abc.yaml) と [pasten-2612-02284-loglog](data/claim/pasten-2612-02284-loglog.yaml) は C と D、[zhang-subexp-log-c](data/claim/zhang-subexp-log-c.yaml) は D と H です。[claim/abc-conjecture](data/claim/abc-conjecture.yaml) は track を持ちません。track A の `key_claims` は 19 件です。ほかに [iut-all-complex-hull-defect](data/claim/iut-all-complex-hull-defect.yaml)、[iut-galois-packet-index](data/claim/iut-galois-packet-index.yaml)、[iut-packet-shell-additivity](data/claim/iut-packet-shell-additivity.yaml) が `track/iut` を持ちます。H は横断的な手段です。H を持つ claim と task は、必ず別の track も持ちます。B は `data_status: stub` で、claim はありません。
+表は `tracks` の所属ごとに数えています。複数の分野に属する命題や課題があり、[共通の定数上界形](data/claim/abc-conjecture.yaml)には分野の指定がありません。H には共有の記録と H 独自の比較があります。[H の索引](data/track/ai-formalization.yaml)からは他分野の関連命題にも進めます。
 
 | 分野 | `data_status` | その分野を挙げる claim | その分野を挙げる未解決の task |
 |---|---|---:|---:|
 | A · IUT / LANA | `seeded` | 22 | 8 |
-| B · Joshi / 数論的タイヒミュラー空間 | `stub` | 0 | 0 |
-| C · Pasten / 志村曲線 | `seeded` | 3 | 1 |
-| D · 超越数論 | `seeded` | 5 | 1 |
+| B · Kirti Joshi / 数論的タイヒミュラー空間 | `stub` | 0 | 0 |
+| C · Héctor Pasten / 志村曲線 | `seeded` | 3 | 1 |
+| D · 超越数論（Baker、Stewart–Yu、Zhang） | `seeded` | 5 | 1 |
 | E · 解析的整数論 | `seeded` | 1 | 1 |
-| F · Vojta / ディオファントス幾何 | `seeded` | 1 | 1 |
+| F · Vojta / ディオファントス幾何学 | `seeded` | 1 | 1 |
 | G · 関数体の類似 | `seeded` | 1 | 1 |
-| H · AI 支援の形式数学（横断） | `seeded` | 3 | 3 |
+| H · AI 支援の形式数学（横断） | `seeded` | 6 | 6 |
 
-各 claim の数学的状態は、日付付きの列です。次の表は `until` の無い表明を数えています。[claim/iut-ism-factor-transport](data/claim/iut-ism-factor-transport.yaml) には `until: 2026-12-11` の古い `conjecture` があり、それとは重ねて数えていません。この 32 件は進捗の割合ではありません。
+`until` を持つ過去の表明を除き、現在の値ごとに同じ記録を1回だけ数えます。異なる状態は並存できます。[履歴の例](data/claim/iut-ism-factor-transport.yaml)のように、表明の行数とは異なります。出版と取得は出典について、数学的状態は命題についての記録です。
 
-| 現在の数学的状態 | 件数 |
-|---|---|
-| `conjecture` | 9 |
-| `partial-result` | 13 |
-| `conditional-result` | 7 |
-| `proof-claimed` | 2 |
-| `established-theorem` | 1 |
+| 評価軸 | 現在の状態 | 記録数 |
+|---|---|---:|
+| `mathematical` | `conditional-result` | 7 |
+| `mathematical` | `conjecture` | 9 |
+| `mathematical` | `established-theorem` | 1 |
+| `mathematical` | `partial-result` | 14 |
+| `mathematical` | `proof-claimed` | 4 |
+| `publication` | `peer-reviewed` | 8 |
+| `publication` | `preprint` | 10 |
+| `publication` | `unknown` | 77 |
+| `publication` | `unpublished` | 8 |
+| `retrieval` | `unreachable` | 1 |
+| `retrieval` | `unverified` | 76 |
+| `retrieval` | `verified` | 22 |
+| `formalization` | `statement-formalized` | 23 |
 
-`proof-claimed` の 2 件は、[著者が述べている arXiv:2612.02284 の命題](data/claim/pasten-2612-02284-loglog.yaml) と、[著者が述べている Zhang の命題](data/claim/zhang-subexp-log-c.yaml) です。どちらも著者の記述を載せる記録で、記録の側ではその命題を断言していません。`established-theorem` は [多項式の Mason–Stothers](data/claim/mason-stothers.yaml) です。`conditional-result` は 7 件です。次の図は dependency の辺だけを描きます。それ以外の claim は描いていません。
+`proof-claimed` は著者らの主張として収録したものです。[OpenAI](data/claim/openai-abc.yaml)、[Alpöge 氏ら](data/claim/alpoge-abc-rationals.yaml)、[Pasten](data/claim/pasten-2612-02284-loglog.yaml)、[Zhang](data/claim/zhang-subexp-log-c.yaml) の各記録を参照してください。[Mason–Stothers の定理](data/claim/mason-stothers.yaml)の対象は多項式です。
 
-矢印の向きは dependency の `from` から `to` です。実線は 6 件の dependency です。点線は finiteness 側の項目 `abc_formulation` で、dependency ではなく、2 つの定式化が同値だとは記録されていません。[比較のメモ](data/claim/abc-conjecture.yaml) は、ここでは比較していない、と書いています。dependency に現れない claim は 23 件です。その中に [Stewart–Tijdeman 1986](data/claim/stewart-tijdeman-1986.yaml)、[Stewart–Yu 2001](data/claim/stewart-yu-2001.yaml)、[BCLT の個数の評価](data/claim/bclt-exceptional-set.yaml) があります。
+実線の向きは `dependency` の `from` から `to` です。各辺の種類を確認してください。点線の `abc_formulation` は参照です。[比較表](ABC.md#整数-abc)に伴う論理的な辺の追加はありません。特に `Iut.Cor312VariantHolds → _root_.ABC` の前提は未解決です。
+
+<!-- data:dependencies -->
 
 ```mermaid
 flowchart TB
-  COR["claim/iut-cor312-variant · conjecture"]
-  FIN["claim/abc-finiteness · conjecture"]
-  ABC["claim/abc-conjecture · conjecture"]
-  VOJ["claim/vojta-truncated-conjecture · conjecture"]
-  MS["claim/mason-stothers · established-theorem"]
-  SHIM["claim/pasten-shimura-valuation-product · partial-result"]
-  INV["claim/pasten-invent-subexp-abc · partial-result"]
-  LOG["claim/pasten-2612-02284-loglog · proof-claimed"]
-  ZH["claim/zhang-subexp-log-c · proof-claimed"]
-  COR -->|"conditionally-implies · basis claimed"| FIN
-  FIN -.->|"項目 abc_formulation · 同値とは記録されていない"| ABC
-  VOJ -->|"implies · basis established"| ABC
-  MS -->|"analogue · 論理的な導出ではない"| ABC
-  INV -->|"uses · basis claimed"| SHIM
-  LOG -->|"uses · basis claimed"| SHIM
-  LOG -->|"related · 論理的な辺ではない"| ZH
+  C0["claim/abc-conjecture · conjecture"]
+  C1["claim/abc-finiteness · conjecture"]
+  C2["claim/alpoge-abc-rationals · proof-claimed"]
+  C3["claim/iut-classical-abc-iff-finiteness · partial-result"]
+  C4["claim/iut-cor312-variant · conjecture"]
+  C5["claim/iut-variant-to-abc · conditional-result"]
+  C6["claim/mason-stothers · established-theorem"]
+  C7["claim/openai-abc · proof-claimed"]
+  C8["claim/pasten-2612-02284-loglog · proof-claimed"]
+  C9["claim/pasten-invent-subexp-abc · partial-result"]
+  C10["claim/pasten-shimura-valuation-product · partial-result"]
+  C11["claim/vojta-truncated-conjecture · conjecture"]
+  C12["claim/zhang-subexp-log-c · proof-claimed"]
+  C4 -->|"conditionally-implies · basis claimed"| C1
+  C6 -->|"analogue"| C0
+  C8 -->|"related"| C12
+  C8 -->|"uses · basis claimed"| C10
+  C9 -->|"uses · basis claimed"| C10
+  C11 -->|"implies · basis established"| C0
+  C1 -.->|"abc_formulation · 参照"| C0
+  C2 -.->|"abc_formulation · 参照"| C0
+  C3 -.->|"abc_formulation · 参照"| C1
+  C5 -.->|"abc_formulation · 参照"| C1
+  C7 -.->|"abc_formulation · 参照"| C1
 ```
+
+<!-- /data:dependencies -->
 
 - [dependency/iut-variant-implies-abc-finiteness](data/dependency/iut-variant-implies-abc-finiteness.yaml)。種類は `conditionally-implies`、basis は `claimed` です。条件は、具体的な変種の不等式が、すべての `Iut.InitialThetaData.{0}` で成り立つことです。前提は未解決です。同じ含意は [claim/iut-variant-to-abc](data/claim/iut-variant-to-abc.yaml) にもあり、数学的状態は `conditional-result`、[formalization/iut-variant-to-abc](data/formalization/iut-variant-to-abc.yaml) は `statement-formalized` です。これは 2 本目の dependency ではありません。kernel の audit は入っていません。
 - [dependency/vojta-truncated-implies-abc](data/dependency/vojta-truncated-implies-abc.yaml)。種類は `implies`、basis は `established` です。射影直線で、因子は [0] + [1] + [infinity] です。注記は、Pasten の式 (1.3) から `claim/abc-conjecture` への段を、ここでは導き直していない、と書いています。[task/vojta-p1](data/task/vojta-p1.yaml) は `open` です。
@@ -420,7 +470,7 @@ flowchart TD
 
 ### 8分野をたどる
 
-**2026年12月12日のベータ版更新分**では 7 分野に研究記録があり、B は概要のみです。H は複数の分野にまたがる形式化と検証の手段を扱います。
+**2026年12月13日（日本時間）** 時点で A と C〜H に研究記録があり、B は概要のみです。H は複数の分野にまたがる形式化と検証の手段を扱います。
 
 | 分野 | 読む | 調べる |
 |---|---|---|
@@ -431,11 +481,15 @@ flowchart TD
 | [E · 解析的整数論](data/track/analytic.yaml) | [例外となる三つ組の個数](data/claim/bclt-exceptional-set.yaml) | [Lean で検査した版を特定する](data/task/bclt-lean-check.yaml) |
 | [F · ディオファントス幾何](data/track/vojta.yaml) | [Vojta 予想](data/claim/vojta-truncated-conjecture.yaml) | [射影直線上での導出をたどる](data/task/vojta-p1.yaml) |
 | [G · 関数体での類似命題](data/track/function-field.yaml) | [多項式の Mason–Stothers 定理](data/claim/mason-stothers.yaml) | [Mathlib の Polynomial.abc を調べる](data/task/mathlib-polynomial-abc-audit.yaml) |
-| [H · AI 支援の形式数学](data/track/ai-formalization.yaml) | [形式化の記録](data/formalization/) | [先に過去の試行を読む](data/attempt/) |
+| [H · AI 支援の形式数学](data/track/ai-formalization.yaml) | [整数 abc 比較表](ABC.md#整数-abc) | [式の対応を照合する](data/task/abc-integer-correspondence.yaml) |
 
-命題 32 件、出典 94 件、依存関係 6 件、形式化 19 件、未解決の課題 13 件、過去の試行 5 件を収録しました。出典のうち 77 件は Navigator での原典確認が済んでいません。残り 17 件の retrieval は `verified` です。取り込み元が行った調査と、Navigator での確認を区別しています。
+<!-- data:summary -->
 
-形式化の状態はすべて `statement-formalized` です。定理と、目標を定義した段階の命題の両方を含みます。Navigator 独自の監査記録は 0 件です。[研究方針](RESEARCH_POLICY.md)で、状態ごとに必要な根拠を説明しています。LANA や収録対象の研究者から独立したプロジェクトです。
+命題 35 件、出典 99 件、依存関係 6 件、形式化 23 件、未解決の課題 16 件、試行 5 件。Navigator 独自の監査記録は **0 件**です。
+
+<!-- /data:summary -->
+
+[外部検査報告](data/source/sutherland-abc-verification.yaml)の対象は指定の課題ファイルです。`statement-formalized` には定理の型と未解決の命題の定義を含みます。[研究方針](RESEARCH_POLICY.md)で状態ごとの根拠を説明しています。LANA や収録対象の研究者から独立したプロジェクトです。
 
 <a id="ja-check"></a>
 
@@ -449,6 +503,8 @@ python3 -m venv .venv
 python3 -m pip install -r requirements.txt
 ./scripts/check.sh
 ```
+
+データを変更した場合は、検査前に `python3 scripts/update_readme.py` で表、図、GitHub 用の README を更新します。
 
 データ、根拠の記載ルール、内部リンク、テストを検査します。外部の出典の内容は別に確認する必要があります。IUT の配布版との照合方法は[連携ガイド](IUT.md#compare-two-checkouts)にあります。Navigator は Git の SHA-256 形式を使っています。Git 2.30 以降で取得するか、配布アーカイブを展開してください。
 

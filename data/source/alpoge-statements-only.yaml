@@ -1,0 +1,43 @@
+id: source/alpoge-statements-only
+kind: dataset
+label: Lean statements linked by Levent Alpöge
+locator:
+  url: https://alpo.ge/statements_only.tar.gz
+  version: "SHA-256 8320c39d8c43ba74d4ba5d3b2e3bb87a6340764d1c2e5d923d3f99f848636796"
+tracks:
+  - track/ai-formalization
+origin: >-
+  Link at the end of source/x-alpoge-2026-12-07 (HTTP there, same path retrieved over HTTPS).
+  Also linked in the December 12 release history of source/openai-math.
+retrieval:
+  status: verified
+  checked_on: "2026-12-13"
+  checked_by: Codex, Navigator Phase 4
+  note: >-
+    Downloaded the archive, computed SHA-256, enumerated 41 Lean files and streamed three
+    named members as text without executing anything in the archive. The digest matched
+    the comparison copy identifier. No Git revision is assigned.
+publication:
+  - value: unpublished
+    as_of: "2026-12-13"
+    target_version: "SHA-256 8320c39d8c43ba74d4ba5d3b2e3bb87a6340764d1c2e5d923d3f99f848636796"
+    method: Inspected the linked statement files. This is a public distribution of statements.
+    checked_by: Codex, Navigator Phase 4
+    evidence:
+      - https://alpo.ge/statements_only.tar.gz
+      - source/x-alpoge-2026-12-07
+    limits: No journal or manuscript status inferred from this archive.
+notes: |-
+  Within statements_only/ each file defines Statement and ends its theorem statement with
+  a sorry placeholder. This observation concerns exactly the following three files.
+  AbcInequalityRationals.lean lines 15–18, 28–30, 40 and 46–49 give the prime product,
+  the inequality and the explicit tower in claim/alpoge-abc-rationals.
+  AbcInequalityFields.lean lines 17–21, 45–47 and 57–87 combine SharpInequalityAllDegrees,
+  SharpInequalityFixedDegree and InequalityFixedDegree. For x distinct from 0 and 1 in a
+  number field F, the log height and log radical are normalized by the degree. The bounds
+  involve the discriminant and degree, with different explicit constants.
+  AbcInequalityRelative.lean lines 14–28 and 35–70 impose the same exclusions on x.
+  RelativeAt fixes the relative degree r of F/k and includes a cost for the base field k.
+  AllDegrees combines SlopeTwoExplicit and SlopeOneExplicit.
+  No identification of these field statements with the integer bound. No proof bodies
+  to check in those three slots. See task/alpoge-abc-followup.
